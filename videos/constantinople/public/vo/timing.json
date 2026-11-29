@@ -1,0 +1,908 @@
+[
+ {
+  "id": "hook",
+  "dur": 16.396291666666666,
+  "pause": 0.4,
+  "text": "That is the biggest cannon I have ever seen. And it's pointed at the wall I'm standing next to. Boom! A stone ball the size of a small car just hit a wall that has protected this city for a thousand years. The ground is shaking, dust is everywhere, and my ears are ringing.",
+  "sents": [
+   [
+    0.0,
+    2.2365,
+    "That is the biggest cannon I have ever seen."
+   ],
+   [
+    2.5564999999999998,
+    5.132999999999999,
+    "And it's pointed at the wall I'm standing next to."
+   ],
+   [
+    5.452999999999999,
+    6.127999999999999,
+    "Boom!"
+   ],
+   [
+    6.4479999999999995,
+    12.571375,
+    "A stone ball the size of a small car just hit a wall that has protected this city for a thousand years."
+   ],
+   [
+    12.891375,
+    16.396291666666666,
+    "The ground is shaking, dust is everywhere, and my ears are ringing."
+   ]
+  ]
+ },
+ {
+  "id": "hook2",
+  "dur": 14.985125,
+  "pause": 0.4,
+  "text": "Somewhere behind me, church bells are ringing. In front of me, an army of tens of thousands is cheering. And I'm standing right in the middle of one of the most important days in history. How did I get here? Well... it started with a button.",
+  "sents": [
+   [
+    0.0,
+    2.45325,
+    "Somewhere behind me, church bells are ringing."
+   ],
+   [
+    2.77325,
+    6.0375,
+    "In front of me, an army of tens of thousands is cheering."
+   ],
+   [
+    6.3575,
+    10.676541666666665,
+    "And I'm standing right in the middle of one of the most important days in history."
+   ],
+   [
+    10.996541666666666,
+    12.245416666666666,
+    "How did I get here?"
+   ],
+   [
+    12.565416666666666,
+    13.246791666666665,
+    "Well..."
+   ],
+   [
+    13.566791666666665,
+    14.985124999999998,
+    "it started with a button."
+   ]
+  ]
+ },
+ {
+  "id": "arrive",
+  "dur": 10.514041666666667,
+  "pause": 0.4,
+  "text": "My time machine has a big green button that says Home. I pressed it. The machine coughed, sparked, and threw me into a busy street that smelled like spices, fish, and fresh bread.",
+  "sents": [
+   [
+    0.0,
+    2.9625416666666666,
+    "My time machine has a big green button that says Home."
+   ],
+   [
+    3.2825416666666665,
+    4.231583333333333,
+    "I pressed it."
+   ],
+   [
+    4.551583333333333,
+    10.514041666666667,
+    "The machine coughed, sparked, and threw me into a busy street that smelled like spices, fish, and fresh bread."
+   ]
+  ]
+ },
+ {
+  "id": "city",
+  "dur": 14.393958333333334,
+  "pause": 0.4,
+  "text": "This was Constantinople, in the spring of 1453. The capital of the Byzantine Empire. Founded by the Roman emperor Constantine more than eleven hundred years earlier, it was once the richest city in the world.",
+  "sents": [
+   [
+    0.0,
+    4.485083333333334,
+    "This was Constantinople, in the spring of 1453."
+   ],
+   [
+    4.805083333333334,
+    7.094458333333334,
+    "The capital of the Byzantine Empire."
+   ],
+   [
+    7.414458333333334,
+    14.393958333333334,
+    "Founded by the Roman emperor Constantine more than eleven hundred years earlier, it was once the richest city in the world."
+   ]
+  ]
+ },
+ {
+  "id": "market",
+  "dur": 11.633958333333334,
+  "pause": 0.4,
+  "text": "Merchants were selling silk, spices, and silver. Ships crowded the harbor called the Golden Horn. And above everything rose Hagia Sophia, a church with a dome so huge it looked like it was floating.",
+  "sents": [
+   [
+    0.0,
+    2.6166666666666667,
+    "Merchants were selling silk, spices, and silver."
+   ],
+   [
+    2.9366666666666665,
+    5.386541666666666,
+    "Ships crowded the harbor called the Golden Horn."
+   ],
+   [
+    5.706541666666666,
+    11.633958333333332,
+    "And above everything rose Hagia Sophia, a church with a dome so huge it looked like it was floating."
+   ]
+  ]
+ },
+ {
+  "id": "shrink",
+  "dur": 12.236791666666667,
+  "pause": 0.4,
+  "text": "But the city had seen better days. Its empire had shrunk to little more than the city itself. Instead of half a million people, maybe fifty thousand still lived here. Whole neighborhoods were fields and orchards.",
+  "sents": [
+   [
+    0.0,
+    1.9347916666666667,
+    "But the city had seen better days."
+   ],
+   [
+    2.2547916666666667,
+    5.348333333333334,
+    "Its empire had shrunk to little more than the city itself."
+   ],
+   [
+    5.668333333333333,
+    9.471125,
+    "Instead of half a million people, maybe fifty thousand still lived here."
+   ],
+   [
+    9.791125000000001,
+    12.236791666666669,
+    "Whole neighborhoods were fields and orchards."
+   ]
+  ]
+ },
+ {
+  "id": "walls",
+  "dur": 11.873458333333334,
+  "pause": 0.4,
+  "text": "What it still had were the walls. The Theodosian Walls. A moat, then an outer wall, then a giant inner wall with nearly a hundred towers. For a thousand years, no army had ever broken through them.",
+  "sents": [
+   [
+    0.0,
+    1.6388333333333334,
+    "What it still had were the walls."
+   ],
+   [
+    1.9588333333333334,
+    3.408166666666667,
+    "The Theodosian Walls."
+   ],
+   [
+    3.7281666666666666,
+    8.313333333333333,
+    "A moat, then an outer wall, then a giant inner wall with nearly a hundred towers."
+   ],
+   [
+    8.633333333333333,
+    11.873458333333332,
+    "For a thousand years, no army had ever broken through them."
+   ]
+  ]
+ },
+ {
+  "id": "safe",
+  "dur": 6.792,
+  "pause": 0.6,
+  "text": "I patted the stones and said, well, I'm definitely safe here. That, it turns out, was the worst prediction I have ever made.",
+  "sents": [
+   [
+    0.0,
+    3.1819166666666665,
+    "I patted the stones and said, well, I'm definitely safe here."
+   ],
+   [
+    3.5019166666666663,
+    6.792,
+    "That, it turns out, was the worst prediction I have ever made."
+   ]
+  ]
+ },
+ {
+  "id": "sultan",
+  "dur": 10.085125,
+  "pause": 0.4,
+  "text": "Outside those walls, a young man was studying a map of the city. His name was Mehmed the Second, the sultan of the Ottoman Empire. And he was only twenty one years old.",
+  "sents": [
+   [
+    0.0,
+    3.5112083333333333,
+    "Outside those walls, a young man was studying a map of the city."
+   ],
+   [
+    3.831208333333333,
+    7.717791666666667,
+    "His name was Mehmed the Second, the sultan of the Ottoman Empire."
+   ],
+   [
+    8.037791666666667,
+    10.085125000000001,
+    "And he was only twenty one years old."
+   ]
+  ]
+ },
+ {
+  "id": "dream",
+  "dur": 9.661541666666666,
+  "pause": 0.4,
+  "text": "Mehmed had wanted Constantinople since he was a boy. A year earlier, he built a huge fortress on the Bosphorus, so no ship could reach the city without his permission.",
+  "sents": [
+   [
+    0.0,
+    2.949,
+    "Mehmed had wanted Constantinople since he was a boy."
+   ],
+   [
+    3.2689999999999997,
+    9.661541666666666,
+    "A year earlier, he built a huge fortress on the Bosphorus, so no ship could reach the city without his permission."
+   ]
+  ]
+ },
+ {
+  "id": "army",
+  "dur": 12.96975,
+  "pause": 0.4,
+  "text": "Now he arrived with an enormous army. Historians still argue about the exact number, but it was probably somewhere between fifty and eighty thousand soldiers. Horses, tents, wagons, and weapons stretched to the horizon.",
+  "sents": [
+   [
+    0.0,
+    2.0894166666666667,
+    "Now he arrived with an enormous army."
+   ],
+   [
+    2.4094166666666665,
+    9.35275,
+    "Historians still argue about the exact number, but it was probably somewhere between fifty and eighty thousand soldiers."
+   ],
+   [
+    9.67275,
+    12.969750000000001,
+    "Horses, tents, wagons, and weapons stretched to the horizon."
+   ]
+  ]
+ },
+ {
+  "id": "emperor",
+  "dur": 12.629083333333334,
+  "pause": 0.4,
+  "text": "Inside the city, Emperor Constantine the Eleventh counted his defenders. About seven thousand men, including volunteers from Genoa and Venice, led by a famous soldier named Giovanni Giustiniani.",
+  "sents": [
+   [
+    0.0,
+    4.34325,
+    "Inside the city, Emperor Constantine the Eleventh counted his defenders."
+   ],
+   [
+    4.663250000000001,
+    12.629083333333334,
+    "About seven thousand men, including volunteers from Genoa and Venice, led by a famous soldier named Giovanni Giustiniani."
+   ]
+  ]
+ },
+ {
+  "id": "odds",
+  "dur": 11.875208333333333,
+  "pause": 0.6,
+  "text": "Seven thousand against tens of thousands. Even I could do that math. I watched the emperor walk along the walls, and for the first time, I realized this wasn't an adventure. It was a siege.",
+  "sents": [
+   [
+    0.0,
+    2.5097916666666666,
+    "Seven thousand against tens of thousands."
+   ],
+   [
+    2.8297916666666665,
+    4.403,
+    "Even I could do that math."
+   ],
+   [
+    4.723,
+    10.391041666666666,
+    "I watched the emperor walk along the walls, and for the first time, I realized this wasn't an adventure."
+   ],
+   [
+    10.711041666666667,
+    11.875208333333333,
+    "It was a siege."
+   ]
+  ]
+ },
+ {
+  "id": "orban",
+  "dur": 13.608458333333333,
+  "pause": 0.4,
+  "text": "Then I saw the cannons. Mehmed had hired an engineer named Orban, who built some of the largest cannons the world had ever seen. Fun fact: Orban had first offered his services to the Byzantines. They couldn't afford him.",
+  "sents": [
+   [
+    0.0,
+    1.465,
+    "Then I saw the cannons."
+   ],
+   [
+    1.7850000000000001,
+    7.685958333333334,
+    "Mehmed had hired an engineer named Orban, who built some of the largest cannons the world had ever seen."
+   ],
+   [
+    8.005958333333334,
+    11.895958333333335,
+    "Fun fact: Orban had first offered his services to the Byzantines."
+   ],
+   [
+    12.215958333333333,
+    13.608458333333333,
+    "They couldn't afford him."
+   ]
+  ]
+ },
+ {
+  "id": "bombard",
+  "dur": 7.9619583333333335,
+  "pause": 0.4,
+  "text": "The biggest one was about eight meters long and fired stone balls weighing more than half a ton. It took dozens of oxen just to move it.",
+  "sents": [
+   [
+    0.0,
+    5.212083333333333,
+    "The biggest one was about eight meters long and fired stone balls weighing more than half a ton."
+   ],
+   [
+    5.5320833333333335,
+    7.9619583333333335,
+    "It took dozens of oxen just to move it."
+   ]
+  ]
+ },
+ {
+  "id": "fire",
+  "dur": 9.289125,
+  "pause": 0.4,
+  "text": "On the sixth of April, the bombardment began. And it didn't stop. Day after day, the cannons roared. Each shot shook the ground and sent stones flying.",
+  "sents": [
+   [
+    0.0,
+    2.5162916666666666,
+    "On the sixth of April, the bombardment began."
+   ],
+   [
+    2.8362916666666664,
+    4.062749999999999,
+    "And it didn't stop."
+   ],
+   [
+    4.38275,
+    6.298916666666666,
+    "Day after day, the cannons roared."
+   ],
+   [
+    6.618916666666666,
+    9.289125,
+    "Each shot shook the ground and sent stones flying."
+   ]
+  ]
+ },
+ {
+  "id": "hide",
+  "dur": 5.621041666666667,
+  "pause": 0.4,
+  "text": "I hid behind a pile of rocks with my fingers in my ears. Which, by the way, doesn't help at all.",
+  "sents": [
+   [
+    0.0,
+    3.2625416666666665,
+    "I hid behind a pile of rocks with my fingers in my ears."
+   ],
+   [
+    3.5825416666666663,
+    5.621041666666667,
+    "Which, by the way, doesn't help at all."
+   ]
+  ]
+ },
+ {
+  "id": "repair",
+  "dur": 11.986916666666668,
+  "pause": 0.6,
+  "text": "But every night, something amazing happened. The defenders came out with wood, earth, barrels, and bare hands, and patched the holes. By morning, the wall was standing again. For weeks, the city refused to fall.",
+  "sents": [
+   [
+    0.0,
+    2.300666666666667,
+    "But every night, something amazing happened."
+   ],
+   [
+    2.6206666666666667,
+    7.106583333333333,
+    "The defenders came out with wood, earth, barrels, and bare hands, and patched the holes."
+   ],
+   [
+    7.426583333333333,
+    9.5725,
+    "By morning, the wall was standing again."
+   ],
+   [
+    9.8925,
+    11.986916666666666,
+    "For weeks, the city refused to fall."
+   ]
+  ]
+ },
+ {
+  "id": "chain",
+  "dur": 11.278708333333332,
+  "pause": 0.4,
+  "text": "There was another problem for Mehmed. The Golden Horn. The defenders had stretched a giant iron chain across its entrance, floating on wooden logs. No Ottoman ship could get in.",
+  "sents": [
+   [
+    0.0,
+    1.9597083333333334,
+    "There was another problem for Mehmed."
+   ],
+   [
+    2.2797083333333332,
+    3.51525,
+    "The Golden Horn."
+   ],
+   [
+    3.8352500000000003,
+    9.275333333333332,
+    "The defenders had stretched a giant iron chain across its entrance, floating on wooden logs."
+   ],
+   [
+    9.595333333333333,
+    11.278708333333332,
+    "No Ottoman ship could get in."
+   ]
+  ]
+ },
+ {
+  "id": "plan",
+  "dur": 7.719916666666666,
+  "pause": 0.5,
+  "text": "So Mehmed came up with a plan that sounded completely crazy. If the ships couldn't sail into the harbor... they would go over the hill.",
+  "sents": [
+   [
+    0.0,
+    3.4737916666666666,
+    "So Mehmed came up with a plan that sounded completely crazy."
+   ],
+   [
+    3.7937916666666665,
+    5.8895,
+    "If the ships couldn't sail into the harbor..."
+   ],
+   [
+    6.2095,
+    7.719916666666667,
+    "they would go over the hill."
+   ]
+  ]
+ },
+ {
+  "id": "tracks",
+  "dur": 11.808375,
+  "pause": 0.4,
+  "text": "His workers built a road of wooden tracks behind the town of Galata, and covered it with grease. Then, on the twenty second of April, teams of men and oxen started pulling ships out of the water and up the hill.",
+  "sents": [
+   [
+    0.0,
+    5.43075,
+    "His workers built a road of wooden tracks behind the town of Galata, and covered it with grease."
+   ],
+   [
+    5.75075,
+    11.808375,
+    "Then, on the twenty second of April, teams of men and oxen started pulling ships out of the water and up the hill."
+   ]
+  ]
+ },
+ {
+  "id": "drag",
+  "dur": 8.926666666666666,
+  "pause": 0.4,
+  "text": "Dozens of ships, maybe around seventy, slid over the land like giant sleds. Sailors even sat in them with their sails up, as if they were still at sea.",
+  "sents": [
+   [
+    0.0,
+    4.358208333333334,
+    "Dozens of ships, maybe around seventy, slid over the land like giant sleds."
+   ],
+   [
+    4.678208333333334,
+    8.926666666666668,
+    "Sailors even sat in them with their sails up, as if they were still at sea."
+   ]
+  ]
+ },
+ {
+  "id": "reveal",
+  "dur": 10.146291666666666,
+  "pause": 0.6,
+  "text": "The next morning, the defenders looked out at the Golden Horn, and there they were. An Ottoman fleet, inside the harbor, behind the chain. My mouth stayed open for about ten minutes.",
+  "sents": [
+   [
+    0.0,
+    4.003208333333333,
+    "The next morning, the defenders looked out at the Golden Horn, and there they were."
+   ],
+   [
+    4.3232083333333335,
+    7.3035,
+    "An Ottoman fleet, inside the harbor, behind the chain."
+   ],
+   [
+    7.6235,
+    10.146291666666666,
+    "My mouth stayed open for about ten minutes."
+   ]
+  ]
+ },
+ {
+  "id": "night",
+  "dur": 10.593458333333333,
+  "pause": 0.5,
+  "text": "By late May, everyone could feel it. The final attack was coming. The night before, the people of Constantinople gathered in Hagia Sophia to pray together, one last time.",
+  "sents": [
+   [
+    0.0,
+    2.151708333333333,
+    "By late May, everyone could feel it."
+   ],
+   [
+    2.471708333333333,
+    4.096416666666666,
+    "The final attack was coming."
+   ],
+   [
+    4.416416666666667,
+    10.593458333333334,
+    "The night before, the people of Constantinople gathered in Hagia Sophia to pray together, one last time."
+   ]
+  ]
+ },
+ {
+  "id": "dawn",
+  "dur": 12.352666666666666,
+  "pause": 0.4,
+  "text": "Then, in the dark hours before dawn on the twenty ninth of May, 1453, the drums began. The Ottoman army attacked in waves. First one, then another, then the elite Janissaries.",
+  "sents": [
+   [
+    0.0,
+    6.780375,
+    "Then, in the dark hours before dawn on the twenty ninth of May, 1453, the drums began."
+   ],
+   [
+    7.1003750000000005,
+    9.250250000000001,
+    "The Ottoman army attacked in waves."
+   ],
+   [
+    9.570250000000001,
+    12.352666666666668,
+    "First one, then another, then the elite Janissaries."
+   ]
+  ]
+ },
+ {
+  "id": "battle",
+  "dur": 10.893833333333333,
+  "pause": 0.4,
+  "text": "The defenders held on for hours. Arrows, stones, fire, and the sound of metal on metal everywhere. I ran through the streets, looking for anywhere safe. There wasn't anywhere safe.",
+  "sents": [
+   [
+    0.0,
+    2.047416666666667,
+    "The defenders held on for hours."
+   ],
+   [
+    2.3674166666666667,
+    5.990583333333333,
+    "Arrows, stones, fire, and the sound of metal on metal everywhere."
+   ],
+   [
+    6.310583333333334,
+    9.014458333333334,
+    "I ran through the streets, looking for anywhere safe."
+   ],
+   [
+    9.334458333333334,
+    10.893833333333333,
+    "There wasn't anywhere safe."
+   ]
+  ]
+ },
+ {
+  "id": "break",
+  "dur": 9.811416666666666,
+  "pause": 0.4,
+  "text": "Then Giustiniani was badly wounded and carried away. The defenders lost heart. Ottoman soldiers reached the top of the walls and raised their flags over a tower.",
+  "sents": [
+   [
+    0.0,
+    3.1125416666666665,
+    "Then Giustiniani was badly wounded and carried away."
+   ],
+   [
+    3.4325416666666664,
+    5.0252083333333335,
+    "The defenders lost heart."
+   ],
+   [
+    5.345208333333333,
+    9.811416666666666,
+    "Ottoman soldiers reached the top of the walls and raised their flags over a tower."
+   ]
+  ]
+ },
+ {
+  "id": "emperorend",
+  "dur": 9.7505,
+  "pause": 1.0,
+  "text": "Constantine the Eleventh, the last Byzantine emperor, was never seen again. Most historians believe he died fighting near the walls, alongside his soldiers.",
+  "sents": [
+   [
+    0.0,
+    4.420083333333333,
+    "Constantine the Eleventh, the last Byzantine emperor, was never seen again."
+   ],
+   [
+    4.740083333333334,
+    9.7505,
+    "Most historians believe he died fighting near the walls, alongside his soldiers."
+   ]
+  ]
+ },
+ {
+  "id": "enter",
+  "dur": 7.758958333333333,
+  "pause": 0.4,
+  "text": "That afternoon, Mehmed rode into the city. He was now known by a new name: Mehmed the Conqueror. He went straight to Hagia Sophia.",
+  "sents": [
+   [
+    0.0,
+    2.3782916666666667,
+    "That afternoon, Mehmed rode into the city."
+   ],
+   [
+    2.6982916666666665,
+    5.49525,
+    "He was now known by a new name: Mehmed the Conqueror."
+   ],
+   [
+    5.81525,
+    7.758958333333333,
+    "He went straight to Hagia Sophia."
+   ]
+  ]
+ },
+ {
+  "id": "mosque",
+  "dur": 10.177083333333334,
+  "pause": 0.5,
+  "text": "Soon, the great church was converted into a mosque. Over the years, minarets rose around its dome. Almost nine hundred years after it was built, its story changed forever.",
+  "sents": [
+   [
+    0.0,
+    2.8953333333333333,
+    "Soon, the great church was converted into a mosque."
+   ],
+   [
+    3.215333333333333,
+    5.803166666666666,
+    "Over the years, minarets rose around its dome."
+   ],
+   [
+    6.123166666666666,
+    10.177083333333332,
+    "Almost nine hundred years after it was built, its story changed forever."
+   ]
+  ]
+ },
+ {
+  "id": "rebuild",
+  "dur": 11.612875,
+  "pause": 0.4,
+  "text": "Mehmed made the city the new capital of his empire. He brought in new people, built markets, schools, and a magnificent palace called Topkapi. Over time, the city became known to the world as Istanbul.",
+  "sents": [
+   [
+    0.0,
+    2.830375,
+    "Mehmed made the city the new capital of his empire."
+   ],
+   [
+    3.150375,
+    7.960791666666667,
+    "He brought in new people, built markets, schools, and a magnificent palace called Topkapi."
+   ],
+   [
+    8.280791666666667,
+    11.612875,
+    "Over time, the city became known to the world as Istanbul."
+   ]
+  ]
+ },
+ {
+  "id": "meaning",
+  "dur": 8.543416666666667,
+  "pause": 0.4,
+  "text": "And the Byzantine Empire, the last piece of the Roman Empire, was gone. Some historians even use this date to mark the end of the Middle Ages.",
+  "sents": [
+   [
+    0.0,
+    4.1277083333333335,
+    "And the Byzantine Empire, the last piece of the Roman Empire, was gone."
+   ],
+   [
+    4.447708333333334,
+    8.543416666666667,
+    "Some historians even use this date to mark the end of the Middle Ages."
+   ]
+  ]
+ },
+ {
+  "id": "watch",
+  "dur": 12.588208333333334,
+  "pause": 0.6,
+  "text": "I stood on the walls and watched the city change around me. Some people cried. Some people cheered. And I realized that history is never just one story. It's millions of them, all happening at once.",
+  "sents": [
+   [
+    0.0,
+    3.1205,
+    "I stood on the walls and watched the city change around me."
+   ],
+   [
+    3.4404999999999997,
+    4.7673749999999995,
+    "Some people cried."
+   ],
+   [
+    5.087375,
+    6.437083333333333,
+    "Some people cheered."
+   ],
+   [
+    6.757083333333333,
+    9.895708333333333,
+    "And I realized that history is never just one story."
+   ],
+   [
+    10.215708333333334,
+    12.588208333333334,
+    "It's millions of them, all happening at once."
+   ]
+  ]
+ },
+ {
+  "id": "found",
+  "dur": 9.011916666666666,
+  "pause": 0.4,
+  "text": "And then I saw it. My time machine, sitting in a pile of rubble, its little green light still blinking. I grabbed it, I hugged it, and I pressed the return button.",
+  "sents": [
+   [
+    0.0,
+    1.166625,
+    "And then I saw it."
+   ],
+   [
+    1.486625,
+    5.817083333333334,
+    "My time machine, sitting in a pile of rubble, its little green light still blinking."
+   ],
+   [
+    6.137083333333334,
+    9.011916666666668,
+    "I grabbed it, I hugged it, and I pressed the return button."
+   ]
+  ]
+ },
+ {
+  "id": "flash",
+  "dur": 9.269083333333333,
+  "pause": 0.5,
+  "text": "The machine started to shake. The screen flashed red. And then it showed my destination. France. 1789.",
+  "sents": [
+   [
+    0.0,
+    1.6404583333333334,
+    "The machine started to shake."
+   ],
+   [
+    1.9604583333333334,
+    3.4293750000000003,
+    "The screen flashed red."
+   ],
+   [
+    3.749375,
+    5.614083333333333,
+    "And then it showed my destination."
+   ],
+   [
+    5.934083333333334,
+    6.63625,
+    "France."
+   ],
+   [
+    6.956250000000001,
+    9.269083333333334,
+    "1789."
+   ]
+  ]
+ },
+ {
+  "id": "cliff",
+  "dur": 10.447041666666667,
+  "pause": 0.6,
+  "text": "Wait. France? 1789? That's the French Revolution! No, no, no. I said home! Not revolution!",
+  "sents": [
+   [
+    0.0,
+    0.6308333333333334,
+    "Wait."
+   ],
+   [
+    0.9508333333333334,
+    1.6632083333333334,
+    "France?"
+   ],
+   [
+    1.9832083333333335,
+    4.220875,
+    "1789?"
+   ],
+   [
+    4.540875,
+    6.093083333333333,
+    "That's the French Revolution!"
+   ],
+   [
+    6.413083333333333,
+    7.586666666666666,
+    "No, no, no."
+   ],
+   [
+    7.906666666666666,
+    8.924333333333333,
+    "I said home!"
+   ],
+   [
+    9.244333333333334,
+    10.447041666666667,
+    "Not revolution!"
+   ]
+  ]
+ },
+ {
+  "id": "outro",
+  "dur": 6.917125,
+  "pause": 1.0,
+  "text": "If you want to see what happens next, subscribe to Red Cap History. Because my time machine definitely needs a mechanic.",
+  "sents": [
+   [
+    0.0,
+    3.7272916666666664,
+    "If you want to see what happens next, subscribe to Red Cap History."
+   ],
+   [
+    4.047291666666666,
+    6.9171249999999995,
+    "Because my time machine definitely needs a mechanic."
+   ]
+  ]
+ }
+]

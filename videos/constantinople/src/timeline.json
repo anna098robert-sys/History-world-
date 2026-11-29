@@ -1,0 +1,1005 @@
+{
+ "fps": 30,
+ "total": 430.3214,
+ "frames": 12910,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "dur": 16.8963,
+   "vo": "vo/hook.mp3",
+   "voOff": 0.1,
+   "voDur": 16.3963,
+   "sents": [
+    [
+     0.1,
+     2.3365,
+     "That is the biggest cannon I have ever seen."
+    ],
+    [
+     2.6565,
+     5.233,
+     "And it's pointed at the wall I'm standing next to."
+    ],
+    [
+     5.553,
+     6.228,
+     "Boom!"
+    ],
+    [
+     6.548,
+     12.6714,
+     "A stone ball the size of a small car just hit a wall that has protected this city for a thousand years."
+    ],
+    [
+     12.9914,
+     16.4963,
+     "The ground is shaking, dust is everywhere, and my ears are ringing."
+    ]
+   ]
+  },
+  {
+   "id": "title",
+   "start": 16.8963,
+   "dur": 4.5,
+   "vo": null,
+   "voOff": 0,
+   "voDur": 0,
+   "sents": []
+  },
+  {
+   "id": "hook2",
+   "start": 21.3963,
+   "dur": 15.4851,
+   "vo": "vo/hook2.mp3",
+   "voOff": 0.1,
+   "voDur": 14.9851,
+   "sents": [
+    [
+     0.1,
+     2.5533,
+     "Somewhere behind me, church bells are ringing."
+    ],
+    [
+     2.8733,
+     6.1375,
+     "In front of me, an army of tens of thousands is cheering."
+    ],
+    [
+     6.4575,
+     10.7765,
+     "And I'm standing right in the middle of one of the most important days in history."
+    ],
+    [
+     11.0965,
+     12.3454,
+     "How did I get here?"
+    ],
+    [
+     12.6654,
+     13.3468,
+     "Well..."
+    ],
+    [
+     13.6668,
+     15.0851,
+     "it started with a button."
+    ]
+   ]
+  },
+  {
+   "id": "arrive",
+   "start": 36.8814,
+   "dur": 11.014,
+   "vo": "vo/arrive.mp3",
+   "voOff": 0.1,
+   "voDur": 10.514,
+   "sents": [
+    [
+     0.1,
+     3.0625,
+     "My time machine has a big green button that says Home."
+    ],
+    [
+     3.3825,
+     4.3316,
+     "I pressed it."
+    ],
+    [
+     4.6516,
+     10.614,
+     "The machine coughed, sparked, and threw me into a busy street that smelled like spices, fish, and fresh bread."
+    ]
+   ]
+  },
+  {
+   "id": "city",
+   "start": 47.8955,
+   "dur": 14.894,
+   "vo": "vo/city.mp3",
+   "voOff": 0.1,
+   "voDur": 14.394,
+   "sents": [
+    [
+     0.1,
+     4.5851,
+     "This was Constantinople, in the spring of 1453."
+    ],
+    [
+     4.9051,
+     7.1945,
+     "The capital of the Byzantine Empire."
+    ],
+    [
+     7.5145,
+     14.494,
+     "Founded by the Roman emperor Constantine more than eleven hundred years earlier, it was once the richest city in the world."
+    ]
+   ]
+  },
+  {
+   "id": "market",
+   "start": 62.7894,
+   "dur": 12.134,
+   "vo": "vo/market.mp3",
+   "voOff": 0.1,
+   "voDur": 11.634,
+   "sents": [
+    [
+     0.1,
+     2.7167,
+     "Merchants were selling silk, spices, and silver."
+    ],
+    [
+     3.0367,
+     5.4865,
+     "Ships crowded the harbor called the Golden Horn."
+    ],
+    [
+     5.8065,
+     11.734,
+     "And above everything rose Hagia Sophia, a church with a dome so huge it looked like it was floating."
+    ]
+   ]
+  },
+  {
+   "id": "shrink",
+   "start": 74.9234,
+   "dur": 12.7368,
+   "vo": "vo/shrink.mp3",
+   "voOff": 0.1,
+   "voDur": 12.2368,
+   "sents": [
+    [
+     0.1,
+     2.0348,
+     "But the city had seen better days."
+    ],
+    [
+     2.3548,
+     5.4483,
+     "Its empire had shrunk to little more than the city itself."
+    ],
+    [
+     5.7683,
+     9.5711,
+     "Instead of half a million people, maybe fifty thousand still lived here."
+    ],
+    [
+     9.8911,
+     12.3368,
+     "Whole neighborhoods were fields and orchards."
+    ]
+   ]
+  },
+  {
+   "id": "walls",
+   "start": 87.6602,
+   "dur": 12.3735,
+   "vo": "vo/walls.mp3",
+   "voOff": 0.1,
+   "voDur": 11.8735,
+   "sents": [
+    [
+     0.1,
+     1.7388,
+     "What it still had were the walls."
+    ],
+    [
+     2.0588,
+     3.5082,
+     "The Theodosian Walls."
+    ],
+    [
+     3.8282,
+     8.4133,
+     "A moat, then an outer wall, then a giant inner wall with nearly a hundred towers."
+    ],
+    [
+     8.7333,
+     11.9735,
+     "For a thousand years, no army had ever broken through them."
+    ]
+   ]
+  },
+  {
+   "id": "safe",
+   "start": 100.0336,
+   "dur": 7.892,
+   "vo": "vo/safe.mp3",
+   "voOff": 0.1,
+   "voDur": 6.792,
+   "sents": [
+    [
+     0.1,
+     3.2819,
+     "I patted the stones and said, well, I'm definitely safe here."
+    ],
+    [
+     3.6019,
+     6.892,
+     "That, it turns out, was the worst prediction I have ever made."
+    ]
+   ]
+  },
+  {
+   "id": "sultan",
+   "start": 107.9256,
+   "dur": 10.5851,
+   "vo": "vo/sultan.mp3",
+   "voOff": 0.1,
+   "voDur": 10.0851,
+   "sents": [
+    [
+     0.1,
+     3.6112,
+     "Outside those walls, a young man was studying a map of the city."
+    ],
+    [
+     3.9312,
+     7.8178,
+     "His name was Mehmed the Second, the sultan of the Ottoman Empire."
+    ],
+    [
+     8.1378,
+     10.1851,
+     "And he was only twenty one years old."
+    ]
+   ]
+  },
+  {
+   "id": "dream",
+   "start": 118.5108,
+   "dur": 10.1615,
+   "vo": "vo/dream.mp3",
+   "voOff": 0.1,
+   "voDur": 9.6615,
+   "sents": [
+    [
+     0.1,
+     3.049,
+     "Mehmed had wanted Constantinople since he was a boy."
+    ],
+    [
+     3.369,
+     9.7615,
+     "A year earlier, he built a huge fortress on the Bosphorus, so no ship could reach the city without his permission."
+    ]
+   ]
+  },
+  {
+   "id": "army",
+   "start": 128.6723,
+   "dur": 13.4697,
+   "vo": "vo/army.mp3",
+   "voOff": 0.1,
+   "voDur": 12.9697,
+   "sents": [
+    [
+     0.1,
+     2.1894,
+     "Now he arrived with an enormous army."
+    ],
+    [
+     2.5094,
+     9.4527,
+     "Historians still argue about the exact number, but it was probably somewhere between fifty and eighty thousand soldiers."
+    ],
+    [
+     9.7728,
+     13.0698,
+     "Horses, tents, wagons, and weapons stretched to the horizon."
+    ]
+   ]
+  },
+  {
+   "id": "emperor",
+   "start": 142.142,
+   "dur": 13.1291,
+   "vo": "vo/emperor.mp3",
+   "voOff": 0.1,
+   "voDur": 12.6291,
+   "sents": [
+    [
+     0.1,
+     4.4432,
+     "Inside the city, Emperor Constantine the Eleventh counted his defenders."
+    ],
+    [
+     4.7633,
+     12.7291,
+     "About seven thousand men, including volunteers from Genoa and Venice, led by a famous soldier named Giovanni Giustiniani."
+    ]
+   ]
+  },
+  {
+   "id": "odds",
+   "start": 155.2711,
+   "dur": 12.5752,
+   "vo": "vo/odds.mp3",
+   "voOff": 0.1,
+   "voDur": 11.8752,
+   "sents": [
+    [
+     0.1,
+     2.6098,
+     "Seven thousand against tens of thousands."
+    ],
+    [
+     2.9298,
+     4.503,
+     "Even I could do that math."
+    ],
+    [
+     4.823,
+     10.491,
+     "I watched the emperor walk along the walls, and for the first time, I realized this wasn't an adventure."
+    ],
+    [
+     10.811,
+     11.9752,
+     "It was a siege."
+    ]
+   ]
+  },
+  {
+   "id": "orban",
+   "start": 167.8463,
+   "dur": 14.1085,
+   "vo": "vo/orban.mp3",
+   "voOff": 0.1,
+   "voDur": 13.6085,
+   "sents": [
+    [
+     0.1,
+     1.565,
+     "Then I saw the cannons."
+    ],
+    [
+     1.885,
+     7.786,
+     "Mehmed had hired an engineer named Orban, who built some of the largest cannons the world had ever seen."
+    ],
+    [
+     8.106,
+     11.996,
+     "Fun fact: Orban had first offered his services to the Byzantines."
+    ],
+    [
+     12.316,
+     13.7085,
+     "They couldn't afford him."
+    ]
+   ]
+  },
+  {
+   "id": "bombard",
+   "start": 181.9548,
+   "dur": 8.462,
+   "vo": "vo/bombard.mp3",
+   "voOff": 0.1,
+   "voDur": 7.962,
+   "sents": [
+    [
+     0.1,
+     5.3121,
+     "The biggest one was about eight meters long and fired stone balls weighing more than half a ton."
+    ],
+    [
+     5.6321,
+     8.062,
+     "It took dozens of oxen just to move it."
+    ]
+   ]
+  },
+  {
+   "id": "fire",
+   "start": 190.4168,
+   "dur": 9.7891,
+   "vo": "vo/fire.mp3",
+   "voOff": 0.1,
+   "voDur": 9.2891,
+   "sents": [
+    [
+     0.1,
+     2.6163,
+     "On the sixth of April, the bombardment began."
+    ],
+    [
+     2.9363,
+     4.1627,
+     "And it didn't stop."
+    ],
+    [
+     4.4827,
+     6.3989,
+     "Day after day, the cannons roared."
+    ],
+    [
+     6.7189,
+     9.3891,
+     "Each shot shook the ground and sent stones flying."
+    ]
+   ]
+  },
+  {
+   "id": "hide",
+   "start": 200.2059,
+   "dur": 6.121,
+   "vo": "vo/hide.mp3",
+   "voOff": 0.1,
+   "voDur": 5.621,
+   "sents": [
+    [
+     0.1,
+     3.3625,
+     "I hid behind a pile of rocks with my fingers in my ears."
+    ],
+    [
+     3.6825,
+     5.721,
+     "Which, by the way, doesn't help at all."
+    ]
+   ]
+  },
+  {
+   "id": "repair",
+   "start": 206.3269,
+   "dur": 12.6869,
+   "vo": "vo/repair.mp3",
+   "voOff": 0.1,
+   "voDur": 11.9869,
+   "sents": [
+    [
+     0.1,
+     2.4007,
+     "But every night, something amazing happened."
+    ],
+    [
+     2.7207,
+     7.2066,
+     "The defenders came out with wood, earth, barrels, and bare hands, and patched the holes."
+    ],
+    [
+     7.5266,
+     9.6725,
+     "By morning, the wall was standing again."
+    ],
+    [
+     9.9925,
+     12.0869,
+     "For weeks, the city refused to fall."
+    ]
+   ]
+  },
+  {
+   "id": "chain",
+   "start": 219.0138,
+   "dur": 11.7787,
+   "vo": "vo/chain.mp3",
+   "voOff": 0.1,
+   "voDur": 11.2787,
+   "sents": [
+    [
+     0.1,
+     2.0597,
+     "There was another problem for Mehmed."
+    ],
+    [
+     2.3797,
+     3.6153,
+     "The Golden Horn."
+    ],
+    [
+     3.9353,
+     9.3753,
+     "The defenders had stretched a giant iron chain across its entrance, floating on wooden logs."
+    ],
+    [
+     9.6953,
+     11.3787,
+     "No Ottoman ship could get in."
+    ]
+   ]
+  },
+  {
+   "id": "plan",
+   "start": 230.7925,
+   "dur": 8.3199,
+   "vo": "vo/plan.mp3",
+   "voOff": 0.1,
+   "voDur": 7.7199,
+   "sents": [
+    [
+     0.1,
+     3.5738,
+     "So Mehmed came up with a plan that sounded completely crazy."
+    ],
+    [
+     3.8938,
+     5.9895,
+     "If the ships couldn't sail into the harbor..."
+    ],
+    [
+     6.3095,
+     7.8199,
+     "they would go over the hill."
+    ]
+   ]
+  },
+  {
+   "id": "tracks",
+   "start": 239.1125,
+   "dur": 12.3084,
+   "vo": "vo/tracks.mp3",
+   "voOff": 0.1,
+   "voDur": 11.8084,
+   "sents": [
+    [
+     0.1,
+     5.5307,
+     "His workers built a road of wooden tracks behind the town of Galata, and covered it with grease."
+    ],
+    [
+     5.8507,
+     11.9084,
+     "Then, on the twenty second of April, teams of men and oxen started pulling ships out of the water and up the hill."
+    ]
+   ]
+  },
+  {
+   "id": "drag",
+   "start": 251.4208,
+   "dur": 9.4267,
+   "vo": "vo/drag.mp3",
+   "voOff": 0.1,
+   "voDur": 8.9267,
+   "sents": [
+    [
+     0.1,
+     4.4582,
+     "Dozens of ships, maybe around seventy, slid over the land like giant sleds."
+    ],
+    [
+     4.7782,
+     9.0267,
+     "Sailors even sat in them with their sails up, as if they were still at sea."
+    ]
+   ]
+  },
+  {
+   "id": "reveal",
+   "start": 260.8475,
+   "dur": 11.2463,
+   "vo": "vo/reveal.mp3",
+   "voOff": 0.1,
+   "voDur": 10.1463,
+   "sents": [
+    [
+     0.1,
+     4.1032,
+     "The next morning, the defenders looked out at the Golden Horn, and there they were."
+    ],
+    [
+     4.4232,
+     7.4035,
+     "An Ottoman fleet, inside the harbor, behind the chain."
+    ],
+    [
+     7.7235,
+     10.2463,
+     "My mouth stayed open for about ten minutes."
+    ]
+   ]
+  },
+  {
+   "id": "night",
+   "start": 272.0938,
+   "dur": 11.1935,
+   "vo": "vo/night.mp3",
+   "voOff": 0.1,
+   "voDur": 10.5935,
+   "sents": [
+    [
+     0.1,
+     2.2517,
+     "By late May, everyone could feel it."
+    ],
+    [
+     2.5717,
+     4.1964,
+     "The final attack was coming."
+    ],
+    [
+     4.5164,
+     10.6935,
+     "The night before, the people of Constantinople gathered in Hagia Sophia to pray together, one last time."
+    ]
+   ]
+  },
+  {
+   "id": "dawn",
+   "start": 283.2873,
+   "dur": 12.8527,
+   "vo": "vo/dawn.mp3",
+   "voOff": 0.1,
+   "voDur": 12.3527,
+   "sents": [
+    [
+     0.1,
+     6.8804,
+     "Then, in the dark hours before dawn on the twenty ninth of May, 1453, the drums began."
+    ],
+    [
+     7.2004,
+     9.3503,
+     "The Ottoman army attacked in waves."
+    ],
+    [
+     9.6703,
+     12.4527,
+     "First one, then another, then the elite Janissaries."
+    ]
+   ]
+  },
+  {
+   "id": "battle",
+   "start": 296.1399,
+   "dur": 11.3938,
+   "vo": "vo/battle.mp3",
+   "voOff": 0.1,
+   "voDur": 10.8938,
+   "sents": [
+    [
+     0.1,
+     2.1474,
+     "The defenders held on for hours."
+    ],
+    [
+     2.4674,
+     6.0906,
+     "Arrows, stones, fire, and the sound of metal on metal everywhere."
+    ],
+    [
+     6.4106,
+     9.1145,
+     "I ran through the streets, looking for anywhere safe."
+    ],
+    [
+     9.4345,
+     10.9938,
+     "There wasn't anywhere safe."
+    ]
+   ]
+  },
+  {
+   "id": "break",
+   "start": 307.5338,
+   "dur": 10.3114,
+   "vo": "vo/break.mp3",
+   "voOff": 0.1,
+   "voDur": 9.8114,
+   "sents": [
+    [
+     0.1,
+     3.2125,
+     "Then Giustiniani was badly wounded and carried away."
+    ],
+    [
+     3.5325,
+     5.1252,
+     "The defenders lost heart."
+    ],
+    [
+     5.4452,
+     9.9114,
+     "Ottoman soldiers reached the top of the walls and raised their flags over a tower."
+    ]
+   ]
+  },
+  {
+   "id": "emperorend",
+   "start": 317.8452,
+   "dur": 12.4505,
+   "vo": "vo/emperorend.mp3",
+   "voOff": 0.1,
+   "voDur": 9.7505,
+   "sents": [
+    [
+     0.1,
+     4.5201,
+     "Constantine the Eleventh, the last Byzantine emperor, was never seen again."
+    ],
+    [
+     4.8401,
+     9.8505,
+     "Most historians believe he died fighting near the walls, alongside his soldiers."
+    ]
+   ]
+  },
+  {
+   "id": "enter",
+   "start": 330.2957,
+   "dur": 8.259,
+   "vo": "vo/enter.mp3",
+   "voOff": 0.1,
+   "voDur": 7.759,
+   "sents": [
+    [
+     0.1,
+     2.4783,
+     "That afternoon, Mehmed rode into the city."
+    ],
+    [
+     2.7983,
+     5.5953,
+     "He was now known by a new name: Mehmed the Conqueror."
+    ],
+    [
+     5.9152,
+     7.859,
+     "He went straight to Hagia Sophia."
+    ]
+   ]
+  },
+  {
+   "id": "mosque",
+   "start": 338.5546,
+   "dur": 10.7771,
+   "vo": "vo/mosque.mp3",
+   "voOff": 0.1,
+   "voDur": 10.1771,
+   "sents": [
+    [
+     0.1,
+     2.9953,
+     "Soon, the great church was converted into a mosque."
+    ],
+    [
+     3.3153,
+     5.9032,
+     "Over the years, minarets rose around its dome."
+    ],
+    [
+     6.2232,
+     10.2771,
+     "Almost nine hundred years after it was built, its story changed forever."
+    ]
+   ]
+  },
+  {
+   "id": "rebuild",
+   "start": 349.3317,
+   "dur": 12.1129,
+   "vo": "vo/rebuild.mp3",
+   "voOff": 0.1,
+   "voDur": 11.6129,
+   "sents": [
+    [
+     0.1,
+     2.9304,
+     "Mehmed made the city the new capital of his empire."
+    ],
+    [
+     3.2504,
+     8.0608,
+     "He brought in new people, built markets, schools, and a magnificent palace called Topkapi."
+    ],
+    [
+     8.3808,
+     11.7129,
+     "Over time, the city became known to the world as Istanbul."
+    ]
+   ]
+  },
+  {
+   "id": "meaning",
+   "start": 361.4446,
+   "dur": 9.0434,
+   "vo": "vo/meaning.mp3",
+   "voOff": 0.1,
+   "voDur": 8.5434,
+   "sents": [
+    [
+     0.1,
+     4.2277,
+     "And the Byzantine Empire, the last piece of the Roman Empire, was gone."
+    ],
+    [
+     4.5477,
+     8.6434,
+     "Some historians even use this date to mark the end of the Middle Ages."
+    ]
+   ]
+  },
+  {
+   "id": "watch",
+   "start": 370.488,
+   "dur": 13.8882,
+   "vo": "vo/watch.mp3",
+   "voOff": 0.1,
+   "voDur": 12.5882,
+   "sents": [
+    [
+     0.1,
+     3.2205,
+     "I stood on the walls and watched the city change around me."
+    ],
+    [
+     3.5405,
+     4.8674,
+     "Some people cried."
+    ],
+    [
+     5.1874,
+     6.5371,
+     "Some people cheered."
+    ],
+    [
+     6.8571,
+     9.9957,
+     "And I realized that history is never just one story."
+    ],
+    [
+     10.3157,
+     12.6882,
+     "It's millions of them, all happening at once."
+    ]
+   ]
+  },
+  {
+   "id": "found",
+   "start": 384.3762,
+   "dur": 9.5119,
+   "vo": "vo/found.mp3",
+   "voOff": 0.1,
+   "voDur": 9.0119,
+   "sents": [
+    [
+     0.1,
+     1.2666,
+     "And then I saw it."
+    ],
+    [
+     1.5866,
+     5.9171,
+     "My time machine, sitting in a pile of rubble, its little green light still blinking."
+    ],
+    [
+     6.2371,
+     9.1119,
+     "I grabbed it, I hugged it, and I pressed the return button."
+    ]
+   ]
+  },
+  {
+   "id": "flash",
+   "start": 393.8881,
+   "dur": 9.8691,
+   "vo": "vo/flash.mp3",
+   "voOff": 0.1,
+   "voDur": 9.2691,
+   "sents": [
+    [
+     0.1,
+     1.7405,
+     "The machine started to shake."
+    ],
+    [
+     2.0605,
+     3.5294,
+     "The screen flashed red."
+    ],
+    [
+     3.8494,
+     5.7141,
+     "And then it showed my destination."
+    ],
+    [
+     6.0341,
+     6.7363,
+     "France."
+    ],
+    [
+     7.0563,
+     9.3691,
+     "1789."
+    ]
+   ]
+  },
+  {
+   "id": "cliff",
+   "start": 403.7572,
+   "dur": 11.547,
+   "vo": "vo/cliff.mp3",
+   "voOff": 0.1,
+   "voDur": 10.447,
+   "sents": [
+    [
+     0.1,
+     0.7308,
+     "Wait."
+    ],
+    [
+     1.0508,
+     1.7632,
+     "France?"
+    ],
+    [
+     2.0832,
+     4.3209,
+     "1789?"
+    ],
+    [
+     4.6409,
+     6.1931,
+     "That's the French Revolution!"
+    ],
+    [
+     6.5131,
+     7.6867,
+     "No, no, no."
+    ],
+    [
+     8.0067,
+     9.0243,
+     "I said home!"
+    ],
+    [
+     9.3443,
+     10.547,
+     "Not revolution!"
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 415.3042,
+   "dur": 8.0171,
+   "vo": "vo/outro.mp3",
+   "voOff": 0.1,
+   "voDur": 6.9171,
+   "sents": [
+    [
+     0.1,
+     3.8273,
+     "If you want to see what happens next, subscribe to Red Cap History."
+    ],
+    [
+     4.1473,
+     7.0171,
+     "Because my time machine definitely needs a mechanic."
+    ]
+   ]
+  },
+  {
+   "id": "endcard",
+   "start": 423.3214,
+   "dur": 7.0,
+   "vo": null,
+   "voOff": 0,
+   "voDur": 0,
+   "sents": []
+  }
+ ]
+}
