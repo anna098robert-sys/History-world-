@@ -1,0 +1,1070 @@
+{
+ "fps": 30,
+ "total": 412.0887,
+ "frames": 12363,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "dur": 20.1682,
+   "vo": "vo/hook.mp3",
+   "voOff": 0.1,
+   "voDur": 19.6682,
+   "sents": [
+    [
+     0.1,
+     3.0131,
+     "Mount Vesuvius is exploding right in front of me."
+    ],
+    [
+     3.3331,
+     5.9969,
+     "A column of ash is shooting miles into the sky."
+    ],
+    [
+     6.3169,
+     7.7144,
+     "The ground is shaking."
+    ],
+    [
+     8.0344,
+     9.5052,
+     "The sun is disappearing."
+    ],
+    [
+     9.8252,
+     15.1733,
+     "And I'm standing in the middle of an ancient Roman city that has no idea it's about to vanish."
+    ],
+    [
+     15.4933,
+     16.8829,
+     "How did I end up here?"
+    ],
+    [
+     17.2029,
+     17.8843,
+     "Well..."
+    ],
+    [
+     18.2043,
+     19.7682,
+     "it's kind of a long story."
+    ]
+   ]
+  },
+  {
+   "id": "title",
+   "start": 20.1682,
+   "dur": 4.5,
+   "vo": null,
+   "voOff": 0,
+   "voDur": 0,
+   "sents": []
+  },
+  {
+   "id": "arrive",
+   "start": 24.6682,
+   "dur": 12.4411,
+   "vo": "vo/arrive.mp3",
+   "voOff": 0.1,
+   "voDur": 11.8411,
+   "sents": [
+    [
+     0.1,
+     1.2256,
+     "Let me rewind."
+    ],
+    [
+     1.5456,
+     3.9578,
+     "Yesterday, I fixed my old time machine."
+    ],
+    [
+     4.2778,
+     6.1262,
+     "Or at least, I thought I fixed it."
+    ],
+    [
+     6.4462,
+     10.9257,
+     "I set the dial to somewhere sunny and relaxing, pressed the big red button, and..."
+    ],
+    [
+     11.2457,
+     11.9411,
+     "whoosh."
+    ]
+   ]
+  },
+  {
+   "id": "welcome",
+   "start": 37.1093,
+   "dur": 11.8072,
+   "vo": "vo/welcome.mp3",
+   "voOff": 0.1,
+   "voDur": 11.3072,
+   "sents": [
+    [
+     0.1,
+     3.6555,
+     "I landed in a busy street full of people in tunics and sandals."
+    ],
+    [
+     3.9755,
+     5.7632,
+     "Shops, carts, painted walls."
+    ],
+    [
+     6.0832,
+     11.4072,
+     "This was Pompeii, a Roman town near the Bay of Naples, in the year 79 AD."
+    ]
+   ]
+  },
+  {
+   "id": "city",
+   "start": 48.9165,
+   "dur": 11.3078,
+   "vo": "vo/city.mp3",
+   "voOff": 0.1,
+   "voDur": 10.8078,
+   "sents": [
+    [
+     0.1,
+     1.1172,
+     "And honestly?"
+    ],
+    [
+     1.4372,
+     2.6261,
+     "It was amazing."
+    ],
+    [
+     2.9461,
+     5.3788,
+     "Somewhere around ten thousand people lived here."
+    ],
+    [
+     5.6988,
+     10.9078,
+     "There were bakeries, taverns, a theater, public baths, and fountains on almost every corner."
+    ]
+   ]
+  },
+  {
+   "id": "market",
+   "start": 60.2242,
+   "dur": 10.8868,
+   "vo": "vo/market.mp3",
+   "voOff": 0.1,
+   "voDur": 10.3868,
+   "sents": [
+    [
+     0.1,
+     1.9938,
+     "The street food was incredible."
+    ],
+    [
+     2.3138,
+     8.2958,
+     "Pompeii had dozens of little food counters called thermopolia, where you could grab hot food on the go."
+    ],
+    [
+     8.6158,
+     10.4868,
+     "Basically, ancient fast food."
+    ]
+   ]
+  },
+  {
+   "id": "bakery",
+   "start": 71.1111,
+   "dur": 14.1077,
+   "vo": "vo/bakery.mp3",
+   "voOff": 0.1,
+   "voDur": 13.5077,
+   "sents": [
+    [
+     0.1,
+     5.1982,
+     "I put my time machine down on a bakery counter, just for a second, to try some fresh bread."
+    ],
+    [
+     5.5182,
+     9.0446,
+     "It was round, cut into eight slices, and it smelled fantastic."
+    ],
+    [
+     9.3646,
+     10.4255,
+     "Big mistake."
+    ],
+    [
+     10.7455,
+     11.6997,
+     "Not the bread."
+    ],
+    [
+     12.0198,
+     13.6077,
+     "Leaving my time machine."
+    ]
+   ]
+  },
+  {
+   "id": "villa",
+   "start": 85.2188,
+   "dur": 13.6178,
+   "vo": "vo/villa.mp3",
+   "voOff": 0.1,
+   "voDur": 12.9178,
+   "sents": [
+    [
+     0.1,
+     8.0185,
+     "I wandered past beautiful houses with colorful wall paintings, quiet gardens, and a mosaic of a dog with the words: Cave canem."
+    ],
+    [
+     8.3385,
+     9.5869,
+     "Beware of the dog."
+    ],
+    [
+     9.9069,
+     13.0178,
+     "Even two thousand years ago, people had warning signs."
+    ]
+   ]
+  },
+  {
+   "id": "tremor",
+   "start": 98.8366,
+   "dur": 9.9467,
+   "vo": "vo/tremor.mp3",
+   "voOff": 0.1,
+   "voDur": 9.4467,
+   "sents": [
+    [
+     0.1,
+     1.9408,
+     "Then the ground started to tremble."
+    ],
+    [
+     2.2608,
+     3.4568,
+     "A little at first."
+    ],
+    [
+     3.7768,
+     4.9973,
+     "Then cups rattled."
+    ],
+    [
+     5.3172,
+     6.9258,
+     "Jars fell from the shelves."
+    ],
+    [
+     7.2458,
+     9.5467,
+     "People looked around, but nobody panicked."
+    ]
+   ]
+  },
+  {
+   "id": "quakes",
+   "start": 108.7833,
+   "dur": 8.9946,
+   "vo": "vo/quakes.mp3",
+   "voOff": 0.1,
+   "voDur": 8.4946,
+   "sents": [
+    [
+     0.1,
+     1.5872,
+     "Earthquakes weren't new here."
+    ],
+    [
+     1.9072,
+     8.5946,
+     "Seventeen years earlier, a powerful earthquake had damaged much of the town, and some buildings were still being repaired."
+    ]
+   ]
+  },
+  {
+   "id": "turn",
+   "start": 117.7779,
+   "dur": 12.1082,
+   "vo": "vo/turn.mp3",
+   "voOff": 0.1,
+   "voDur": 11.4082,
+   "sents": [
+    [
+     0.1,
+     1.4982,
+     "But this felt different."
+    ],
+    [
+     1.8182,
+     4.9785,
+     "Everyone slowly turned toward the mountain behind the city."
+    ],
+    [
+     5.2985,
+     6.51,
+     "Mount Vesuvius."
+    ],
+    [
+     6.83,
+     8.7354,
+     "And I realized something terrible."
+    ],
+    [
+     9.0554,
+     11.5082,
+     "Hardly anyone here knew it was a volcano."
+    ]
+   ]
+  },
+  {
+   "id": "erupt",
+   "start": 129.8861,
+   "dur": 9.6863,
+   "vo": "vo/erupt.mp3",
+   "voOff": 0.1,
+   "voDur": 8.5863,
+   "sents": [
+    [
+     0.1,
+     1.224,
+     "Then it happened."
+    ],
+    [
+     1.544,
+     3.7246,
+     "Around midday, the mountain exploded."
+    ],
+    [
+     4.0446,
+     8.6863,
+     "A gigantic column of ash and stone shot about thirty kilometers into the sky."
+    ]
+   ]
+  },
+  {
+   "id": "pliny",
+   "start": 139.5724,
+   "dur": 12.4347,
+   "vo": "vo/pliny.mp3",
+   "voOff": 0.1,
+   "voDur": 11.9347,
+   "sents": [
+    [
+     0.1,
+     3.9229,
+     "Across the bay, a teenager named Pliny the Younger watched it happen."
+    ],
+    [
+     4.2429,
+     8.5325,
+     "Years later, he wrote that the cloud looked like a giant umbrella pine tree."
+    ],
+    [
+     8.8525,
+     12.0347,
+     "His letters are the only eyewitness account that survives."
+    ]
+   ]
+  },
+  {
+   "id": "date",
+   "start": 152.0071,
+   "dur": 11.4558,
+   "vo": "vo/date.mp3",
+   "voOff": 0.1,
+   "voDur": 10.8558,
+   "sents": [
+    [
+     0.1,
+     3.0369,
+     "By the way, historians still debate the exact date."
+    ],
+    [
+     3.3569,
+     6.3151,
+     "For centuries, it was said to be the twenty fourth of August."
+    ],
+    [
+     6.6351,
+     10.9558,
+     "But newer evidence suggests it may have been in the autumn, possibly October."
+    ]
+   ]
+  },
+  {
+   "id": "ashfall",
+   "start": 163.4629,
+   "dur": 9.5143,
+   "vo": "vo/ashfall.mp3",
+   "voOff": 0.1,
+   "voDur": 9.0143,
+   "sents": [
+    [
+     0.1,
+     2.8662,
+     "Within minutes, the sky over Pompeii turned black."
+    ],
+    [
+     3.1862,
+     4.1621,
+     "Not cloudy."
+    ],
+    [
+     4.4821,
+     5.1043,
+     "Black."
+    ],
+    [
+     5.4242,
+     9.1143,
+     "Tiny stones of pumice and ash started raining down on the streets."
+    ]
+   ]
+  },
+  {
+   "id": "roofs",
+   "start": 172.9772,
+   "dur": 9.2112,
+   "vo": "vo/roofs.mp3",
+   "voOff": 0.1,
+   "voDur": 8.7112,
+   "sents": [
+    [
+     0.1,
+     3.2707,
+     "It piled up on the rooftops, higher and higher, for hours."
+    ],
+    [
+     3.5907,
+     5.4397,
+     "Some roofs collapsed under the weight."
+    ],
+    [
+     5.7597,
+     8.8112,
+     "People tied pillows to their heads and ran for shelter."
+    ]
+   ]
+  },
+  {
+   "id": "flee",
+   "start": 182.1885,
+   "dur": 9.2494,
+   "vo": "vo/flee.mp3",
+   "voOff": 0.1,
+   "voDur": 8.7494,
+   "sents": [
+    [
+     0.1,
+     2.9037,
+     "Many people grabbed what they could and left the city."
+    ],
+    [
+     3.2237,
+     8.8494,
+     "Historians believe that many, maybe even most, of the people escaped during these first hours."
+    ]
+   ]
+  },
+  {
+   "id": "search",
+   "start": 191.4379,
+   "dur": 10.147,
+   "vo": "vo/search.mp3",
+   "voOff": 0.1,
+   "voDur": 9.647,
+   "sents": [
+    [
+     0.1,
+     0.8402,
+     "And me?"
+    ],
+    [
+     1.1603,
+     2.9972,
+     "I was running back to the bakery."
+    ],
+    [
+     3.3172,
+     4.4631,
+     "My time machine!"
+    ],
+    [
+     4.7831,
+     5.7277,
+     "It was gone."
+    ],
+    [
+     6.0477,
+     9.747,
+     "The counter was empty, and the street was disappearing under the ash."
+    ]
+   ]
+  },
+  {
+   "id": "panic",
+   "start": 201.5848,
+   "dur": 11.9869,
+   "vo": "vo/panic.mp3",
+   "voOff": 0.1,
+   "voDur": 11.2869,
+   "sents": [
+    [
+     0.1,
+     1.4178,
+     "I searched everywhere."
+    ],
+    [
+     1.7378,
+     2.683,
+     "Under carts."
+    ],
+    [
+     3.003,
+     4.3083,
+     "Behind columns."
+    ],
+    [
+     4.6283,
+     5.8249,
+     "Inside a tavern."
+    ],
+    [
+     6.1449,
+     11.3869,
+     "I even asked a very confused baker, who had much bigger problems than my missing gadget."
+    ]
+   ]
+  },
+  {
+   "id": "night",
+   "start": 213.5717,
+   "dur": 9.093,
+   "vo": "vo/night.mp3",
+   "voOff": 0.1,
+   "voDur": 8.493,
+   "sents": [
+    [
+     0.1,
+     1.9162,
+     "The ash kept falling all night."
+    ],
+    [
+     2.2362,
+     4.2426,
+     "Lightning flickered inside the cloud."
+    ],
+    [
+     4.5626,
+     6.311,
+     "The ground shook again and again."
+    ],
+    [
+     6.631,
+     8.593,
+     "It was the longest night of my life."
+    ]
+   ]
+  },
+  {
+   "id": "surge",
+   "start": 222.6647,
+   "dur": 12.381,
+   "vo": "vo/surge.mp3",
+   "voOff": 0.1,
+   "voDur": 11.881,
+   "sents": [
+    [
+     0.1,
+     4.5824,
+     "Then, early the next morning, something even more terrifying came down the mountain."
+    ],
+    [
+     4.9024,
+     6.4417,
+     "A pyroclastic surge."
+    ],
+    [
+     6.7617,
+     11.981,
+     "A rolling cloud of super hot gas and ash, moving faster than any person could run."
+    ]
+   ]
+  },
+  {
+   "id": "nowhere",
+   "start": 235.0457,
+   "dur": 7.6553,
+   "vo": "vo/nowhere.mp3",
+   "voOff": 0.1,
+   "voDur": 7.0553,
+   "sents": [
+    [
+     0.1,
+     1.5473,
+     "There was nowhere to hide."
+    ],
+    [
+     1.8673,
+     7.1553,
+     "I ran through the dark streets, looking for any way out, while the cloud swept toward the city walls."
+    ]
+   ]
+  },
+  {
+   "id": "respect",
+   "start": 242.701,
+   "dur": 15.1604,
+   "vo": "vo/respect.mp3",
+   "voOff": 0.1,
+   "voDur": 12.4604,
+   "sents": [
+    [
+     0.1,
+     1.548,
+     "Not everyone escaped."
+    ],
+    [
+     1.868,
+     6.4317,
+     "Archaeologists have found the remains of more than a thousand people in Pompeii."
+    ],
+    [
+     6.7517,
+     10.4548,
+     "They were real people, with families, homes, and plans for tomorrow."
+    ],
+    [
+     10.7748,
+     12.5604,
+     "We remember them with respect."
+    ]
+   ]
+  },
+  {
+   "id": "recall",
+   "start": 257.8614,
+   "dur": 10.5569,
+   "vo": "vo/recall.mp3",
+   "voOff": 0.1,
+   "voDur": 9.9569,
+   "sents": [
+    [
+     0.1,
+     3.4423,
+     "And just before the cloud reached me, I felt a strange tingle."
+    ],
+    [
+     3.7623,
+     5.2909,
+     "My cap started to glow."
+    ],
+    [
+     5.6109,
+     6.9763,
+     "Emergency recall!"
+    ],
+    [
+     7.2963,
+     10.0569,
+     "I'd completely forgotten I installed that feature."
+    ]
+   ]
+  },
+  {
+   "id": "buried",
+   "start": 268.4183,
+   "dur": 12.2615,
+   "vo": "vo/buried.mp3",
+   "voOff": 0.1,
+   "voDur": 11.6615,
+   "sents": [
+    [
+     0.1,
+     2.26,
+     "When the dust settled, Pompeii was gone."
+    ],
+    [
+     2.58,
+     6.3432,
+     "The whole city lay buried under four to six meters of ash and stone."
+    ],
+    [
+     6.6632,
+     7.965,
+     "Grass grew over it."
+    ],
+    [
+     8.285,
+     9.3319,
+     "Then farms."
+    ],
+    [
+     9.6519,
+     11.7615,
+     "Even its location was forgotten."
+    ]
+   ]
+  },
+  {
+   "id": "centuries",
+   "start": 280.6797,
+   "dur": 4.0171,
+   "vo": "vo/centuries.mp3",
+   "voOff": 0.1,
+   "voDur": 3.3171,
+   "sents": [
+    [
+     0.1,
+     3.4171,
+     "For almost seventeen centuries, the city slept underground."
+    ]
+   ]
+  },
+  {
+   "id": "rediscover",
+   "start": 284.6968,
+   "dur": 11.8806,
+   "vo": "vo/rediscover.mp3",
+   "voOff": 0.1,
+   "voDur": 11.2806,
+   "sents": [
+    [
+     0.1,
+     5.4348,
+     "Then, in seventeen forty eight, workers began digging, and the lost city started to reappear."
+    ],
+    [
+     5.7548,
+     8.4987,
+     "At first, nobody was even sure it was Pompeii."
+    ],
+    [
+     8.8187,
+     11.3806,
+     "Then they found an inscription with the town's name."
+    ]
+   ]
+  },
+  {
+   "id": "modern",
+   "start": 296.5775,
+   "dur": 10.4452,
+   "vo": "vo/modern.mp3",
+   "voOff": 0.1,
+   "voDur": 9.8452,
+   "sents": [
+    [
+     0.1,
+     1.5273,
+     "And that's where I landed."
+    ],
+    [
+     1.8473,
+     9.9452,
+     "Not in my bedroom, but in modern day Pompeii, surrounded by tourists and archaeologists with brushes, trowels, and very careful hands."
+    ]
+   ]
+  },
+  {
+   "id": "capsule",
+   "start": 307.0226,
+   "dur": 7.5472,
+   "vo": "vo/capsule.mp3",
+   "voOff": 0.1,
+   "voDur": 7.0472,
+   "sents": [
+    [
+     0.1,
+     1.6236,
+     "Here's the biggest twist."
+    ],
+    [
+     1.9436,
+     5.0909,
+     "The same ash that destroyed Pompeii also preserved it."
+    ],
+    [
+     5.4109,
+     7.1472,
+     "Like a giant time capsule."
+    ]
+   ]
+  },
+  {
+   "id": "streets",
+   "start": 314.5698,
+   "dur": 8.0659,
+   "vo": "vo/streets.mp3",
+   "voOff": 0.1,
+   "voDur": 7.5659,
+   "sents": [
+    [
+     0.1,
+     7.6659,
+     "The streets are still there, with deep ruts from cart wheels and big stepping stones, so people could cross without getting their sandals dirty."
+    ]
+   ]
+  },
+  {
+   "id": "frescoes",
+   "start": 322.6357,
+   "dur": 7.9638,
+   "vo": "vo/frescoes.mp3",
+   "voOff": 0.1,
+   "voDur": 7.4638,
+   "sents": [
+    [
+     0.1,
+     3.0639,
+     "The wall paintings still glow with deep Pompeian red."
+    ],
+    [
+     3.3839,
+     7.5638,
+     "Gardens, gods, birds, and even portraits of real couples who lived here."
+    ]
+   ]
+  },
+  {
+   "id": "shops",
+   "start": 330.5995,
+   "dur": 10.9135,
+   "vo": "vo/shops.mp3",
+   "voOff": 0.1,
+   "voDur": 10.4135,
+   "sents": [
+    [
+     0.1,
+     2.1585,
+     "Food counters still have their jars."
+    ],
+    [
+     2.4785,
+     6.5769,
+     "In one bakery, archaeologists found loaves of bread still in the oven."
+    ],
+    [
+     6.8969,
+     8.1953,
+     "Eighty one of them."
+    ],
+    [
+     8.5153,
+     10.5135,
+     "Burned to charcoal, but still there."
+    ]
+   ]
+  },
+  {
+   "id": "graffiti",
+   "start": 341.513,
+   "dur": 13.4813,
+   "vo": "vo/graffiti.mp3",
+   "voOff": 0.1,
+   "voDur": 12.9813,
+   "sents": [
+    [
+     0.1,
+     2.035,
+     "And the walls are covered in writing."
+    ],
+    [
+     2.355,
+     3.6898,
+     "Election slogans."
+    ],
+    [
+     4.0098,
+     4.9839,
+     "Shop ads."
+    ],
+    [
+     5.3039,
+     5.9865,
+     "Jokes."
+    ],
+    [
+     6.3065,
+     7.7223,
+     "Messages to friends."
+    ],
+    [
+     8.0423,
+     13.0813,
+     "Somebody even wrote: I'm amazed, wall, that you haven't collapsed under all this graffiti."
+    ]
+   ]
+  },
+  {
+   "id": "objects",
+   "start": 354.9943,
+   "dur": 9.9644,
+   "vo": "vo/objects.mp3",
+   "voOff": 0.1,
+   "voDur": 9.2644,
+   "sents": [
+    [
+     0.1,
+     3.1503,
+     "Lamps, coins, cooking pots, jewelry, medical tools."
+    ],
+    [
+     3.4703,
+     6.0227,
+     "Everyday life, frozen in a single moment."
+    ],
+    [
+     6.3427,
+     9.3644,
+     "And about a third of the city still hasn't been excavated."
+    ]
+   ]
+  },
+  {
+   "id": "found",
+   "start": 364.9587,
+   "dur": 12.062,
+   "vo": "vo/found.mp3",
+   "voOff": 0.1,
+   "voDur": 11.562,
+   "sents": [
+    [
+     0.1,
+     4.5752,
+     "And then, in a corner of the old bakery, under a thin layer of dust, I saw it."
+    ],
+    [
+     4.8952,
+     6.9105,
+     "A little wooden box with a red lever."
+    ],
+    [
+     7.2305,
+     8.3765,
+     "My time machine!"
+    ],
+    [
+     8.6965,
+     11.662,
+     "It had been waiting for me for almost two thousand years."
+    ]
+   ]
+  },
+  {
+   "id": "press",
+   "start": 377.0207,
+   "dur": 10.503,
+   "vo": "vo/press.mp3",
+   "voOff": 0.1,
+   "voDur": 9.903,
+   "sents": [
+    [
+     0.1,
+     1.1322,
+     "It still worked!"
+    ],
+    [
+     1.4522,
+     2.97,
+     "I set the dial to home."
+    ],
+    [
+     3.29,
+     4.509,
+     "I pressed the button."
+    ],
+    [
+     4.829,
+     7.3309,
+     "The screen flickered, and lit up with two words."
+    ],
+    [
+     7.6509,
+     8.3316,
+     "Paris."
+    ],
+    [
+     8.6516,
+     10.003,
+     "Seventeen eighty nine."
+    ]
+   ]
+  },
+  {
+   "id": "cliff",
+   "start": 387.5238,
+   "dur": 9.8483,
+   "vo": "vo/cliff.mp3",
+   "voOff": 0.1,
+   "voDur": 8.7483,
+   "sents": [
+    [
+     0.1,
+     0.7308,
+     "Wait."
+    ],
+    [
+     1.0508,
+     3.5108,
+     "Paris, 1789?"
+    ],
+    [
+     3.8307,
+     6.1412,
+     "Isn't that the year of the French Revolution?"
+    ],
+    [
+     6.4612,
+     7.2801,
+     "Oh no."
+    ],
+    [
+     7.6001,
+     8.8483,
+     "Oh no no no."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "start": 397.3721,
+   "dur": 7.7166,
+   "vo": "vo/outro.mp3",
+   "voOff": 0.1,
+   "voDur": 6.6166,
+   "sents": [
+    [
+     0.1,
+     3.8273,
+     "If you want to see what happens next, subscribe to Red Cap History."
+    ],
+    [
+     4.1473,
+     6.7166,
+     "Because history is never as calm as it looks."
+    ]
+   ]
+  },
+  {
+   "id": "endcard",
+   "start": 405.0887,
+   "dur": 7.0,
+   "vo": null,
+   "voOff": 0,
+   "voDur": 0,
+   "sents": []
+  }
+ ]
+}

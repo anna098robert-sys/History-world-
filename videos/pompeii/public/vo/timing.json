@@ -1,0 +1,973 @@
+[
+ {
+  "id": "hook",
+  "dur": 19.668166666666668,
+  "pause": 0.4,
+  "text": "Mount Vesuvius is exploding right in front of me. A column of ash is shooting miles into the sky. The ground is shaking. The sun is disappearing. And I'm standing in the middle of an ancient Roman city that has no idea it's about to vanish. How did I end up here? Well... it's kind of a long story.",
+  "sents": [
+   [
+    0.0,
+    2.9130833333333332,
+    "Mount Vesuvius is exploding right in front of me."
+   ],
+   [
+    3.233083333333333,
+    5.896916666666666,
+    "A column of ash is shooting miles into the sky."
+   ],
+   [
+    6.216916666666666,
+    7.614416666666666,
+    "The ground is shaking."
+   ],
+   [
+    7.9344166666666665,
+    9.405166666666666,
+    "The sun is disappearing."
+   ],
+   [
+    9.725166666666667,
+    15.073291666666666,
+    "And I'm standing in the middle of an ancient Roman city that has no idea it's about to vanish."
+   ],
+   [
+    15.393291666666666,
+    16.782916666666665,
+    "How did I end up here?"
+   ],
+   [
+    17.102916666666665,
+    17.784291666666665,
+    "Well..."
+   ],
+   [
+    18.104291666666665,
+    19.668166666666664,
+    "it's kind of a long story."
+   ]
+  ]
+ },
+ {
+  "id": "arrive",
+  "dur": 11.841125,
+  "pause": 0.5,
+  "text": "Let me rewind. Yesterday, I fixed my old time machine. Or at least, I thought I fixed it. I set the dial to somewhere sunny and relaxing, pressed the big red button, and... whoosh.",
+  "sents": [
+   [
+    0.0,
+    1.1255833333333334,
+    "Let me rewind."
+   ],
+   [
+    1.4455833333333334,
+    3.857791666666667,
+    "Yesterday, I fixed my old time machine."
+   ],
+   [
+    4.177791666666667,
+    6.02625,
+    "Or at least, I thought I fixed it."
+   ],
+   [
+    6.3462499999999995,
+    10.825708333333333,
+    "I set the dial to somewhere sunny and relaxing, pressed the big red button, and..."
+   ],
+   [
+    11.145708333333333,
+    11.841125,
+    "whoosh."
+   ]
+  ]
+ },
+ {
+  "id": "welcome",
+  "dur": 11.307208333333334,
+  "pause": 0.4,
+  "text": "I landed in a busy street full of people in tunics and sandals. Shops, carts, painted walls. This was Pompeii, a Roman town near the Bay of Naples, in the year 79 AD.",
+  "sents": [
+   [
+    0.0,
+    3.555458333333333,
+    "I landed in a busy street full of people in tunics and sandals."
+   ],
+   [
+    3.875458333333333,
+    5.663208333333333,
+    "Shops, carts, painted walls."
+   ],
+   [
+    5.983208333333333,
+    11.307208333333332,
+    "This was Pompeii, a Roman town near the Bay of Naples, in the year 79 AD."
+   ]
+  ]
+ },
+ {
+  "id": "city",
+  "dur": 10.80775,
+  "pause": 0.4,
+  "text": "And honestly? It was amazing. Somewhere around ten thousand people lived here. There were bakeries, taverns, a theater, public baths, and fountains on almost every corner.",
+  "sents": [
+   [
+    0.0,
+    1.0172083333333333,
+    "And honestly?"
+   ],
+   [
+    1.3372083333333333,
+    2.5260833333333332,
+    "It was amazing."
+   ],
+   [
+    2.8460833333333335,
+    5.278833333333333,
+    "Somewhere around ten thousand people lived here."
+   ],
+   [
+    5.598833333333333,
+    10.80775,
+    "There were bakeries, taverns, a theater, public baths, and fountains on almost every corner."
+   ]
+  ]
+ },
+ {
+  "id": "market",
+  "dur": 10.386833333333334,
+  "pause": 0.4,
+  "text": "The street food was incredible. Pompeii had dozens of little food counters called thermopolia, where you could grab hot food on the go. Basically, ancient fast food.",
+  "sents": [
+   [
+    0.0,
+    1.8937916666666668,
+    "The street food was incredible."
+   ],
+   [
+    2.213791666666667,
+    8.195833333333333,
+    "Pompeii had dozens of little food counters called thermopolia, where you could grab hot food on the go."
+   ],
+   [
+    8.515833333333333,
+    10.386833333333334,
+    "Basically, ancient fast food."
+   ]
+  ]
+ },
+ {
+  "id": "bakery",
+  "dur": 13.507666666666667,
+  "pause": 0.5,
+  "text": "I put my time machine down on a bakery counter, just for a second, to try some fresh bread. It was round, cut into eight slices, and it smelled fantastic. Big mistake. Not the bread. Leaving my time machine.",
+  "sents": [
+   [
+    0.0,
+    5.098208333333333,
+    "I put my time machine down on a bakery counter, just for a second, to try some fresh bread."
+   ],
+   [
+    5.418208333333333,
+    8.944625,
+    "It was round, cut into eight slices, and it smelled fantastic."
+   ],
+   [
+    9.264624999999999,
+    10.325541666666666,
+    "Big mistake."
+   ],
+   [
+    10.645541666666666,
+    11.59975,
+    "Not the bread."
+   ],
+   [
+    11.91975,
+    13.507666666666667,
+    "Leaving my time machine."
+   ]
+  ]
+ },
+ {
+  "id": "villa",
+  "dur": 12.917833333333334,
+  "pause": 0.6,
+  "text": "I wandered past beautiful houses with colorful wall paintings, quiet gardens, and a mosaic of a dog with the words: Cave canem. Beware of the dog. Even two thousand years ago, people had warning signs.",
+  "sents": [
+   [
+    0.0,
+    7.918458333333334,
+    "I wandered past beautiful houses with colorful wall paintings, quiet gardens, and a mosaic of a dog with the words: Cave canem."
+   ],
+   [
+    8.238458333333334,
+    9.486916666666668,
+    "Beware of the dog."
+   ],
+   [
+    9.806916666666668,
+    12.917833333333334,
+    "Even two thousand years ago, people had warning signs."
+   ]
+  ]
+ },
+ {
+  "id": "tremor",
+  "dur": 9.44675,
+  "pause": 0.4,
+  "text": "Then the ground started to tremble. A little at first. Then cups rattled. Jars fell from the shelves. People looked around, but nobody panicked.",
+  "sents": [
+   [
+    0.0,
+    1.84075,
+    "Then the ground started to tremble."
+   ],
+   [
+    2.16075,
+    3.356791666666667,
+    "A little at first."
+   ],
+   [
+    3.676791666666667,
+    4.8972500000000005,
+    "Then cups rattled."
+   ],
+   [
+    5.21725,
+    6.8257916666666665,
+    "Jars fell from the shelves."
+   ],
+   [
+    7.145791666666667,
+    9.44675,
+    "People looked around, but nobody panicked."
+   ]
+  ]
+ },
+ {
+  "id": "quakes",
+  "dur": 8.494583333333333,
+  "pause": 0.4,
+  "text": "Earthquakes weren't new here. Seventeen years earlier, a powerful earthquake had damaged much of the town, and some buildings were still being repaired.",
+  "sents": [
+   [
+    0.0,
+    1.4871666666666667,
+    "Earthquakes weren't new here."
+   ],
+   [
+    1.8071666666666668,
+    8.494583333333333,
+    "Seventeen years earlier, a powerful earthquake had damaged much of the town, and some buildings were still being repaired."
+   ]
+  ]
+ },
+ {
+  "id": "turn",
+  "dur": 11.408166666666666,
+  "pause": 0.6,
+  "text": "But this felt different. Everyone slowly turned toward the mountain behind the city. Mount Vesuvius. And I realized something terrible. Hardly anyone here knew it was a volcano.",
+  "sents": [
+   [
+    0.0,
+    1.3982083333333333,
+    "But this felt different."
+   ],
+   [
+    1.7182083333333333,
+    4.8785,
+    "Everyone slowly turned toward the mountain behind the city."
+   ],
+   [
+    5.1985,
+    6.409958333333334,
+    "Mount Vesuvius."
+   ],
+   [
+    6.729958333333333,
+    8.635375,
+    "And I realized something terrible."
+   ],
+   [
+    8.955375,
+    11.408166666666666,
+    "Hardly anyone here knew it was a volcano."
+   ]
+  ]
+ },
+ {
+  "id": "erupt",
+  "dur": 8.586291666666666,
+  "pause": 0.6,
+  "text": "Then it happened. Around midday, the mountain exploded. A gigantic column of ash and stone shot about thirty kilometers into the sky.",
+  "sents": [
+   [
+    0.0,
+    1.124,
+    "Then it happened."
+   ],
+   [
+    1.4440000000000002,
+    3.6245833333333337,
+    "Around midday, the mountain exploded."
+   ],
+   [
+    3.944583333333333,
+    8.586291666666668,
+    "A gigantic column of ash and stone shot about thirty kilometers into the sky."
+   ]
+  ]
+ },
+ {
+  "id": "pliny",
+  "dur": 11.934708333333333,
+  "pause": 0.4,
+  "text": "Across the bay, a teenager named Pliny the Younger watched it happen. Years later, he wrote that the cloud looked like a giant umbrella pine tree. His letters are the only eyewitness account that survives.",
+  "sents": [
+   [
+    0.0,
+    3.8229166666666665,
+    "Across the bay, a teenager named Pliny the Younger watched it happen."
+   ],
+   [
+    4.142916666666666,
+    8.432500000000001,
+    "Years later, he wrote that the cloud looked like a giant umbrella pine tree."
+   ],
+   [
+    8.752500000000001,
+    11.934708333333335,
+    "His letters are the only eyewitness account that survives."
+   ]
+  ]
+ },
+ {
+  "id": "date",
+  "dur": 10.855833333333333,
+  "pause": 0.5,
+  "text": "By the way, historians still debate the exact date. For centuries, it was said to be the twenty fourth of August. But newer evidence suggests it may have been in the autumn, possibly October.",
+  "sents": [
+   [
+    0.0,
+    2.936875,
+    "By the way, historians still debate the exact date."
+   ],
+   [
+    3.256875,
+    6.215083333333333,
+    "For centuries, it was said to be the twenty fourth of August."
+   ],
+   [
+    6.535083333333333,
+    10.855833333333333,
+    "But newer evidence suggests it may have been in the autumn, possibly October."
+   ]
+  ]
+ },
+ {
+  "id": "ashfall",
+  "dur": 9.014291666666667,
+  "pause": 0.4,
+  "text": "Within minutes, the sky over Pompeii turned black. Not cloudy. Black. Tiny stones of pumice and ash started raining down on the streets.",
+  "sents": [
+   [
+    0.0,
+    2.766166666666667,
+    "Within minutes, the sky over Pompeii turned black."
+   ],
+   [
+    3.0861666666666667,
+    4.062125,
+    "Not cloudy."
+   ],
+   [
+    4.382125,
+    5.004250000000001,
+    "Black."
+   ],
+   [
+    5.32425,
+    9.014291666666667,
+    "Tiny stones of pumice and ash started raining down on the streets."
+   ]
+  ]
+ },
+ {
+  "id": "roofs",
+  "dur": 8.71125,
+  "pause": 0.4,
+  "text": "It piled up on the rooftops, higher and higher, for hours. Some roofs collapsed under the weight. People tied pillows to their heads and ran for shelter.",
+  "sents": [
+   [
+    0.0,
+    3.1706666666666665,
+    "It piled up on the rooftops, higher and higher, for hours."
+   ],
+   [
+    3.4906666666666664,
+    5.3397499999999996,
+    "Some roofs collapsed under the weight."
+   ],
+   [
+    5.65975,
+    8.71125,
+    "People tied pillows to their heads and ran for shelter."
+   ]
+  ]
+ },
+ {
+  "id": "flee",
+  "dur": 8.749416666666667,
+  "pause": 0.4,
+  "text": "Many people grabbed what they could and left the city. Historians believe that many, maybe even most, of the people escaped during these first hours.",
+  "sents": [
+   [
+    0.0,
+    2.8037083333333332,
+    "Many people grabbed what they could and left the city."
+   ],
+   [
+    3.123708333333333,
+    8.749416666666667,
+    "Historians believe that many, maybe even most, of the people escaped during these first hours."
+   ]
+  ]
+ },
+ {
+  "id": "search",
+  "dur": 9.646958333333334,
+  "pause": 0.4,
+  "text": "And me? I was running back to the bakery. My time machine! It was gone. The counter was empty, and the street was disappearing under the ash.",
+  "sents": [
+   [
+    0.0,
+    0.74025,
+    "And me?"
+   ],
+   [
+    1.06025,
+    2.8971666666666667,
+    "I was running back to the bakery."
+   ],
+   [
+    3.2171666666666665,
+    4.363083333333333,
+    "My time machine!"
+   ],
+   [
+    4.683083333333333,
+    5.6277083333333335,
+    "It was gone."
+   ],
+   [
+    5.947708333333333,
+    9.646958333333334,
+    "The counter was empty, and the street was disappearing under the ash."
+   ]
+  ]
+ },
+ {
+  "id": "panic",
+  "dur": 11.286875,
+  "pause": 0.6,
+  "text": "I searched everywhere. Under carts. Behind columns. Inside a tavern. I even asked a very confused baker, who had much bigger problems than my missing gadget.",
+  "sents": [
+   [
+    0.0,
+    1.31775,
+    "I searched everywhere."
+   ],
+   [
+    1.63775,
+    2.5830416666666665,
+    "Under carts."
+   ],
+   [
+    2.9030416666666667,
+    4.208291666666667,
+    "Behind columns."
+   ],
+   [
+    4.528291666666667,
+    5.724875000000001,
+    "Inside a tavern."
+   ],
+   [
+    6.044875,
+    11.286875,
+    "I even asked a very confused baker, who had much bigger problems than my missing gadget."
+   ]
+  ]
+ },
+ {
+  "id": "night",
+  "dur": 8.492958333333334,
+  "pause": 0.5,
+  "text": "The ash kept falling all night. Lightning flickered inside the cloud. The ground shook again and again. It was the longest night of my life.",
+  "sents": [
+   [
+    0.0,
+    1.8162083333333334,
+    "The ash kept falling all night."
+   ],
+   [
+    2.1362083333333333,
+    4.142583333333333,
+    "Lightning flickered inside the cloud."
+   ],
+   [
+    4.462583333333333,
+    6.210958333333333,
+    "The ground shook again and again."
+   ],
+   [
+    6.5309583333333325,
+    8.492958333333332,
+    "It was the longest night of my life."
+   ]
+  ]
+ },
+ {
+  "id": "surge",
+  "dur": 11.881,
+  "pause": 0.4,
+  "text": "Then, early the next morning, something even more terrifying came down the mountain. A pyroclastic surge. A rolling cloud of super hot gas and ash, moving faster than any person could run.",
+  "sents": [
+   [
+    0.0,
+    4.4824166666666665,
+    "Then, early the next morning, something even more terrifying came down the mountain."
+   ],
+   [
+    4.802416666666667,
+    6.341666666666667,
+    "A pyroclastic surge."
+   ],
+   [
+    6.661666666666667,
+    11.881,
+    "A rolling cloud of super hot gas and ash, moving faster than any person could run."
+   ]
+  ]
+ },
+ {
+  "id": "nowhere",
+  "dur": 7.055291666666666,
+  "pause": 0.5,
+  "text": "There was nowhere to hide. I ran through the dark streets, looking for any way out, while the cloud swept toward the city walls.",
+  "sents": [
+   [
+    0.0,
+    1.4472916666666666,
+    "There was nowhere to hide."
+   ],
+   [
+    1.7672916666666667,
+    7.055291666666667,
+    "I ran through the dark streets, looking for any way out, while the cloud swept toward the city walls."
+   ]
+  ]
+ },
+ {
+  "id": "respect",
+  "dur": 12.460416666666667,
+  "pause": 1.0,
+  "text": "Not everyone escaped. Archaeologists have found the remains of more than a thousand people in Pompeii. They were real people, with families, homes, and plans for tomorrow. We remember them with respect.",
+  "sents": [
+   [
+    0.0,
+    1.448,
+    "Not everyone escaped."
+   ],
+   [
+    1.768,
+    6.331708333333333,
+    "Archaeologists have found the remains of more than a thousand people in Pompeii."
+   ],
+   [
+    6.651708333333334,
+    10.354833333333334,
+    "They were real people, with families, homes, and plans for tomorrow."
+   ],
+   [
+    10.674833333333334,
+    12.460416666666667,
+    "We remember them with respect."
+   ]
+  ]
+ },
+ {
+  "id": "recall",
+  "dur": 9.956875,
+  "pause": 0.5,
+  "text": "And just before the cloud reached me, I felt a strange tingle. My cap started to glow. Emergency recall! I'd completely forgotten I installed that feature.",
+  "sents": [
+   [
+    0.0,
+    3.3422916666666667,
+    "And just before the cloud reached me, I felt a strange tingle."
+   ],
+   [
+    3.6622916666666665,
+    5.190875,
+    "My cap started to glow."
+   ],
+   [
+    5.510875,
+    6.876250000000001,
+    "Emergency recall!"
+   ],
+   [
+    7.196250000000001,
+    9.956875,
+    "I'd completely forgotten I installed that feature."
+   ]
+  ]
+ },
+ {
+  "id": "buried",
+  "dur": 11.661458333333334,
+  "pause": 0.5,
+  "text": "When the dust settled, Pompeii was gone. The whole city lay buried under four to six meters of ash and stone. Grass grew over it. Then farms. Even its location was forgotten.",
+  "sents": [
+   [
+    0.0,
+    2.1599583333333334,
+    "When the dust settled, Pompeii was gone."
+   ],
+   [
+    2.4799583333333333,
+    6.243166666666667,
+    "The whole city lay buried under four to six meters of ash and stone."
+   ],
+   [
+    6.563166666666667,
+    7.865,
+    "Grass grew over it."
+   ],
+   [
+    8.185,
+    9.231875,
+    "Then farms."
+   ],
+   [
+    9.551875,
+    11.661458333333334,
+    "Even its location was forgotten."
+   ]
+  ]
+ },
+ {
+  "id": "centuries",
+  "dur": 3.317125,
+  "pause": 0.6,
+  "text": "For almost seventeen centuries, the city slept underground.",
+  "sents": [
+   [
+    0.0,
+    3.317125,
+    "For almost seventeen centuries, the city slept underground."
+   ]
+  ]
+ },
+ {
+  "id": "rediscover",
+  "dur": 11.280625,
+  "pause": 0.5,
+  "text": "Then, in seventeen forty eight, workers began digging, and the lost city started to reappear. At first, nobody was even sure it was Pompeii. Then they found an inscription with the town's name.",
+  "sents": [
+   [
+    0.0,
+    5.334833333333333,
+    "Then, in seventeen forty eight, workers began digging, and the lost city started to reappear."
+   ],
+   [
+    5.654833333333333,
+    8.39875,
+    "At first, nobody was even sure it was Pompeii."
+   ],
+   [
+    8.71875,
+    11.280625,
+    "Then they found an inscription with the town's name."
+   ]
+  ]
+ },
+ {
+  "id": "modern",
+  "dur": 9.845166666666668,
+  "pause": 0.5,
+  "text": "And that's where I landed. Not in my bedroom, but in modern day Pompeii, surrounded by tourists and archaeologists with brushes, trowels, and very careful hands.",
+  "sents": [
+   [
+    0.0,
+    1.4273333333333333,
+    "And that's where I landed."
+   ],
+   [
+    1.7473333333333334,
+    9.845166666666668,
+    "Not in my bedroom, but in modern day Pompeii, surrounded by tourists and archaeologists with brushes, trowels, and very careful hands."
+   ]
+  ]
+ },
+ {
+  "id": "capsule",
+  "dur": 7.047166666666667,
+  "pause": 0.4,
+  "text": "Here's the biggest twist. The same ash that destroyed Pompeii also preserved it. Like a giant time capsule.",
+  "sents": [
+   [
+    0.0,
+    1.523625,
+    "Here's the biggest twist."
+   ],
+   [
+    1.843625,
+    4.990916666666667,
+    "The same ash that destroyed Pompeii also preserved it."
+   ],
+   [
+    5.3109166666666665,
+    7.047166666666667,
+    "Like a giant time capsule."
+   ]
+  ]
+ },
+ {
+  "id": "streets",
+  "dur": 7.565916666666666,
+  "pause": 0.4,
+  "text": "The streets are still there, with deep ruts from cart wheels and big stepping stones, so people could cross without getting their sandals dirty.",
+  "sents": [
+   [
+    0.0,
+    7.565916666666666,
+    "The streets are still there, with deep ruts from cart wheels and big stepping stones, so people could cross without getting their sandals dirty."
+   ]
+  ]
+ },
+ {
+  "id": "frescoes",
+  "dur": 7.4638333333333335,
+  "pause": 0.4,
+  "text": "The wall paintings still glow with deep Pompeian red. Gardens, gods, birds, and even portraits of real couples who lived here.",
+  "sents": [
+   [
+    0.0,
+    2.9639166666666665,
+    "The wall paintings still glow with deep Pompeian red."
+   ],
+   [
+    3.2839166666666664,
+    7.463833333333333,
+    "Gardens, gods, birds, and even portraits of real couples who lived here."
+   ]
+  ]
+ },
+ {
+  "id": "shops",
+  "dur": 10.413458333333333,
+  "pause": 0.4,
+  "text": "Food counters still have their jars. In one bakery, archaeologists found loaves of bread still in the oven. Eighty one of them. Burned to charcoal, but still there.",
+  "sents": [
+   [
+    0.0,
+    2.0584583333333333,
+    "Food counters still have their jars."
+   ],
+   [
+    2.378458333333333,
+    6.476875,
+    "In one bakery, archaeologists found loaves of bread still in the oven."
+   ],
+   [
+    6.796875,
+    8.095333333333333,
+    "Eighty one of them."
+   ],
+   [
+    8.415333333333333,
+    10.413458333333333,
+    "Burned to charcoal, but still there."
+   ]
+  ]
+ },
+ {
+  "id": "graffiti",
+  "dur": 12.981291666666667,
+  "pause": 0.4,
+  "text": "And the walls are covered in writing. Election slogans. Shop ads. Jokes. Messages to friends. Somebody even wrote: I'm amazed, wall, that you haven't collapsed under all this graffiti.",
+  "sents": [
+   [
+    0.0,
+    1.9350416666666668,
+    "And the walls are covered in writing."
+   ],
+   [
+    2.2550416666666666,
+    3.5897916666666667,
+    "Election slogans."
+   ],
+   [
+    3.909791666666667,
+    4.883916666666667,
+    "Shop ads."
+   ],
+   [
+    5.203916666666667,
+    5.886500000000001,
+    "Jokes."
+   ],
+   [
+    6.2065,
+    7.622333333333334,
+    "Messages to friends."
+   ],
+   [
+    7.942333333333334,
+    12.981291666666667,
+    "Somebody even wrote: I'm amazed, wall, that you haven't collapsed under all this graffiti."
+   ]
+  ]
+ },
+ {
+  "id": "objects",
+  "dur": 9.264416666666667,
+  "pause": 0.6,
+  "text": "Lamps, coins, cooking pots, jewelry, medical tools. Everyday life, frozen in a single moment. And about a third of the city still hasn't been excavated.",
+  "sents": [
+   [
+    0.0,
+    3.050333333333333,
+    "Lamps, coins, cooking pots, jewelry, medical tools."
+   ],
+   [
+    3.370333333333333,
+    5.922666666666666,
+    "Everyday life, frozen in a single moment."
+   ],
+   [
+    6.242666666666667,
+    9.264416666666666,
+    "And about a third of the city still hasn't been excavated."
+   ]
+  ]
+ },
+ {
+  "id": "found",
+  "dur": 11.562,
+  "pause": 0.4,
+  "text": "And then, in a corner of the old bakery, under a thin layer of dust, I saw it. A little wooden box with a red lever. My time machine! It had been waiting for me for almost two thousand years.",
+  "sents": [
+   [
+    0.0,
+    4.47525,
+    "And then, in a corner of the old bakery, under a thin layer of dust, I saw it."
+   ],
+   [
+    4.79525,
+    6.810541666666667,
+    "A little wooden box with a red lever."
+   ],
+   [
+    7.130541666666667,
+    8.276458333333334,
+    "My time machine!"
+   ],
+   [
+    8.596458333333334,
+    11.562000000000001,
+    "It had been waiting for me for almost two thousand years."
+   ]
+  ]
+ },
+ {
+  "id": "press",
+  "dur": 9.903041666666667,
+  "pause": 0.5,
+  "text": "It still worked! I set the dial to home. I pressed the button. The screen flickered, and lit up with two words. Paris. Seventeen eighty nine.",
+  "sents": [
+   [
+    0.0,
+    1.0321666666666667,
+    "It still worked!"
+   ],
+   [
+    1.3521666666666667,
+    2.87,
+    "I set the dial to home."
+   ],
+   [
+    3.1900000000000004,
+    4.409000000000001,
+    "I pressed the button."
+   ],
+   [
+    4.729000000000001,
+    7.230916666666667,
+    "The screen flickered, and lit up with two words."
+   ],
+   [
+    7.550916666666668,
+    8.231625000000001,
+    "Paris."
+   ],
+   [
+    8.551625000000001,
+    9.903041666666669,
+    "Seventeen eighty nine."
+   ]
+  ]
+ },
+ {
+  "id": "cliff",
+  "dur": 8.748333333333333,
+  "pause": 0.6,
+  "text": "Wait. Paris, 1789? Isn't that the year of the French Revolution? Oh no. Oh no no no.",
+  "sents": [
+   [
+    0.0,
+    0.6308333333333334,
+    "Wait."
+   ],
+   [
+    0.9508333333333334,
+    3.41075,
+    "Paris, 1789?"
+   ],
+   [
+    3.7307499999999996,
+    6.0412083333333335,
+    "Isn't that the year of the French Revolution?"
+   ],
+   [
+    6.361208333333333,
+    7.180083333333333,
+    "Oh no."
+   ],
+   [
+    7.5000833333333325,
+    8.748333333333333,
+    "Oh no no no."
+   ]
+  ]
+ },
+ {
+  "id": "outro",
+  "dur": 6.616625,
+  "pause": 1.0,
+  "text": "If you want to see what happens next, subscribe to Red Cap History. Because history is never as calm as it looks.",
+  "sents": [
+   [
+    0.0,
+    3.7272916666666664,
+    "If you want to see what happens next, subscribe to Red Cap History."
+   ],
+   [
+    4.047291666666666,
+    6.616624999999999,
+    "Because history is never as calm as it looks."
+   ]
+  ]
+ }
+]
