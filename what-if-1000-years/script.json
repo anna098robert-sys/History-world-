@@ -1,0 +1,68 @@
+[
+ {"scene":"hook","sub":"Imagine you close your eyes for just one second."},
+ {"scene":"hook","sub":"And when you open them... it's the year 1026.","say":"And when you open them... it's the year ten twenty-six.","pause":0.6},
+ {"scene":"hook","sub":"No phone signal. No electricity. No coffee."},
+ {"scene":"hook","sub":"And everyone around you is staring at your red hoodie, like you just fell out of the sky."},
+ {"scene":"hook","sub":"Which, to be fair... you kind of did.","pause":0.7},
+ {"scene":"hook","sub":"So what would really happen if you travelled one thousand years into the past?"},
+ {"scene":"hook","sub":"Could you survive? Could you become rich and famous? Or would you be in serious trouble before lunch?"},
+ {"scene":"hook","sub":"Let's find out.","pause":0.5},
+ {"scene":"title","sub":"","hold":4.5},
+
+ {"scene":"world","sub":"First, let's figure out where you've landed."},
+ {"scene":"world","sub":"In 1026, England is ruled by a Viking: King Cnut the Great, who also rules Denmark.","say":"In ten twenty-six, England is ruled by a Viking: King Kanoot the Great, who also rules Denmark."},
+ {"scene":"world","sub":"Most people live in tiny villages, in houses made of wood, mud and straw."},
+ {"scene":"world","sub":"Even London, the biggest town in England, has only around twenty thousand people. That's smaller than many football stadiums today."},
+ {"scene":"world","sub":"Meanwhile, on the other side of the world, China is way ahead. Just two years ago, it introduced the world's first official paper money."},
+ {"scene":"world","sub":"And in Persia, a brilliant doctor named Ibn Sina has just finished a medical encyclopedia that people will keep studying for centuries.","say":"And in Persia, a brilliant doctor named Ibn Seena has just finished a medical encyclopedia that people will keep studying for centuries."},
+ {"scene":"world","sub":"But you didn't land in a palace. You landed in a muddy English village.","pause":0.9},
+
+ {"scene":"language","sub":"Your first problem: talking to people."},
+ {"scene":"language","sub":"You walk up to a friendly-looking farmer and say: \"Hi! Where am I?\"","pause":0.3},
+ {"scene":"language","sub":"And he replies...","pause":0.2},
+ {"scene":"language","sub":"[Old English] \"Hwæt! Hwā eart þū? Hwanon cōme þū?\"","say":"Hwat! Hwah ay-art thoo? Hwah-non comb-eh thoo?","voice":"bm_george","speed":0.85,"pause":0.6},
+ {"scene":"language","sub":"That's Old English. It sounds more like German or Icelandic than the English you know. You'd understand almost nothing."},
+ {"scene":"language","sub":"And words like \"okay\", \"cool\" and \"Wi-Fi\" won't exist for centuries.","say":"And words like okay, cool, and Wi-Fi won't exist for centuries.","pause":0.9},
+
+ {"scene":"food","sub":"Problem number two: you're starving."},
+ {"scene":"food","sub":"Good news: all the food is one hundred percent organic. Bad news: that's pretty much the only good news."},
+ {"scene":"food","sub":"There are no potatoes, no tomatoes, no corn and no chocolate. They all come from the Americas, and Europe won't taste them for almost five hundred years."},
+ {"scene":"food","sub":"Instead, you get bread, porridge, cheese and a thick vegetable stew called pottage. Again. And again. And again."},
+ {"scene":"food","sub":"Sugar is a rare luxury. If you want something sweet, you'd better find some honey.","pause":0.9},
+
+ {"scene":"health","sub":"Then there's the smell."},
+ {"scene":"health","sub":"No plumbing, no toothpaste, no deodorant. And in many homes, the animals sleep under the same roof as the family."},
+ {"scene":"health","sub":"But the real danger is getting sick. Nobody knows that germs exist."},
+ {"scene":"health","sub":"A doctor might treat you with herbs, prayers... or by draining some of your blood."},
+ {"scene":"health","sub":"There are no antibiotics and no vaccines. A small cut that gets infected could actually kill you."},
+ {"scene":"health","sub":"Life expectancy at birth is only around thirty years, mostly because so many children die young. But adults who make it through childhood often live into their fifties or sixties.","pause":0.9},
+
+ {"scene":"stranger","sub":"And remember how you look to them. Strange clothes. Strange words. A mysterious question mark on your chest."},
+ {"scene":"stranger","sub":"In 1026, a stranger with no family and no lord to protect him has no money, no home and no rights.","say":"In ten twenty-six, a stranger with no family and no lord to protect him has no money, no home, and no rights."},
+ {"scene":"stranger","sub":"People might think you're a spy, an outlaw... or something even stranger."},
+ {"scene":"stranger","sub":"Oh, and forget about checking the time. People tell time by the sun and the ringing of church bells.","pause":0.9},
+
+ {"scene":"knowledge","sub":"But wait. You're from the future! You know a thousand years of science. Surely that's a superpower?"},
+ {"scene":"knowledge","sub":"Well... partly. You could teach people to boil water and wash their hands, and that alone could save lives."},
+ {"scene":"knowledge","sub":"You know the Earth goes around the Sun. Good luck convincing anyone, though."},
+ {"scene":"knowledge","sub":"But here's the catch. Could you actually build anything? A light bulb? A battery? Even a bar of soap, with no shops and no internet?"},
+ {"scene":"knowledge","sub":"Most of us couldn't. Modern technology depends on millions of people and thousands of years of inventions. We only know how to use the final product."},
+ {"scene":"knowledge","sub":"Your real superpower might be much simpler: reading, writing and maths."},
+ {"scene":"knowledge","sub":"In 1026, most people can't read at all. And the numbers we use today, 1, 2, 3, are almost unknown in Europe. People still count with Roman numerals.","say":"In ten twenty-six, most people can't read at all. And the numbers we use today, one, two, three, are almost unknown in Europe. People still count with Roman numerals."},
+ {"scene":"knowledge","sub":"So with a little luck, you could become the fastest accountant in the whole kingdom.","pause":0.9},
+
+ {"scene":"life","sub":"But for most people, daily life is simple, and very hard."},
+ {"scene":"life","sub":"Most people are peasants who work the land from sunrise to sunset. Some aren't even free: in England at this time, slavery still exists."},
+ {"scene":"life","sub":"There are no weekends, but there are plenty of religious feast days, when the whole village stops working to eat, pray and celebrate."},
+ {"scene":"life","sub":"And when the sun goes down, the world goes dark. Truly dark. Candles are expensive, so most people go to bed early.","pause":0.9},
+
+ {"scene":"verdict","sub":"So... could you survive?","pause":0.5},
+ {"scene":"verdict","sub":"With some luck, a kind village and a lot of hard work... maybe."},
+ {"scene":"verdict","sub":"But after a few weeks, you'd miss the simple things. Hot showers. Medicine. Pizza. Your own bed."},
+ {"scene":"verdict","sub":"And maybe you'd realize something: the world we live in today was built over a thousand years, by millions of people solving problems, one at a time.","pause":0.9},
+
+ {"scene":"ending","sub":"Then you blink... and you're back home.","pause":0.5},
+ {"scene":"ending","sub":"Everything is normal. Your phone works. Your coffee is still warm."},
+ {"scene":"ending","sub":"Except... why is there medieval mud on your shoes?","pause":1.0},
+ {"scene":"ending","sub":"So, what's the first thing YOU would do if you woke up in the year 1026? Tell me in the comments, and I'll see you on the next adventure.","say":"So, what's the first thing you would do, if you woke up in the year ten twenty-six? Tell me in the comments, and I'll see you on the next adventure.","pause":2.5}
+]

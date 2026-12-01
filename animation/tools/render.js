@@ -10,7 +10,7 @@ const path = require('path'), fs = require('fs'), os = require('os');
   const wav = process.argv[4] && process.argv[4] !== '-' ? path.resolve(process.argv[4]) : null;
   const tmp = fs.mkdtempSync(path.join(path.dirname(out), '.render-'));
   const browser = await chromium.launch({ args: ['--disable-gpu-vsync', '--disable-frame-rate-limit'] });
-  const url = 'file://' + path.resolve(__dirname, '../index.html') + '?render=1';
+  const url = 'file://' + path.resolve(process.env.PAGE || path.join(__dirname, '../index.html')) + '?render=1';
   const probe = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
   await probe.goto(url); await probe.waitForFunction('window.ready');
   const { total, fps } = await probe.evaluate(() => window.cues());
