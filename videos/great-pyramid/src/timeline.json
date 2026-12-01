@@ -1,0 +1,487 @@
+{
+ "fps": 30,
+ "total": 240.243,
+ "frames": 7207,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0.0,
+   "dur": 25.243,
+   "vo": "vo/hook.mp3",
+   "voOff": 0.3,
+   "voDur": 24.6433,
+   "sents": [
+    [
+     0.3,
+     1.2192,
+     "Darkness."
+    ],
+    [
+     1.6392,
+     2.4147,
+     "Gold."
+    ],
+    [
+     2.8347,
+     3.7113,
+     "Silence."
+    ],
+    [
+     4.1313,
+     10.6952,
+     "I'm standing deep inside the Great Pyramid, surrounded by treasures nobody has seen in thousands of years."
+    ],
+    [
+     11.1152,
+     11.8921,
+     "And then..."
+    ],
+    [
+     12.3121,
+     13.2677,
+     "I hear it."
+    ],
+    [
+     13.6877,
+     15.5088,
+     "A grinding sound behind me."
+    ],
+    [
+     15.9288,
+     17.6817,
+     "Stone, sliding over stone."
+    ],
+    [
+     18.1017,
+     19.4626,
+     "The door is closing."
+    ],
+    [
+     19.8826,
+     20.5371,
+     "No."
+    ],
+    [
+     20.9571,
+     22.0902,
+     "No, no, no!"
+    ],
+    [
+     22.5102,
+     22.726,
+     "..."
+    ],
+    [
+     23.146,
+     24.9433,
+     "And just like that, I'm trapped."
+    ]
+   ]
+  },
+  {
+   "id": "egypt",
+   "start": 25.243,
+   "dur": 30,
+   "vo": "vo/egypt.mp3",
+   "voOff": 2.0,
+   "voDur": 23.6681,
+   "sents": [
+    [
+     2.0,
+     3.1756,
+     "Let me back up."
+    ],
+    [
+     3.5956,
+     6.7092,
+     "This is Egypt, around twenty five hundred BC."
+    ],
+    [
+     7.1292,
+     13.5273,
+     "The Great Pyramid was built for the pharaoh Khufu, and for thousands of years it was the tallest building on Earth."
+    ],
+    [
+     13.9473,
+     18.3395,
+     "Thousands of skilled workers moved stone blocks weighing more than two tons each."
+    ],
+    [
+     18.7595,
+     19.5564,
+     "And me?"
+    ],
+    [
+     19.9764,
+     21.973,
+     "I just wanted a quick look inside."
+    ],
+    [
+     22.393,
+     25.6681,
+     "So when nobody was watching, I slipped through the entrance."
+    ]
+   ]
+  },
+  {
+   "id": "corridor",
+   "start": 55.243,
+   "dur": 18,
+   "vo": "vo/corridor.mp3",
+   "voOff": 3.0,
+   "voDur": 9.6964,
+   "sents": [
+    [
+     3.0,
+     5.1106,
+     "Inside, the air was hot and dusty."
+    ],
+    [
+     5.5306,
+     8.563,
+     "My torch threw long, flickering shadows on the walls."
+    ],
+    [
+     8.983,
+     12.6964,
+     "The passages were narrow and steep, like a maze made of stone."
+    ]
+   ]
+  },
+  {
+   "id": "door",
+   "start": 73.243,
+   "dur": 22,
+   "vo": "vo/door.mp3",
+   "voOff": 0.8,
+   "voDur": 17.8564,
+   "sents": [
+    [
+     0.8,
+     2.4655,
+     "Then I heard that sound again."
+    ],
+    [
+     2.8855,
+     3.5894,
+     "Boom!"
+    ],
+    [
+     4.0094,
+     6.7075,
+     "A huge stone slab slammed down behind me."
+    ],
+    [
+     7.1275,
+     8.0775,
+     "I pushed it."
+    ],
+    [
+     8.4975,
+     9.346,
+     "Nothing."
+    ],
+    [
+     9.766,
+     10.9582,
+     "I pushed harder."
+    ],
+    [
+     11.3782,
+     12.2268,
+     "Nothing."
+    ],
+    [
+     12.6468,
+     13.6232,
+     "I kicked it."
+    ],
+    [
+     14.0432,
+     14.6413,
+     "Ow!"
+    ],
+    [
+     15.0613,
+     16.1756,
+     "Still nothing."
+    ],
+    [
+     16.5956,
+     18.6564,
+     "That block weighed more than an elephant."
+    ]
+   ]
+  },
+  {
+   "id": "chamber",
+   "start": 95.243,
+   "dur": 40,
+   "vo": "vo/chamber.mp3",
+   "voOff": 4.0,
+   "voDur": 23.7662,
+   "sents": [
+    [
+     4.0,
+     6.5057,
+     "With no way back, I had only one choice."
+    ],
+    [
+     6.9257,
+     7.826,
+     "Forward."
+    ],
+    [
+     8.246,
+     12.6147,
+     "The passage opened into a silent chamber, deep in the heart of the pyramid."
+    ],
+    [
+     13.0347,
+     15.7396,
+     "And in the middle stood a huge stone sarcophagus."
+    ],
+    [
+     16.1596,
+     17.6758,
+     "My heart was pounding."
+    ],
+    [
+     18.0958,
+     18.8956,
+     "Gold?"
+    ],
+    [
+     19.3156,
+     20.1613,
+     "Jewels?"
+    ],
+    [
+     20.5813,
+     22.171,
+     "A pharaoh's lost treasure?"
+    ],
+    [
+     22.591,
+     23.9447,
+     "I stepped closer..."
+    ],
+    [
+     24.3648,
+     25.4384,
+     "and closer..."
+    ],
+    [
+     25.8584,
+     27.7663,
+     "and slowly reached out my hand."
+    ]
+   ]
+  },
+  {
+   "id": "knock",
+   "start": 135.243,
+   "dur": 28,
+   "vo": "vo/knock.mp3",
+   "voOff": 2.5,
+   "voDur": 20.3323,
+   "sents": [
+    [
+     2.5,
+     3.152,
+     "Knock."
+    ],
+    [
+     3.572,
+     3.7878,
+     "..."
+    ],
+    [
+     4.2078,
+     5.2834,
+     "Knock, knock."
+    ],
+    [
+     5.7034,
+     8.5633,
+     "The sound was coming from inside the sarcophagus."
+    ],
+    [
+     8.9833,
+     9.9857,
+     "I froze."
+    ],
+    [
+     10.4057,
+     13.7613,
+     "Every ancient curse story I had ever heard came rushing back."
+    ],
+    [
+     14.1813,
+     14.9573,
+     "Mummies."
+    ],
+    [
+     15.3773,
+     16.2211,
+     "Curses."
+    ],
+    [
+     16.6411,
+     17.8557,
+     "Angry pharaohs."
+    ],
+    [
+     18.2757,
+     19.3677,
+     "The lid moved."
+    ],
+    [
+     19.7877,
+     20.8658,
+     "Just a little."
+    ],
+    [
+     21.2858,
+     22.8323,
+     "Something was coming out."
+    ]
+   ]
+  },
+  {
+   "id": "mouse",
+   "start": 163.243,
+   "dur": 27,
+   "vo": "vo/mouse.mp3",
+   "voOff": 1.5,
+   "voDur": 16.707,
+   "sents": [
+    [
+     1.5,
+     2.2769,
+     "And then..."
+    ],
+    [
+     2.6969,
+     5.7862,
+     "a tiny mouse jumped out, squeaked at me, and ran away."
+    ],
+    [
+     6.2062,
+     9.4617,
+     "I screamed so loud the whole pyramid probably heard me."
+    ],
+    [
+     9.8817,
+     13.2803,
+     "I jumped, I spun around, and my torch flew out of my hand."
+    ],
+    [
+     13.7003,
+     14.971,
+     "It hit the floor..."
+    ],
+    [
+     15.391,
+     16.3984,
+     "and went out."
+    ],
+    [
+     16.8184,
+     18.207,
+     "Complete darkness."
+    ]
+   ]
+  },
+  {
+   "id": "dark",
+   "start": 190.243,
+   "dur": 22,
+   "vo": "vo/dark.mp3",
+   "voOff": 3.0,
+   "voDur": 12.6508,
+   "sents": [
+    [
+     3.0,
+     4.6603,
+     "I couldn't see my own hands."
+    ],
+    [
+     5.0803,
+     9.7821,
+     "I felt my way along the cold stone walls, step by step, trying not to panic."
+    ],
+    [
+     10.2021,
+     11.7193,
+     "Then I noticed something."
+    ],
+    [
+     12.1393,
+     15.6508,
+     "A tiny ray of light, coming through a narrow tunnel in the wall."
+    ]
+   ]
+  },
+  {
+   "id": "escape",
+   "start": 212.243,
+   "dur": 28,
+   "vo": "vo/escape.mp3",
+   "voOff": 1.0,
+   "voDur": 20.4251,
+   "sents": [
+    [
+     1.0,
+     2.3177,
+     "Light means outside!"
+    ],
+    [
+     2.7377,
+     5.9707,
+     "I crawled, squeezed, and climbed, until the light got brighter..."
+    ],
+    [
+     6.3907,
+     7.3897,
+     "and brighter..."
+    ],
+    [
+     7.8097,
+     9.4169,
+     "and suddenly, I was out."
+    ],
+    [
+     9.8369,
+     10.9059,
+     "Hot sand."
+    ],
+    [
+     11.3259,
+     12.328,
+     "Blue sky."
+    ],
+    [
+     12.748,
+     13.6901,
+     "Fresh air."
+    ],
+    [
+     14.1101,
+     16.1265,
+     "I collapsed in the desert and laughed."
+    ],
+    [
+     16.5465,
+     18.3575,
+     "I survived the Great Pyramid."
+    ],
+    [
+     18.7775,
+     21.4251,
+     "And I am never touching a sarcophagus again."
+    ]
+   ]
+  }
+ ]
+}

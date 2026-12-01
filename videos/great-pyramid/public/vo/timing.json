@@ -1,0 +1,464 @@
+[
+ {
+  "id": "hook",
+  "dur": 24.643333333333334,
+  "pause": 0.6,
+  "text": "Darkness. Gold. Silence. I'm standing deep inside the Great Pyramid, surrounded by treasures nobody has seen in thousands of years. And then... I hear it. A grinding sound behind me. Stone, sliding over stone. The door is closing. No. No, no, no! ... And just like that, I'm trapped.",
+  "sents": [
+   [
+    0.0,
+    0.9191666666666667,
+    "Darkness."
+   ],
+   [
+    1.3391666666666666,
+    2.1146666666666665,
+    "Gold."
+   ],
+   [
+    2.5346666666666664,
+    3.411291666666666,
+    "Silence."
+   ],
+   [
+    3.831291666666666,
+    10.395249999999999,
+    "I'm standing deep inside the Great Pyramid, surrounded by treasures nobody has seen in thousands of years."
+   ],
+   [
+    10.815249999999999,
+    11.592125,
+    "And then..."
+   ],
+   [
+    12.012125,
+    12.967749999999999,
+    "I hear it."
+   ],
+   [
+    13.387749999999999,
+    15.208791666666665,
+    "A grinding sound behind me."
+   ],
+   [
+    15.628791666666665,
+    17.381749999999997,
+    "Stone, sliding over stone."
+   ],
+   [
+    17.80175,
+    19.16258333333333,
+    "The door is closing."
+   ],
+   [
+    19.582583333333332,
+    20.23708333333333,
+    "No."
+   ],
+   [
+    20.657083333333333,
+    21.790208333333332,
+    "No, no, no!"
+   ],
+   [
+    22.210208333333334,
+    22.426000000000002,
+    "..."
+   ],
+   [
+    22.846,
+    24.643333333333334,
+    "And just like that, I'm trapped."
+   ]
+  ]
+ },
+ {
+  "id": "egypt",
+  "dur": 23.668083333333332,
+  "pause": 0.6,
+  "text": "Let me back up. This is Egypt, around twenty five hundred BC. The Great Pyramid was built for the pharaoh Khufu, and for thousands of years it was the tallest building on Earth. Thousands of skilled workers moved stone blocks weighing more than two tons each. And me? I just wanted a quick look inside. So when nobody was watching, I slipped through the entrance.",
+  "sents": [
+   [
+    0.0,
+    1.175625,
+    "Let me back up."
+   ],
+   [
+    1.5956249999999998,
+    4.709208333333333,
+    "This is Egypt, around twenty five hundred BC."
+   ],
+   [
+    5.129208333333333,
+    11.527291666666667,
+    "The Great Pyramid was built for the pharaoh Khufu, and for thousands of years it was the tallest building on Earth."
+   ],
+   [
+    11.947291666666665,
+    16.339499999999997,
+    "Thousands of skilled workers moved stone blocks weighing more than two tons each."
+   ],
+   [
+    16.7595,
+    17.556416666666667,
+    "And me?"
+   ],
+   [
+    17.976416666666665,
+    19.973041666666667,
+    "I just wanted a quick look inside."
+   ],
+   [
+    20.393041666666665,
+    23.668083333333332,
+    "So when nobody was watching, I slipped through the entrance."
+   ]
+  ]
+ },
+ {
+  "id": "corridor",
+  "dur": 9.696375,
+  "pause": 0.5,
+  "text": "Inside, the air was hot and dusty. My torch threw long, flickering shadows on the walls. The passages were narrow and steep, like a maze made of stone.",
+  "sents": [
+   [
+    0.0,
+    2.1105833333333335,
+    "Inside, the air was hot and dusty."
+   ],
+   [
+    2.5305833333333334,
+    5.563041666666667,
+    "My torch threw long, flickering shadows on the walls."
+   ],
+   [
+    5.983041666666667,
+    9.696375,
+    "The passages were narrow and steep, like a maze made of stone."
+   ]
+  ]
+ },
+ {
+  "id": "door",
+  "dur": 17.856375,
+  "pause": 0.6,
+  "text": "Then I heard that sound again. Boom! A huge stone slab slammed down behind me. I pushed it. Nothing. I pushed harder. Nothing. I kicked it. Ow! Still nothing. That block weighed more than an elephant.",
+  "sents": [
+   [
+    0.0,
+    1.6655,
+    "Then I heard that sound again."
+   ],
+   [
+    2.0855,
+    2.789416666666667,
+    "Boom!"
+   ],
+   [
+    3.209416666666667,
+    5.907541666666667,
+    "A huge stone slab slammed down behind me."
+   ],
+   [
+    6.327541666666667,
+    7.277458333333334,
+    "I pushed it."
+   ],
+   [
+    7.6974583333333335,
+    8.546,
+    "Nothing."
+   ],
+   [
+    8.966000000000001,
+    10.158208333333334,
+    "I pushed harder."
+   ],
+   [
+    10.578208333333334,
+    11.42675,
+    "Nothing."
+   ],
+   [
+    11.84675,
+    12.823208333333334,
+    "I kicked it."
+   ],
+   [
+    13.243208333333333,
+    13.84125,
+    "Ow!"
+   ],
+   [
+    14.26125,
+    15.375583333333333,
+    "Still nothing."
+   ],
+   [
+    15.795583333333333,
+    17.856375,
+    "That block weighed more than an elephant."
+   ]
+  ]
+ },
+ {
+  "id": "chamber",
+  "dur": 23.76625,
+  "pause": 0.6,
+  "text": "With no way back, I had only one choice. Forward. The passage opened into a silent chamber, deep in the heart of the pyramid. And in the middle stood a huge stone sarcophagus. My heart was pounding. Gold? Jewels? A pharaoh's lost treasure? I stepped closer... and closer... and slowly reached out my hand.",
+  "sents": [
+   [
+    0.0,
+    2.5056666666666665,
+    "With no way back, I had only one choice."
+   ],
+   [
+    2.9256666666666664,
+    3.8259583333333333,
+    "Forward."
+   ],
+   [
+    4.245958333333333,
+    8.614708333333333,
+    "The passage opened into a silent chamber, deep in the heart of the pyramid."
+   ],
+   [
+    9.034708333333334,
+    11.739583333333334,
+    "And in the middle stood a huge stone sarcophagus."
+   ],
+   [
+    12.159583333333334,
+    13.675833333333333,
+    "My heart was pounding."
+   ],
+   [
+    14.095833333333333,
+    14.895624999999999,
+    "Gold?"
+   ],
+   [
+    15.315625,
+    16.161333333333335,
+    "Jewels?"
+   ],
+   [
+    16.581333333333333,
+    18.170958333333335,
+    "A pharaoh's lost treasure?"
+   ],
+   [
+    18.590958333333333,
+    19.94475,
+    "I stepped closer..."
+   ],
+   [
+    20.36475,
+    21.438375,
+    "and closer..."
+   ],
+   [
+    21.858375000000002,
+    23.766250000000003,
+    "and slowly reached out my hand."
+   ]
+  ]
+ },
+ {
+  "id": "knock",
+  "dur": 20.332333333333334,
+  "pause": 0.6,
+  "text": "Knock. ... Knock, knock. The sound was coming from inside the sarcophagus. I froze. Every ancient curse story I had ever heard came rushing back. Mummies. Curses. Angry pharaohs. The lid moved. Just a little. Something was coming out.",
+  "sents": [
+   [
+    0.0,
+    0.652,
+    "Knock."
+   ],
+   [
+    1.072,
+    1.2877916666666667,
+    "..."
+   ],
+   [
+    1.7077916666666666,
+    2.7834166666666667,
+    "Knock, knock."
+   ],
+   [
+    3.2034166666666666,
+    6.063291666666666,
+    "The sound was coming from inside the sarcophagus."
+   ],
+   [
+    6.483291666666666,
+    7.485708333333333,
+    "I froze."
+   ],
+   [
+    7.905708333333333,
+    11.261333333333333,
+    "Every ancient curse story I had ever heard came rushing back."
+   ],
+   [
+    11.681333333333333,
+    12.45725,
+    "Mummies."
+   ],
+   [
+    12.87725,
+    13.721125,
+    "Curses."
+   ],
+   [
+    14.141125,
+    15.355708333333334,
+    "Angry pharaohs."
+   ],
+   [
+    15.775708333333334,
+    16.86766666666667,
+    "The lid moved."
+   ],
+   [
+    17.287666666666667,
+    18.365791666666667,
+    "Just a little."
+   ],
+   [
+    18.785791666666668,
+    20.332333333333334,
+    "Something was coming out."
+   ]
+  ]
+ },
+ {
+  "id": "mouse",
+  "dur": 16.707,
+  "pause": 0.8,
+  "text": "And then... a tiny mouse jumped out, squeaked at me, and ran away. I screamed so loud the whole pyramid probably heard me. I jumped, I spun around, and my torch flew out of my hand. It hit the floor... and went out. Complete darkness.",
+  "sents": [
+   [
+    0.0,
+    0.776875,
+    "And then..."
+   ],
+   [
+    1.196875,
+    4.286208333333333,
+    "a tiny mouse jumped out, squeaked at me, and ran away."
+   ],
+   [
+    4.706208333333333,
+    7.961708333333332,
+    "I screamed so loud the whole pyramid probably heard me."
+   ],
+   [
+    8.381708333333332,
+    11.780333333333331,
+    "I jumped, I spun around, and my torch flew out of my hand."
+   ],
+   [
+    12.200333333333333,
+    13.471,
+    "It hit the floor..."
+   ],
+   [
+    13.891,
+    14.898375,
+    "and went out."
+   ],
+   [
+    15.318375,
+    16.707,
+    "Complete darkness."
+   ]
+  ]
+ },
+ {
+  "id": "dark",
+  "dur": 12.650791666666667,
+  "pause": 0.5,
+  "text": "I couldn't see my own hands. I felt my way along the cold stone walls, step by step, trying not to panic. Then I noticed something. A tiny ray of light, coming through a narrow tunnel in the wall.",
+  "sents": [
+   [
+    0.0,
+    1.6602916666666667,
+    "I couldn't see my own hands."
+   ],
+   [
+    2.0802916666666667,
+    6.782125,
+    "I felt my way along the cold stone walls, step by step, trying not to panic."
+   ],
+   [
+    7.202125,
+    8.719291666666667,
+    "Then I noticed something."
+   ],
+   [
+    9.139291666666667,
+    12.650791666666667,
+    "A tiny ray of light, coming through a narrow tunnel in the wall."
+   ]
+  ]
+ },
+ {
+  "id": "escape",
+  "dur": 20.425125,
+  "pause": 1.0,
+  "text": "Light means outside! I crawled, squeezed, and climbed, until the light got brighter... and brighter... and suddenly, I was out. Hot sand. Blue sky. Fresh air. I collapsed in the desert and laughed. I survived the Great Pyramid. And I am never touching a sarcophagus again.",
+  "sents": [
+   [
+    0.0,
+    1.3176666666666668,
+    "Light means outside!"
+   ],
+   [
+    1.7376666666666667,
+    4.970666666666666,
+    "I crawled, squeezed, and climbed, until the light got brighter..."
+   ],
+   [
+    5.390666666666666,
+    6.389749999999999,
+    "and brighter..."
+   ],
+   [
+    6.809749999999999,
+    8.416916666666665,
+    "and suddenly, I was out."
+   ],
+   [
+    8.836916666666665,
+    9.905916666666666,
+    "Hot sand."
+   ],
+   [
+    10.325916666666664,
+    11.327999999999998,
+    "Blue sky."
+   ],
+   [
+    11.747999999999998,
+    12.690124999999998,
+    "Fresh air."
+   ],
+   [
+    13.110124999999998,
+    15.126499999999998,
+    "I collapsed in the desert and laughed."
+   ],
+   [
+    15.546499999999998,
+    17.35745833333333,
+    "I survived the Great Pyramid."
+   ],
+   [
+    17.777458333333332,
+    20.425124999999998,
+    "And I am never touching a sarcophagus again."
+   ]
+  ]
+ }
+]
