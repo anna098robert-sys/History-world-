@@ -307,7 +307,7 @@ function leechJar(ctx, x, y, s, t) {
 function barChart(ctx, x, y, a, bars) {
   // bars: [[label, value, max, col]]
   ctx.save(); ctx.translate(x, y);
-  rrect(ctx, -460, -380, 920, 520, 30); fillStroke(ctx, 'rgba(255,250,240,0.95)', 8);
+  rrect(ctx, -460, -380, 920, 580, 30); fillStroke(ctx, 'rgba(255,250,240,0.95)', 8);
   line(ctx, -380, 60, 400, 60, 6);
   bars.forEach(([lab, val, valTxt, col], i) => {
     const bx = -210 + i * 420, h = 340 * val * easeOut(clamp(a * 1.3 - i * 0.3));

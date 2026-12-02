@@ -1,6 +1,6 @@
 # What If You Travelled 1000 Years Into the Past?
 
-An English-language animated YouTube video: 5:37, 1920×1080, 24 fps, with a narrated voiceover, burned-in English subtitles, music and sound effects.
+An English-language animated YouTube video: 5:46, 1920×1080, 24 fps, with a narrated voiceover, burned-in English subtitles, music and sound effects.
 
 | File | |
 |---|---|
@@ -27,7 +27,7 @@ around the neck and a white "?", and a red-to-blue rim glow. He has no mouth; hi
 10. **Twist and call to action**: back home… with medieval mud on your shoes.
 
 ## How it's made
-- **Voice:** [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) neural TTS (Apache-2.0). The narrator is `af_heart` at 0.92× speed; the Old English farmer is `bm_george`. `tools/tts.py` generates every line, measures its length and writes `timing.js` and `subtitles.srt`, so the animation and subtitles follow the real voiceover.
+- **Voice:** [Kokoro](https://github.com/thewh1teagle/kokoro-onnx) neural TTS (Apache-2.0). The narrator is `bm_fable` (British) at 0.92× speed; the Old English farmer is `bm_george`. `tools/tts.py` generates every line, measures its length and writes `timing.js` and `subtitles.srt`, so the animation and subtitles follow the real voiceover.
 - **Animation:** canvas drawing code (`props.js`, `scenes.js`, plus the shared `../animation/*.js`). Every shot is timed to its narration line.
 - **Sound:** `tools/mix.py` synthesizes the music and sound effects, ducks the music under the voice (the voice sits about 12 dB above it) and normalizes the loudness.
 - **Render:** headless Chromium and ffmpeg (`../animation/tools/render.js`).

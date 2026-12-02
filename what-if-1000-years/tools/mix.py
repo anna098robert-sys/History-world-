@@ -136,7 +136,7 @@ def main():
     duck = np.ones(n)
     for s0, s1 in cues['speech']:
         a, b = int(max(0, s0 - 0.15) * SR), int(min(total, s1 + 0.25) * SR)
-        duck[a:b] = 0.16
+        duck[a:b] = 0.13
     k = int(0.25 * SR); kern = np.ones(k) / k
     duck = np.convolve(duck, kern, mode='same')
     M = mus.buf[:n]; F = fx.buf[:n]

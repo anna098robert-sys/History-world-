@@ -11,7 +11,7 @@ import soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-NARRATOR = 'af_heart'
+NARRATOR = 'bm_fable'
 NARRATOR_SPEED = 0.92
 SR = 24000
 
