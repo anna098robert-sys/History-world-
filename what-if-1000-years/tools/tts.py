@@ -11,7 +11,8 @@ import soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-NARRATOR = 'am_michael'
+NARRATOR = 'af_heart'
+NARRATOR_SPEED = 0.92
 SR = 24000
 
 
@@ -75,7 +76,8 @@ def main():
             cursor += ln['hold']
             continue
         say = ln.get('say', ln['sub'])
-        voice, speed = ln.get('voice', NARRATOR), ln.get('speed', 1.0)
+        voice = ln.get('voice', NARRATOR)
+        speed = ln.get('speed', NARRATOR_SPEED if voice == NARRATOR else 1.0)
         key = hashlib.md5(f'{voice}|{speed}|{say}'.encode()).hexdigest()[:16]
         path = os.path.join(cache, key + '.wav')
         if not os.path.exists(path):
