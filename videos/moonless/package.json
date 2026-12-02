@@ -1,0 +1,12 @@
+{
+  "name": "moonless-night",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated scene: the moon is gone",
+  "scripts": {
+    "render": "remotion render src/index.ts Moonless out/the-moon-is-gone.mp4 --muted",
+    "still": "remotion still src/index.ts Moonless out/the-moon-is-gone.png --frame=200"
+  },
+  "dependencies": {"@remotion/cli": "4.0.542", "react": "18.3.1", "react-dom": "18.3.1", "remotion": "4.0.542"},
+  "devDependencies": {"@types/react": "18.3.12", "typescript": "5.6.3"}
+}
