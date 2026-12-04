@@ -6,9 +6,9 @@
 // One drawing function for all three so proportions never drift.
 // ============================================================
 'use strict';
-const INK = '#3a2418';
+const INK = '#1d1420';
 const KIDS = {
-  boy: { skin: '#f8d0ae', skinD: '#e8b48c', hair: '#e8682c', hairD: '#b9441a', hairL: '#ffa060', iris: '#6a3a1e', hood: '#2f4fc4', hoodD: '#20389a', hoodL: '#4f6fe0',
+  boy: { skin: '#f8d0ae', skinD: '#e8b48c', hair: '#e8682c', hairD: '#b9441a', hairL: '#ffa060', iris: '#7a4420', irisL: '#d9963f', hood: '#2f4fc4', hoodD: '#20389a', hoodL: '#4f6fe0',
     pants: '#1f2d55', pantsD: '#152040', shoe: '#2b55d0', h: 1.0, girl: false },
   emma: { skin: '#fbd9c2', skinD: '#efbf9f', hair: '#a8432a', hairD: '#76291a', hairL: '#d4664a', iris: '#7a4024', hood: '#f48fbd', hoodD: '#d96a9e', hoodL: '#ffb3d4',
     skirt: '#1e1e26', shoe: '#ff7fb0', h: 0.96, girl: true },
@@ -60,7 +60,8 @@ function drawKid(ctx, who, x, y, s, o = {}) {
     ctx.lineWidth = 34; ctx.strokeStyle = INK; ctx.stroke();
     ctx.lineWidth = 26; ctx.strokeStyle = side > 0 ? P.hood : P.hoodD; ctx.stroke();
     // cuff + hand
-    circle(ctx, hx, hy, 13.5); ctx.fillStyle = P.skin; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+    ellipse(ctx, hx, hy, 13, 14.5); ctx.fillStyle = P.skin; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+    ellipse(ctx, hx + side * 10, hy - 5, 5, 7, side * 0.5); ctx.fillStyle = P.skin; ctx.fill(); ctx.stroke();
     const cx = ex + (hx - ex) * 0.78, cy = ey + (hy - ey) * 0.78;
     circle(ctx, cx, cy, 15); ctx.fillStyle = P.hoodD; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
     return [hx, hy];
@@ -116,161 +117,223 @@ function drawKid(ctx, who, x, y, s, o = {}) {
   ctx.restore();
 }
 
+// ---------- v2: anime-style heads (prettier faces, eyes and hair) ----------
+function faceShape(ctx) {
+  ctx.beginPath();
+  ctx.moveTo(-64, -18);
+  ctx.bezierCurveTo(-66, 30, -52, 60, -16, 76);
+  ctx.quadraticCurveTo(0, 83, 16, 76);
+  ctx.bezierCurveTo(52, 60, 66, 30, 64, -18);
+  ctx.bezierCurveTo(62, -84, -62, -84, -64, -18);
+  ctx.closePath();
+}
+
 function emmaHairBack(ctx, hy, t, o) {
-  const sw = Math.sin(t * 1.5) * 4 + (o.hairSwing || 0);
+  const sw = Math.sin(t * 1.5) * 5 + (o.hairSwing || 0);
   const P = KIDS.emma;
   ctx.save(); ctx.translate(o.headX || 0, hy + (o.headY || 0));
   ctx.beginPath();
-  ctx.moveTo(-70, -20);
-  ctx.bezierCurveTo(-96, 60, -80, 140, -92 + sw, 205);
-  ctx.quadraticCurveTo(-60, 222, -40, 196); ctx.quadraticCurveTo(-20, 216, 0, 200); ctx.quadraticCurveTo(20, 216, 40, 196); ctx.quadraticCurveTo(60, 222, 92 + sw, 205);
-  ctx.bezierCurveTo(80, 140, 96, 60, 70, -20); ctx.closePath();
-  ctx.fillStyle = P.hairD; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
-  ctx.strokeStyle = P.hair; ctx.lineWidth = 5;
-  [[-74, 40, -84, 180], [74, 40, 84, 180], [-50, 80, -54, 190], [50, 80, 54, 190]].forEach(([a, b, c, d]) => { ctx.beginPath(); ctx.moveTo(a, b); ctx.quadraticCurveTo((a + c) / 2 + 10, (b + d) / 2, c + sw * 0.5, d); ctx.stroke(); });
+  ctx.moveTo(-74, -30);
+  ctx.bezierCurveTo(-112, 40, -84, 120, -104 + sw, 190);
+  ctx.quadraticCurveTo(-96, 214, -72 + sw, 222); ctx.quadraticCurveTo(-60, 200, -46, 214);
+  ctx.quadraticCurveTo(-24, 230, -6, 208); ctx.quadraticCurveTo(14, 228, 34, 210);
+  ctx.quadraticCurveTo(54, 226, 70 + sw, 214); ctx.quadraticCurveTo(98, 206, 104 + sw, 186);
+  ctx.bezierCurveTo(86, 120, 112, 40, 74, -30); ctx.closePath();
+  ctx.fillStyle = vgrad(ctx, -30, 220, [[0, P.hair], [1, P.hairD]]); ctx.fill(); ctx.lineWidth = 5.5; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.strokeStyle = P.hairD; ctx.lineWidth = 4;
+  [[-80, 30, -90, 190], [80, 30, 90, 186], [-52, 70, -50, 200], [52, 70, 48, 200], [0, 90, 2, 200]].forEach(([a, b, c, d]) => { ctx.beginPath(); ctx.moveTo(a, b); ctx.bezierCurveTo(a - 10, (b + d) / 2, c + 12, (b + d) / 2 + 20, c + sw * 0.5, d); ctx.stroke(); });
   ctx.restore();
 }
 
 function drawHeadBack(ctx, who, P, t) {
-  // back of the head: just hair (used when a character faces away)
   if (P.girl) {
-    ellipse(ctx, 0, 0, 72, 70); ctx.fillStyle = P.hair; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(-70, 0); ctx.bezierCurveTo(-96, 80, -80, 160, -90, 210); ctx.lineTo(90, 210); ctx.bezierCurveTo(80, 160, 96, 80, 70, 0); ctx.closePath(); ctx.fillStyle = P.hair; ctx.fill(); ctx.stroke();
-    ctx.strokeStyle = P.hairD; ctx.lineWidth = 4; [-40, -10, 20, 50].forEach(px => { ctx.beginPath(); ctx.moveTo(px * 0.6, -50); ctx.quadraticCurveTo(px, 80, px * 1.1, 200); ctx.stroke(); });
-    emmaBow(ctx, -40, -66, -0.3);
+    ellipse(ctx, 0, -6, 76, 74); ctx.fillStyle = P.hair; ctx.fill(); ctx.lineWidth = 5.5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-74, 0); ctx.bezierCurveTo(-104, 80, -86, 160, -96, 214); ctx.lineTo(96, 214); ctx.bezierCurveTo(86, 160, 104, 80, 74, 0); ctx.closePath(); ctx.fillStyle = P.hair; ctx.fill(); ctx.stroke();
+    ctx.strokeStyle = P.hairD; ctx.lineWidth = 4; [-44, -14, 16, 46].forEach(px => { ctx.beginPath(); ctx.moveTo(px * 0.6, -54); ctx.quadraticCurveTo(px, 80, px * 1.1, 204); ctx.stroke(); });
+    emmaBow(ctx, -40, -70, -0.3, P.bowScale || 1);
   } else {
-    ellipse(ctx, 0, 4, 66, 68); ctx.fillStyle = P.skin; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    faceShape(ctx); ctx.fillStyle = P.skin; ctx.fill(); ctx.lineWidth = 5.5; ctx.strokeStyle = INK; ctx.stroke();
     kidHair(ctx, P, t, true);
   }
 }
 
-function emmaBow(ctx, x, y, rot) {
-  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
-  [-1, 1].forEach(sd => { ctx.beginPath(); ctx.moveTo(0, 0); ctx.quadraticCurveTo(sd * 40, -34, sd * 48, -6); ctx.quadraticCurveTo(sd * 44, 22, 0, 0); ctx.fillStyle = '#ff7fb0'; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(sd * 8, 2); ctx.quadraticCurveTo(sd * 30, -14, sd * 36, -4); ctx.lineWidth = 3; ctx.strokeStyle = '#ffb3d1'; ctx.stroke(); });
-  circle(ctx, 0, 0, 10); ctx.fillStyle = '#ff5d9e'; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+function emmaBow(ctx, x, y, rot, sc = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc, sc);
+  [-1, 1].forEach(sd => {
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.bezierCurveTo(sd * 30, -40, sd * 58, -26, sd * 52, 0); ctx.bezierCurveTo(sd * 50, 24, sd * 26, 22, 0, 0);
+    ctx.fillStyle = '#ff7fb0'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(sd * 10, -2); ctx.quadraticCurveTo(sd * 30, -22, sd * 42, -10); ctx.lineWidth = 3.5; ctx.strokeStyle = '#ffc2dc'; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(sd * 6, 6); ctx.quadraticCurveTo(sd * 16, 16, sd * 22, 22); ctx.lineWidth = 9; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 5; ctx.strokeStyle = '#ff6aa3'; ctx.stroke();
+  });
+  ellipse(ctx, 0, 0, 12, 11); ctx.fillStyle = '#ff4f97'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
   ctx.restore();
 }
 
-// spiky ginger hair (boy) / short dark hair (Ryan)
+// soft anime spikes for the boy (and a neat cut for Ryan)
 function kidHair(ctx, P, t, back = false) {
-  const spikes = P.ryan
-    ? [[-72, 6], [-74, -40], [-56, -70], [-20, -86], [20, -86], [56, -72], [74, -40], [72, 6], [56, -26], [30, -44], [0, -36], [-30, -46], [-56, -26]]
-    : [[-74, 10], [-86, -24], [-70, -40], [-88, -66], [-56, -72], [-60, -104], [-28, -88], [-14, -118], [8, -92], [30, -116], [40, -86], [70, -98], [64, -66], [90, -58], [72, -36], [86, -10], [70, 8],
-       [58, -22], [46, -10], [34, -36], [18, -16], [4, -40], [-12, -14], [-24, -40], [-40, -12], [-52, -34], [-62, -4]];
-  ctx.beginPath();
-  spikes.forEach(([a, b], i) => { const w = Math.sin(t * 2 + i) * 1.2; i ? ctx.lineTo(a + w, b) : ctx.moveTo(a, b); });
-  ctx.closePath();
-  if (back) { ctx.save(); ctx.fillStyle = P.hair; ellipse(ctx, 0, -8, 70, 64); ctx.fill(); ctx.restore(); }
-  ctx.beginPath(); spikes.forEach(([a, b], i) => { const w = Math.sin(t * 2 + i) * 1.2; i ? ctx.lineTo(a + w, b) : ctx.moveTo(a, b); }); ctx.closePath();
-  ctx.fillStyle = P.hair; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+  const w = i => Math.sin(t * 2 + i) * 1.0;
+  const crown = P.ryan
+    ? [[-70, 18], [-76, -36], [-58, -72], [-22, -90], [22, -90], [58, -74], [76, -36], [70, 18], [54, -18], [26, -34], [-6, -26], [-34, -38], [-56, -16]]
+    : [[-66, 34], [-84, 10], [-74, -6], [-96, -36], [-72, -46], [-88, -82], [-52, -78], [-58, -116], [-22, -96], [-6, -130], [16, -98], [42, -124], [48, -90], [84, -102], [72, -64], [100, -54], [74, -32], [92, -4], [68, 8], [66, 34],
+       [58, -10], [50, -34], [38, -10], [26, -36], [10, -8], [-2, -34], [-18, -10], [-30, -36], [-44, -12], [-54, -34], [-62, -8]];
+  const pathIt = () => { ctx.beginPath(); crown.forEach(([a, b], i) => { const p = [a + w(i), b]; if (!i) ctx.moveTo(...p); else { const q = crown[i - 1]; ctx.quadraticCurveTo((q[0] + a) / 2 + (b - q[1]) * 0.12, (q[1] + b) / 2 - (a - q[0]) * 0.12, p[0], p[1]); } }); ctx.closePath(); };
+  if (back) { ellipse(ctx, 0, -10, 74, 66); ctx.fillStyle = P.hair; ctx.fill(); }
+  pathIt();
+  ctx.fillStyle = vgrad(ctx, -130, 30, [[0, P.hairL || P.hair], [0.35, P.hair], [1, P.hairD]]); ctx.fill();
+  ctx.lineWidth = 5.5; ctx.strokeStyle = INK; ctx.stroke();
   if (!P.ryan) {
-    ctx.fillStyle = P.hairD; [[-60, -60, -40, -76, -46, -46], [-10, -80, 10, -90, 4, -60], [40, -76, 60, -84, 50, -54]].forEach(([a, b, c, d, e, f]) => { ctx.beginPath(); ctx.moveTo(a, b); ctx.lineTo(c, d); ctx.lineTo(e, f); ctx.closePath(); ctx.fill(); });
-    ctx.fillStyle = P.hairL; [[-30, -70, -18, -84, -22, -64], [20, -72, 30, -86, 28, -66]].forEach(([a, b, c, d, e, f]) => { ctx.beginPath(); ctx.moveTo(a, b); ctx.lineTo(c, d); ctx.lineTo(e, f); ctx.closePath(); ctx.fill(); });
+    // inner strand shadows and a glossy highlight band
+    ctx.strokeStyle = P.hairD; ctx.lineWidth = 4;
+    [[-60, -66, -40, -20], [-24, -86, -14, -24], [14, -88, 18, -22], [46, -80, 42, -24], [70, -52, 58, -6]].forEach(([a, b, c, d]) => { ctx.beginPath(); ctx.moveTo(a, b); ctx.quadraticCurveTo((a + c) / 2 + 6, (b + d) / 2, c, d); ctx.stroke(); });
+    ctx.save(); ctx.globalAlpha = 0.85; ctx.fillStyle = '#ffd0a0';
+    [[-48, -70, 14], [-14, -80, 16], [22, -80, 15], [52, -70, 12]].forEach(([x, y, r]) => { ctx.beginPath(); ctx.moveTo(x - r, y); ctx.quadraticCurveTo(x, y - r * 0.9, x + r, y); ctx.quadraticCurveTo(x, y - r * 0.2, x - r, y); ctx.fill(); });
+    ctx.restore();
   }
 }
 
-const KID_BROWS = { normal: [0, 0], happy: [-4, 0], sad: [6, -10], worried: [6, -10], angry: [-8, 12], surprised: [-12, 0], shy: [4, -6], smug: [-2, 6], determined: [-4, 8], love: [-6, 0], laugh: [-6, 0], shocked: [-16, 0] };
+const KID_BROWS = { normal: [0, 0], happy: [-4, 0], sad: [5, -9], worried: [5, -9], angry: [-6, 11], surprised: [-12, 0], shy: [3, -6], smug: [-2, 6], determined: [-4, 8], love: [-6, 0], laugh: [-6, 0], shocked: [-16, 0], closed: [0, 0], sparkle: [-6, 0] };
+function animeEye(ctx, P, cx, cy, sd, ex, lk, t, who, o) {
+  let rx = P.girl ? 19 : 18, ry = P.girl ? 25 : 23;
+  if (ex === 'surprised' || ex === 'shocked') { rx *= 1.06; ry *= 1.08; }
+  if (ex === 'smug') ry *= 0.6;
+  const bt = (t + (who === 'emma' ? 1.7 : 0)) % 3.9; let open = 1; if (bt < 0.12 && !o.noBlink) open = Math.abs(bt - 0.06) / 0.06 * 0.9 + 0.1;
+  if (ex === 'happy' || ex === 'laugh' || ex === 'closed') {
+    ctx.beginPath(); ctx.moveTo(cx - rx, cy + 4); ctx.quadraticCurveTo(cx, cy - ry * 0.8, cx + rx, cy + 4); ctx.lineWidth = 6.5; ctx.strokeStyle = INK; ctx.stroke();
+    if (P.girl) { line(ctx, cx + sd * rx, cy + 2, cx + sd * (rx + 8), cy - 6, 3.5, INK); }
+    return;
+  }
+  const R = ry * open;
+  // sclera
+  ctx.save();
+  ctx.beginPath(); ctx.ellipse(cx, cy, rx, R, 0, 0, TAU);
+  if (ex === 'angry' || ex === 'determined') { ctx.save(); ctx.clip(); ctx.restore(); }
+  ctx.fillStyle = '#ffffff'; ctx.fill();
+  ctx.clip();
+  // lid clipping for angry / sad / smug
+  if (ex === 'angry' || ex === 'determined') { ctx.fillStyle = P.skin; ctx.beginPath(); ctx.moveTo(cx - sd * rx * 1.4, cy - R * 0.2); ctx.lineTo(cx + sd * rx * 1.4, cy - R * 1.2); ctx.lineTo(cx + sd * rx * 1.4, cy - R * 2); ctx.lineTo(cx - sd * rx * 1.4, cy - R * 2); ctx.closePath(); }
+  if (ex === 'shocked') {
+    circle(ctx, cx + lk[0] * 3, cy + lk[1] * 3, 4); ctx.fillStyle = INK; ctx.fill();
+  } else if (ex === 'love') {
+    heartShape(ctx, cx, cy + 2, rx * 0.85, '#ff4f8a');
+  } else {
+    const ir = ex === 'surprised' ? 0.62 : 0.82;
+    const ix = cx + lk[0] * 5, iy = cy + 3 + lk[1] * 4;
+    const g = ctx.createLinearGradient(0, iy - R * ir, 0, iy + R * ir);
+    g.addColorStop(0, '#1d1420'); g.addColorStop(0.35, P.iris); g.addColorStop(1, P.irisL || shade(P.iris, 0.45));
+    ctx.beginPath(); ctx.ellipse(ix, iy, rx * ir, R * ir * 0.98, 0, 0, TAU); ctx.fillStyle = g; ctx.fill();
+    ctx.lineWidth = 2.5; ctx.strokeStyle = 'rgba(29,20,32,0.7)'; ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(ix, iy + 2, rx * ir * 0.42, R * ir * 0.45, 0, 0, TAU); ctx.fillStyle = '#140c16'; ctx.fill();
+    // highlights
+    ctx.beginPath(); ctx.ellipse(ix - rx * 0.32, iy - R * 0.36, rx * 0.3, R * 0.24, -0.4, 0, TAU); ctx.fillStyle = '#ffffff'; ctx.fill();
+    circle(ctx, ix + rx * 0.3, iy + R * 0.32, rx * 0.13); ctx.fill();
+    if (ex === 'sparkle' || ex === 'sad' || ex === 'worried') sparkle(ctx, ix + rx * 0.2, iy - R * 0.1, 6, '#ffffff', 0);
+  }
+  if (ex === 'angry' || ex === 'determined') ctx.fill();
+  ctx.restore();
+  // upper lid: thick line with a little wing (+ lashes for Emma)
+  ctx.beginPath(); ctx.ellipse(cx, cy, rx + 1.5, R + 1.5, 0, Math.PI * 1.06, Math.PI * 1.94);
+  ctx.lineWidth = P.girl ? 7.5 : 6.5; ctx.strokeStyle = INK; ctx.stroke();
+  const ox = cx + sd * (rx + 1), oy = cy - R * 0.35;
+  ctx.beginPath(); ctx.moveTo(ox, oy); ctx.quadraticCurveTo(ox + sd * 8, oy - 6, ox + sd * 12, oy - 12); ctx.lineWidth = 4; ctx.stroke();
+  if (P.girl) { ctx.beginPath(); ctx.moveTo(cx + sd * rx * 0.75, cy - R * 0.85); ctx.quadraticCurveTo(cx + sd * (rx + 4), cy - R * 1.15, cx + sd * (rx + 8), cy - R * 1.08); ctx.lineWidth = 3.5; ctx.stroke(); }
+  // lower lash hint
+  ctx.beginPath(); ctx.ellipse(cx, cy, rx * 0.9, R + 1, 0, Math.PI * (sd > 0 ? 0.12 : 0.62), Math.PI * (sd > 0 ? 0.38 : 0.88)); ctx.lineWidth = 2.5; ctx.strokeStyle = 'rgba(29,20,32,0.7)'; ctx.stroke();
+  if (ex === 'sad' || ex === 'worried') { ctx.beginPath(); ctx.moveTo(cx - rx, cy - R - 2 + (sd > 0 ? -6 : 6)); ctx.lineTo(cx + rx, cy - R - 2 + (sd > 0 ? 6 : -6)); ctx.lineWidth = 0.01; ctx.stroke(); }
+}
+function shade(hex, amt) { // lighten a hex colour towards white
+  const n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  const f = v => Math.round(v + (255 - v) * amt).toString(16).padStart(2, '0');
+  return '#' + f(r) + f(g) + f(b);
+}
+
 function drawFace(ctx, who, P, t, o) {
   const ex = o.expr || 'normal';
   const lk = o.look || [0, 0];
-  // head shape
-  ellipse(ctx, 0, 4, 66, 68); ctx.fillStyle = P.skin; ctx.fill();
   // ears
-  [-1, 1].forEach(sd => { ellipse(ctx, sd * 64, 14, 11, 15); ctx.fillStyle = P.skin; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke(); });
-  ellipse(ctx, 0, 4, 66, 68); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
-  ctx.save(); ellipse(ctx, 0, 4, 66, 68); ctx.clip(); ctx.fillStyle = 'rgba(200,120,90,0.12)'; ellipse(ctx, 30, 30, 50, 60); ctx.fill(); ctx.restore();
-  // blush
-  const bl = clamp(o.blush || (ex === 'shy' || ex === 'love' ? 0.8 : 0));
-  if (bl > 0) {
-    ctx.save(); ctx.globalAlpha = bl;
-    [-1, 1].forEach(sd => { ellipse(ctx, sd * 36, 34, 18, 9); ctx.fillStyle = 'rgba(255,110,130,0.55)'; ctx.fill();
-      for (let i = 0; i < 3; i++) line(ctx, sd * 36 - 10 + i * 8, 38, sd * 36 - 4 + i * 8, 30, 2.5, 'rgba(230,80,100,0.8)'); });
-    ctx.restore();
-  }
+  [-1, 1].forEach(sd => { ellipse(ctx, sd * 63, 14, 10, 15); ctx.fillStyle = P.skin; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke(); ellipse(ctx, sd * 63, 15, 4, 8); ctx.fillStyle = P.skinD; ctx.fill(); });
+  faceShape(ctx);
+  ctx.fillStyle = P.skin; ctx.fill();
+  ctx.save(); faceShape(ctx); ctx.clip();
+  ctx.fillStyle = 'rgba(190,110,90,0.16)'; ellipse(ctx, 0, -46, 80, 34); ctx.fill();       // hair shadow on the forehead
+  ctx.fillStyle = 'rgba(190,110,90,0.10)'; ellipse(ctx, 40, 40, 40, 56); ctx.fill();
+  ctx.restore();
+  faceShape(ctx); ctx.lineWidth = 5.5; ctx.strokeStyle = INK; ctx.stroke();
+  // blush (soft, always a little)
+  const bl = clamp(Math.max(o.blush || (ex === 'shy' || ex === 'love' ? 0.85 : 0), P.baseBlush || 0, P.girl ? 0.35 : 0.2));
+  ctx.save(); ctx.globalAlpha = bl;
+  [-1, 1].forEach(sd => { ctx.fillStyle = radial(ctx, sd * 36, 36, 22, [[0, 'rgba(255,105,135,0.75)'], [1, 'rgba(255,105,135,0)']]); ellipse(ctx, sd * 36, 36, 22, 13); ctx.fill();
+    if (bl > 0.6) for (let i = 0; i < 3; i++) line(ctx, sd * 36 - 9 + i * 8, 40, sd * 36 - 4 + i * 8, 32, 2.2, 'rgba(225,70,100,0.85)'); });
+  ctx.restore();
   // eyes
-  const eY = 12, eX = 26;
-  [-1, 1].forEach(sd => {
-    const cx = sd * eX + lk[0] * 6, cy = eY + lk[1] * 4;
-    if (ex === 'happy' || ex === 'laugh' || ex === 'closed') {
-      ctx.beginPath(); ctx.arc(cx, cy + 6, 14, Math.PI * 1.15, Math.PI * 1.85); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
-      if (P.girl) line(ctx, cx + sd * 13, cy, cx + sd * 19, cy - 5, 3, INK);
-      return;
-    }
-    if (ex === 'love') { heartShape(ctx, cx, cy, 15, '#ff4f7a'); return; }
-    let ry = P.girl ? 21 : 19, rx = P.girl ? 15 : 14;
-    if (ex === 'surprised' || ex === 'shocked') { ry *= 1.1; rx *= 1.05; }
-    if (ex === 'angry' || ex === 'determined' || ex === 'smug') ry *= 0.78;
-    // blink
-    const bt = (t + (who === 'emma' ? 1.7 : 0)) % 3.9; if (bt < 0.12 && !o.noBlink) ry *= Math.abs(bt - 0.06) / 0.06 * 0.9 + 0.1;
-    ellipse(ctx, cx, cy, rx, ry); ctx.fillStyle = '#ffffff'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
-    if (ry > 5) {
-      const ir = ex === 'shocked' ? 5 : (ex === 'surprised' ? 8 : 11);
-      const ix = cx + lk[0] * 4, iy = cy + 2 + lk[1] * 3;
-      ellipse(ctx, ix, iy, ir, Math.min(ry - 2, ir * 1.25)); ctx.fillStyle = P.iris; ctx.fill();
-      circle(ctx, ix, iy + 2, ir * 0.45); ctx.fillStyle = '#1a0e08'; ctx.fill();
-      circle(ctx, ix - ir * 0.35, iy - ir * 0.45, ir * 0.38); ctx.fillStyle = '#fff'; ctx.fill();
-      circle(ctx, ix + ir * 0.3, iy + ir * 0.4, ir * 0.16); ctx.fill();
-      if (ex === 'sparkle') { sparkle(ctx, ix, iy, 9, '#fff6a0', t * 3); }
-    }
-    // upper lid line (+ lashes for Emma)
-    ctx.beginPath(); ctx.ellipse(cx, cy, rx + 1, ry + 1, 0, Math.PI * 1.1, Math.PI * 1.9); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
-    if (P.girl) { line(ctx, cx + sd * rx * 0.8, cy - ry * 0.6, cx + sd * (rx + 7), cy - ry * 0.9, 3.5, INK); line(ctx, cx + sd * rx * 0.95, cy - ry * 0.2, cx + sd * (rx + 8), cy - ry * 0.35, 3.5, INK); }
-    if (ex === 'sad' || ex === 'worried') { line(ctx, cx - rx, cy - ry * 0.55 + sd * 0, cx + rx, cy - ry * 0.55, 0.1, INK); }
-  });
+  const eY = 14, eX = P.girl ? 29 : 28;
+  [-1, 1].forEach(sd => animeEye(ctx, P, sd * eX + lk[0] * 5, eY + lk[1] * 3, sd, ex, lk, t, who, o));
+  // nose: tiny
+  ctx.beginPath(); ctx.moveTo(1 + lk[0] * 4, 34); ctx.lineTo(4 + lk[0] * 4, 38); ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(150,80,60,0.75)'; ctx.stroke();
   // mouth
   const m = o.mouth || { normal: 'smile', happy: 'grin', laugh: 'laugh', sad: 'frown', worried: 'wavy', angry: 'grit', surprised: 'o', shocked: 'O', shy: 'small', smug: 'smirk', determined: 'line', love: 'grin', sparkle: 'grin', closed: 'smile' }[ex] || 'smile';
-  const my = 46, mx = lk[0] * 4;
-  ctx.lineWidth = 4.5; ctx.strokeStyle = INK;
-  if (m === 'smile') { ctx.beginPath(); ctx.arc(mx, my - 8, 12, 0.35, Math.PI - 0.35); ctx.stroke(); }
-  else if (m === 'small') { ctx.beginPath(); ctx.arc(mx, my - 4, 6, 0.4, Math.PI - 0.4); ctx.stroke(); }
+  const my = 52, mx = lk[0] * 4;
+  ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.lineCap = 'round';
+  const inside = '#a8323e', tongue = '#ff8a96';
+  if (m === 'smile') { ctx.beginPath(); ctx.moveTo(mx - 9, my - 3); ctx.quadraticCurveTo(mx, my + 5, mx + 9, my - 3); ctx.stroke(); }
+  else if (m === 'small') { ctx.beginPath(); ctx.moveTo(mx - 5, my - 2); ctx.quadraticCurveTo(mx, my + 2, mx + 5, my - 2); ctx.stroke(); }
   else if (m === 'grin' || m === 'laugh') {
-    ctx.beginPath(); ctx.moveTo(mx - 16, my - 6); ctx.quadraticCurveTo(mx, my + (m === 'laugh' ? 24 : 16), mx + 16, my - 6); ctx.closePath();
-    ctx.fillStyle = '#7a2a2a'; ctx.fill(); ctx.stroke();
-    ctx.save(); ctx.clip(); ctx.fillStyle = '#fff'; ctx.fillRect(mx - 16, my - 8, 32, 6); ellipse(ctx, mx, my + 12, 8, 5); ctx.fillStyle = '#ff7f8a'; ctx.fill(); ctx.restore();
+    const d = m === 'laugh' ? 20 : 13;
+    ctx.beginPath(); ctx.moveTo(mx - 13, my - 6); ctx.quadraticCurveTo(mx, my - 2, mx + 13, my - 6); ctx.quadraticCurveTo(mx + 10, my + d, mx, my + d); ctx.quadraticCurveTo(mx - 10, my + d, mx - 13, my - 6); ctx.closePath();
+    ctx.fillStyle = inside; ctx.fill(); ctx.save(); ctx.clip(); ellipse(ctx, mx, my + d, 10, 8); ctx.fillStyle = tongue; ctx.fill(); ctx.fillStyle = '#fff'; ctx.fillRect(mx - 13, my - 8, 26, 5); ctx.restore(); ctx.stroke();
   }
-  else if (m === 'frown') { ctx.beginPath(); ctx.arc(mx, my + 6, 10, Math.PI + 0.5, -0.5); ctx.stroke(); }
-  else if (m === 'wavy') { ctx.beginPath(); for (let i = 0; i <= 8; i++) ctx.lineTo(mx - 14 + i * 3.5, my - 2 + (i % 2 ? -3 : 3)); ctx.stroke(); }
-  else if (m === 'grit') { rrect(ctx, mx - 14, my - 8, 28, 12, 4); ctx.fillStyle = '#fff'; ctx.fill(); ctx.stroke(); line(ctx, mx - 14, my - 2, mx + 14, my - 2, 2.5, INK); }
-  else if (m === 'o') { ellipse(ctx, mx, my - 2, 7, 9); ctx.fillStyle = '#7a2a2a'; ctx.fill(); ctx.stroke(); }
-  else if (m === 'O') { ellipse(ctx, mx, my, 12, 16); ctx.fillStyle = '#7a2a2a'; ctx.fill(); ctx.stroke(); }
-  else if (m === 'smirk') { ctx.beginPath(); ctx.moveTo(mx - 10, my - 4); ctx.quadraticCurveTo(mx + 4, my + 2, mx + 14, my - 10); ctx.stroke(); }
-  else if (m === 'line') { line(ctx, mx - 10, my - 2, mx + 10, my - 2, 4.5, INK); }
-  else if (m === 'talk') { const op = 3 + Math.abs(Math.sin(t * 18)) * 9; ellipse(ctx, mx, my - 2, 10, op); ctx.fillStyle = '#7a2a2a'; ctx.fill(); ctx.stroke(); }
-  if (P.girl && (m === 'smile' || m === 'small')) { ctx.save(); ctx.globalAlpha = 0.5; ellipse(ctx, mx, my - 2, 6, 2); ctx.fillStyle = '#ff7f9a'; ctx.fill(); ctx.restore(); }
-  // nose
-  ctx.beginPath(); ctx.arc(2 + lk[0] * 4, 30, 4, 0.2, Math.PI * 0.9); ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(120,60,40,0.6)'; ctx.stroke();
+  else if (m === 'frown') { ctx.beginPath(); ctx.moveTo(mx - 8, my + 2); ctx.quadraticCurveTo(mx, my - 6, mx + 8, my + 2); ctx.stroke(); }
+  else if (m === 'wavy') { ctx.beginPath(); for (let i = 0; i <= 6; i++) ctx.lineTo(mx - 11 + i * 3.7, my - 1 + (i % 2 ? -2.5 : 2.5)); ctx.stroke(); }
+  else if (m === 'grit') { rrect(ctx, mx - 12, my - 6, 24, 11, 4); ctx.fillStyle = '#fff'; ctx.fill(); ctx.stroke(); line(ctx, mx - 12, my - 0.5, mx + 12, my - 0.5, 2, INK); }
+  else if (m === 'o') { ellipse(ctx, mx, my, 5.5, 7); ctx.fillStyle = inside; ctx.fill(); ctx.stroke(); }
+  else if (m === 'O') { ellipse(ctx, mx, my + 3, 10, 14); ctx.fillStyle = inside; ctx.fill(); ctx.save(); ctx.clip(); ellipse(ctx, mx, my + 14, 8, 6); ctx.fillStyle = tongue; ctx.fill(); ctx.restore(); ctx.stroke(); }
+  else if (m === 'smirk') { ctx.beginPath(); ctx.moveTo(mx - 8, my - 1); ctx.quadraticCurveTo(mx + 3, my + 3, mx + 11, my - 7); ctx.stroke(); }
+  else if (m === 'line') { line(ctx, mx - 7, my, mx + 7, my, 4, INK); }
+  else if (m === 'talk') { const op = 2 + Math.abs(Math.sin(t * 17)) * 8; ctx.beginPath(); ctx.ellipse(mx, my, 8, op, 0, 0, TAU); ctx.fillStyle = inside; ctx.fill(); ctx.stroke(); }
   // hair on top
   if (P.girl) emmaHairFront(ctx, P, t);
   else kidHair(ctx, P, t);
-  // brows
+  // brows (drawn over the bangs so expressions always read)
   const bw = KID_BROWS[o.brows || ex] || KID_BROWS.normal;
   [-1, 1].forEach(sd => {
-    const cx = sd * eX + lk[0] * 5, by = eY - 32 + bw[0] + lk[1] * 2;
-    ctx.beginPath(); ctx.moveTo(cx - sd * 14, by + bw[1] * 0.5 * (sd > 0 ? 1 : 1)); ctx.quadraticCurveTo(cx, by - 5, cx + sd * 14, by - bw[1] * 0.5);
-    ctx.lineWidth = P.girl ? 6 : 8; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = P.girl ? 3 : 4.5; ctx.strokeStyle = P.hairD; ctx.stroke();
+    const cx = sd * eX + lk[0] * 5, by = eY - 34 + bw[0] + lk[1] * 2;
+    ctx.beginPath(); ctx.moveTo(cx - sd * 13, by + bw[1] * 0.5); ctx.quadraticCurveTo(cx + sd * 2, by - 5, cx + sd * 14, by - bw[1] * 0.4 + 2);
+    ctx.lineWidth = P.girl ? 5 : 6.5; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = P.girl ? 2.5 : 3.5; ctx.strokeStyle = P.hairD; ctx.stroke();
   });
-  // extras
-  if (ex === 'angry' && !P.girl) { const ph = (t * 1.5) % 1; [-1, 1].forEach(sd => { circle(ctx, sd * (90 + ph * 30), -60 - ph * 40, 12 + ph * 10); ctx.fillStyle = `rgba(255,255,255,${0.8 * (1 - ph)})`; ctx.fill(); }); }
-  if (o.sweat) sweatDrop(ctx, 74, -30 + ((t * 30) % 20), 0.9);
+  if (ex === 'angry' && !P.girl) { const ph = (t * 1.5) % 1; [-1, 1].forEach(sd => { circle(ctx, sd * (92 + ph * 30), -64 - ph * 40, 12 + ph * 10); ctx.fillStyle = `rgba(255,255,255,${0.8 * (1 - ph)})`; ctx.fill(); }); }
+  if (o.sweat) sweatDrop(ctx, 76, -28 + ((t * 30) % 20), 0.9);
 }
 
 function emmaHairFront(ctx, P, t) {
-  // crown + side-swept bangs + side locks
+  const sw = Math.sin(t * 1.5) * 3;
+  // crown with soft volume
   ctx.beginPath();
-  ctx.moveTo(-72, 30);
-  ctx.bezierCurveTo(-84, -60, -40, -92, 4, -90);
-  ctx.bezierCurveTo(56, -90, 86, -56, 74, 30);
-  ctx.lineTo(62, 40); ctx.quadraticCurveTo(64, -10, 50, -30);
-  ctx.quadraticCurveTo(40, -6, 24, -10); ctx.quadraticCurveTo(14, -34, 2, -40);
-  ctx.quadraticCurveTo(-8, -12, -26, -10); ctx.quadraticCurveTo(-36, -30, -46, -36);
-  ctx.quadraticCurveTo(-58, -8, -60, 40); ctx.closePath();
-  ctx.fillStyle = P.hair; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
-  ctx.strokeStyle = P.hairL; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-40, -70); ctx.quadraticCurveTo(-6, -84, 30, -74); ctx.stroke();
-  ctx.strokeStyle = P.hairD; ctx.lineWidth = 3.5; [[-30, -60, -30, -16], [12, -70, 8, -40], [40, -60, 42, -16]].forEach(([a, b, c, d]) => { ctx.beginPath(); ctx.moveTo(a, b); ctx.quadraticCurveTo(a - 6, (b + d) / 2, c, d); ctx.stroke(); });
-  // front side locks
-  [-1, 1].forEach(sd => { ctx.beginPath(); ctx.moveTo(sd * 62, 10); ctx.bezierCurveTo(sd * 72, 60, sd * 60, 100, sd * 66 + Math.sin(t * 1.5) * 3, 140); ctx.quadraticCurveTo(sd * 54, 110, sd * 50, 30); ctx.closePath(); ctx.fillStyle = P.hair; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke(); });
-  emmaBow(ctx, 44, -78, 0.35);
+  ctx.moveTo(-76, 34);
+  ctx.bezierCurveTo(-92, -66, -40, -100, 6, -98);
+  ctx.bezierCurveTo(60, -98, 96, -62, 78, 34);
+  // side-swept anime bangs (right to left), pointed tips
+  ctx.lineTo(64, 44); ctx.quadraticCurveTo(70, 0, 58, -34);
+  ctx.quadraticCurveTo(52, -16, 42, -12); ctx.quadraticCurveTo(38, -30, 26, -42);
+  ctx.quadraticCurveTo(20, -20, 6, -14); ctx.quadraticCurveTo(4, -32, -8, -46);
+  ctx.quadraticCurveTo(-16, -24, -30, -16); ctx.quadraticCurveTo(-30, -32, -42, -42);
+  ctx.quadraticCurveTo(-52, -22, -60, -10); ctx.quadraticCurveTo(-62, 20, -64, 44); ctx.closePath();
+  ctx.fillStyle = vgrad(ctx, -100, 40, [[0, P.hairL], [0.4, P.hair], [1, P.hairD]]); ctx.fill();
+  ctx.lineWidth = 5.5; ctx.strokeStyle = INK; ctx.stroke();
+  // glossy highlight band ("angel ring")
+  ctx.save(); ctx.globalAlpha = 0.8; ctx.fillStyle = '#ffb59a';
+  [[-46, -66, 12], [-20, -76, 13], [8, -78, 13], [36, -72, 12], [58, -58, 10]].forEach(([x, y, r]) => { ctx.beginPath(); ctx.moveTo(x - r, y + 3); ctx.quadraticCurveTo(x, y - r, x + r, y + 3); ctx.quadraticCurveTo(x, y - 2, x - r, y + 3); ctx.fill(); });
+  ctx.restore();
+  ctx.strokeStyle = P.hairD; ctx.lineWidth = 3.5;
+  [[-34, -62, -36, -14], [-4, -74, -6, -30], [24, -70, 26, -26], [50, -56, 50, -14]].forEach(([a, b, c, d]) => { ctx.beginPath(); ctx.moveTo(a, b); ctx.quadraticCurveTo(a - 6, (b + d) / 2, c, d); ctx.stroke(); });
+  // long side locks framing the face
+  [-1, 1].forEach(sd => {
+    ctx.beginPath(); ctx.moveTo(sd * 66, 6);
+    ctx.bezierCurveTo(sd * 80, 60, sd * 64, 110, sd * (74 + sw * 0.5), 156);
+    ctx.quadraticCurveTo(sd * 62, 150, sd * 58, 132); ctx.quadraticCurveTo(sd * 54, 146, sd * 48, 140);
+    ctx.bezierCurveTo(sd * 56, 100, sd * 50, 60, sd * 52, 24); ctx.closePath();
+    ctx.fillStyle = vgrad(ctx, 0, 160, [[0, P.hair], [1, P.hairD]]); ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(sd * 60, 30); ctx.quadraticCurveTo(sd * 66, 90, sd * 62, 130); ctx.lineWidth = 2.5; ctx.strokeStyle = P.hairD; ctx.stroke();
+  });
+  emmaBow(ctx, 52, -90, 0.4, P.bowScale || 1);
 }
 
 function heartShape(ctx, x, y, r, col) {

@@ -1,0 +1,370 @@
+[
+ {
+  "scene": "hallway",
+  "who": "vo",
+  "sub": "Step one: walk normally. How do I walk normally? Left foot. Right foot. Why are my arms doing this?",
+  "pause": 0.8
+ },
+ {
+  "scene": "hallway",
+  "who": "vo",
+  "sub": "Okay. Normal day. Normal hallway. Just don't look at Emma. Don't look at Emma. Don't look at...",
+  "pause": 0.5
+ },
+ {
+  "scene": "hallway",
+  "hold": 1.6
+ },
+ {
+  "scene": "hallway",
+  "who": "vo",
+  "sub": "She's smiling. At me. Why is she smiling at me? Is there something on my face? Is it toothpaste? It's toothpaste.",
+  "pause": 0.4
+ },
+ {
+  "scene": "hallway",
+  "who": "emma",
+  "sub": "It's not toothpaste.",
+  "pause": 0.6
+ },
+ {
+  "scene": "hallway",
+  "who": "boy",
+  "sub": "...What?",
+  "pause": 0.4,
+  "say": "What?"
+ },
+ {
+  "scene": "hallway",
+  "who": "emma",
+  "sub": "Nothing! See you in class!",
+  "pause": 0.8
+ },
+ {
+  "scene": "hallway",
+  "who": "vo",
+  "sub": "Wait. I never said toothpaste. ...Did I say toothpaste?",
+  "pause": 1.2,
+  "say": "Wait. I never said toothpaste. Did I say toothpaste?"
+ },
+ {
+  "scene": "title",
+  "hold": 4.2
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "Emma sits next to me in biology. Which is great. And also terrible. Mostly terrible.",
+  "pause": 0.8
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "She smells like strawberries. Is that weird? That's weird. Do not think about strawberries.",
+  "pause": 0.6
+ },
+ {
+  "scene": "classroom",
+  "who": "emma",
+  "sub": "It's my shampoo. Strawberry and vanilla.",
+  "pause": 0.6
+ },
+ {
+  "scene": "classroom",
+  "who": "boy",
+  "sub": "I didn't... say anything.",
+  "pause": 0.5,
+  "say": "I didn't say anything."
+ },
+ {
+  "scene": "classroom",
+  "who": "emma",
+  "sub": "Hmm? Oh. You didn't?",
+  "pause": 0.8
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "She went back to her notes like nothing happened. My brain did not go back to anything.",
+  "pause": 1.2
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "Maybe I imagined it. People say strawberry all the time. Probably. Right?",
+  "pause": 1.0
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "Okay. Science time. If she can hear my thoughts, I need a test. Something weird. Something nobody would ever say out loud.",
+  "pause": 0.8
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "Test number one. If you can hear me... scratch your nose.",
+  "pause": 1.6
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "...Coincidence. Totally a coincidence. Test number two.",
+  "pause": 0.8,
+  "say": "Coincidence. Totally a coincidence. Test number two."
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "Purple elephants. Eating pizza. Wearing tiny sunglasses.",
+  "pause": 0.6
+ },
+ {
+  "scene": "mystery",
+  "hold": 2.2
+ },
+ {
+  "scene": "mystery",
+  "who": "boy",
+  "sub": "What is so funny?",
+  "pause": 0.5
+ },
+ {
+  "scene": "mystery",
+  "who": "emma",
+  "sub": "Nothing! Nothing. I just... really like elephants.",
+  "pause": 0.8
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "Oh no. Oh no, no, no.",
+  "pause": 1.2
+ },
+ {
+  "scene": "cafeteria",
+  "who": "vo",
+  "sub": "At lunch, I had a plan. Think about nothing. Absolutely nothing. Empty brain. Blank wall.",
+  "pause": 0.6
+ },
+ {
+  "scene": "cafeteria",
+  "who": "vo",
+  "sub": "Which, it turns out, is impossible when she's sitting right across from you.",
+  "pause": 0.8
+ },
+ {
+  "scene": "cafeteria",
+  "who": "vo",
+  "sub": "Don't think about her eyes. Pink. Like cotton candy. No! Blank wall. Think about walls. Nice, boring walls.",
+  "pause": 0.6
+ },
+ {
+  "scene": "cafeteria",
+  "who": "emma",
+  "sub": "Cotton candy?",
+  "pause": 0.8
+ },
+ {
+  "scene": "cafeteria",
+  "who": "vo",
+  "sub": "Oh no. Okay. Brain, I am begging you. Please behave.",
+  "pause": 0.8
+ },
+ {
+  "scene": "cafeteria",
+  "who": "vo",
+  "sub": "Walking home together. Holding hands. Watching a movie, sharing popcorn... and she falls asleep on my shoulder...",
+  "pause": 1.0
+ },
+ {
+  "scene": "cafeteria",
+  "who": "emma",
+  "sub": "...Popcorn sounds nice.",
+  "pause": 1.0,
+  "say": "Popcorn sounds nice."
+ },
+ {
+  "scene": "cafeteria",
+  "who": "vo",
+  "sub": "I wanted to crawl inside my hoodie and live there forever.",
+  "pause": 1.4
+ },
+ {
+  "scene": "gates",
+  "who": "vo",
+  "sub": "After school, I tried to escape. I almost made it.",
+  "pause": 0.5
+ },
+ {
+  "scene": "gates",
+  "who": "emma",
+  "sub": "Hey! Wait. Can we talk?",
+  "pause": 0.5
+ },
+ {
+  "scene": "gates",
+  "who": "boy",
+  "sub": "Me? Talk? Sure. Yes. About... the weather? The weather's great.",
+  "pause": 0.6
+ },
+ {
+  "scene": "gates",
+  "who": "emma",
+  "sub": "I need to tell you something. And you have to promise not to freak out.",
+  "pause": 0.6
+ },
+ {
+  "scene": "gates",
+  "who": "vo",
+  "sub": "Too late. Way, way too late.",
+  "pause": 0.7
+ },
+ {
+  "scene": "gates",
+  "who": "emma",
+  "sub": "I can hear your thoughts.",
+  "pause": 1.0
+ },
+ {
+  "scene": "gates",
+  "who": "boy",
+  "sub": "...All of them?",
+  "pause": 0.6,
+  "say": "All of them?"
+ },
+ {
+  "scene": "gates",
+  "who": "emma",
+  "sub": "The toothpaste. The strawberries. The elephants. The popcorn.",
+  "pause": 0.6
+ },
+ {
+  "scene": "gates",
+  "who": "boy",
+  "sub": "So... all of them.",
+  "pause": 1.2
+ },
+ {
+  "scene": "gates",
+  "who": "boy",
+  "sub": "How long have you... been able to do that?",
+  "pause": 0.4,
+  "say": "How long have you been able to do that?"
+ },
+ {
+  "scene": "gates",
+  "who": "emma",
+  "sub": "Since Monday. I woke up, and suddenly I could hear you. Only you. It was very loud.",
+  "pause": 1.0
+ },
+ {
+  "scene": "confession",
+  "who": "emma",
+  "sub": "But here's the thing. I can't hear anyone else's thoughts. Only yours.",
+  "pause": 0.6
+ },
+ {
+  "scene": "confession",
+  "who": "boy",
+  "sub": "Why... only mine?",
+  "pause": 0.7,
+  "say": "Why only mine?"
+ },
+ {
+  "scene": "confession",
+  "who": "emma",
+  "sub": "I think... because I like you. Like, a lot. I think my heart just... tuned in.",
+  "pause": 1.0
+ },
+ {
+  "scene": "confession",
+  "who": "vo",
+  "sub": "My brain tried to think of something cool to say. It came up with: \"Wow.\"",
+  "pause": 0.6,
+  "say": "My brain tried to think of something cool to say. It came up with: wow."
+ },
+ {
+  "scene": "confession",
+  "who": "emma",
+  "sub": "Wow is good. I like wow.",
+  "pause": 1.4
+ },
+ {
+  "scene": "confession",
+  "who": "boy",
+  "sub": "So... do you know what I'm thinking right now?",
+  "pause": 0.4,
+  "say": "So, do you know what I'm thinking right now?"
+ },
+ {
+  "scene": "confession",
+  "who": "emma",
+  "sub": "That you want to hold my hand.",
+  "pause": 0.5
+ },
+ {
+  "scene": "confession",
+  "who": "boy",
+  "sub": "...Can I?",
+  "pause": 0.5,
+  "say": "Can I?"
+ },
+ {
+  "scene": "confession",
+  "who": "emma",
+  "sub": "You already did. In your head. Three times.",
+  "pause": 1.2
+ },
+ {
+  "scene": "walk",
+  "who": "vo",
+  "sub": "We walked home together. Holding hands. For real this time, not in a fantasy bubble.",
+  "pause": 0.8
+ },
+ {
+  "scene": "walk",
+  "who": "vo",
+  "sub": "Her hand was warm. And for the first time all week, my head was quiet. Well... almost quiet.",
+  "pause": 0.8
+ },
+ {
+  "scene": "walk",
+  "who": "vo",
+  "sub": "And I thought... maybe I could call her my girlfriend. Is that too fast? Would she even...",
+  "pause": 0.4
+ },
+ {
+  "scene": "walk",
+  "who": "emma",
+  "sub": "Boyfriend!",
+  "pause": 0.6
+ },
+ {
+  "scene": "walk",
+  "who": "boy",
+  "sub": "...What?",
+  "pause": 0.5,
+  "say": "What?"
+ },
+ {
+  "scene": "walk",
+  "who": "emma",
+  "sub": "You were going to ask. The answer is yes. You're my boyfriend now.",
+  "pause": 1.2
+ },
+ {
+  "scene": "walk",
+  "hold": 2.6
+ },
+ {
+  "scene": "walk",
+  "who": "vo",
+  "sub": "You know what? Having your thoughts read isn't so bad. As long as it's by the right person.",
+  "pause": 2.4
+ },
+ {
+  "scene": "endcard",
+  "hold": 7.0
+ }
+]
