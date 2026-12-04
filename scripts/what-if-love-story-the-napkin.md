@@ -13,6 +13,14 @@ A year later he is standing at a wedding altar as the best man, holding the ring
 **Core motif:** He is a **question mark (?)**. She draws an **exclamation mark (!)** beside it: *"Somebody has to be the answer."*
 The **broken yellow umbrella** and a **paper napkin** carry the plot from start to finish.
 
+**Produced video:** `videos/what-if-love-story-the-broken-umbrella.mp4` (5:38).
+For pacing, the video adds four short beats to this script:
+- the laundromat dance and *"Am I still a stranger?" / "…Not anymore."* (scene 3);
+- Max's *"You two don't talk much."* exchange (scene 8);
+- *"Which brings us back to the ring…"* before the officiant (scene 11);
+- Theo waiting after sunset: *"That's the thing about luck. It doesn't like to be rushed."* (scene 12).
+The exact recorded lines are in `what-if-love-story/script.json`.
+
 ---
 
 ## PART 1 — THE SCRIPT (with timestamps)

@@ -41,6 +41,8 @@ function drawHero(ctx, x, y, s, o = {}) {
   ctx.scale(s * (o.sqx || 1), s * (o.sqy || 1));
   const rim = o.rim; // rim light colour for dark scenes
   const OL = 7;
+  const cs = o.style || {};           // costume / character style (June, Max…); default = Theo
+  const LEG = cs.legCol || '#0b0b0d', SHOE = cs.shoeCol || '#141417';
 
   const sit = o.sit || 0;
   const hipY = -78, shY = -158;
@@ -59,9 +61,10 @@ function drawHero(ctx, x, y, s, o = {}) {
     }
     ctx.beginPath(); ctx.moveTo(side * 18, hipY); ctx.lineTo(kx, ky); ctx.lineTo(fx, fy);
     if (rim) { ctx.lineWidth = 34; ctx.strokeStyle = rim; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke(); }
-    ctx.lineWidth = 26; ctx.strokeStyle = '#0b0b0d'; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke();
+    ctx.lineWidth = 26; ctx.strokeStyle = LEG; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke();
+    if (LEG !== '#0b0b0d') { ctx.lineWidth = 32; ctx.globalCompositeOperation = 'destination-over'; ctx.strokeStyle = '#000'; ctx.stroke(); ctx.globalCompositeOperation = 'source-over'; }
     // shoe
-    ellipse(ctx, fx + 10 * f, fy + 2, 24, 13); fillStroke(ctx, '#141417', rim ? 4 : OL, rim || '#000');
+    ellipse(ctx, fx + 10 * f, fy + 2, 24, 13); fillStroke(ctx, SHOE, rim ? 4 : OL, rim || '#000');
     ellipse(ctx, fx + 4 * f, fy - 3, 8, 3); ctx.fillStyle = '#3a3a42'; ctx.fill();
   };
   const wp = o.walk || 0, amp = o.walkAmp == null ? (o.run ? 0.8 : 0.45) : o.walkAmp;
@@ -76,17 +79,22 @@ function drawHero(ctx, x, y, s, o = {}) {
     ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(ex, ey); ctx.lineTo(hx, hy);
     if (rim) { ctx.lineWidth = 30; ctx.strokeStyle = rim; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke(); }
     ctx.lineWidth = 22; ctx.strokeStyle = '#0b0b0d'; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.stroke();
-    // sleeve on upper arm
-    const mx = sx + (ex - sx) * 0.7, my = sy + (ey - sy) * 0.7;
-    ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(mx, my);
+    // sleeve (upper arm by default; full length for coats / blazer)
+    const full = cs.sleeveFull || o.blazer;
+    const mx = full ? sx + (hx - sx) * 0.0 : sx + (ex - sx) * 0.7, my = full ? sy : sy + (ey - sy) * 0.7;
+    ctx.beginPath(); ctx.moveTo(sx, sy);
+    if (full) { ctx.lineTo(ex, ey); ctx.lineTo(ex + (hx - ex) * 0.78, ey + (hy - ey) * 0.78); } else ctx.lineTo(mx, my);
     ctx.lineWidth = 34; ctx.strokeStyle = '#111'; ctx.stroke();
-    ctx.lineWidth = 22; ctx.strokeStyle = side === f ? RED : RED_D; ctx.stroke();
+    const sc = o.blazer ? '#24242c' : (cs.sleeve || (side === f ? RED : RED_D));
+    ctx.lineWidth = 22; ctx.strokeStyle = sc; ctx.stroke();
     // hand
     circle(ctx, hx, hy, 15); fillStroke(ctx, '#0b0b0d', rim ? 4 : 0, rim || '#000');
     return [hx, hy];
   };
   const handL = drawArm(-1, armA);
 
+  if (cs.torso) cs.torso(ctx, shY, hipY, f, OL, o);
+  else {
   // ---- hoodie body ----
   ctx.beginPath();
   ctx.moveTo(-50, shY); ctx.quadraticCurveTo(0, shY - 14, 50, shY);
@@ -114,6 +122,16 @@ function drawHero(ctx, x, y, s, o = {}) {
   ellipse(ctx, 0, shY + 2, 72, 24); fillStroke(ctx, RED, OL);
   ctx.beginPath(); ctx.ellipse(0, shY + 2, 58, 15, 0, 0.15, Math.PI - 0.15); ctx.lineWidth = 4; ctx.strokeStyle = RED_D; ctx.stroke();
   ellipse(ctx, 0, shY - 2, 40, 14); fillStroke(ctx, '#0b0b0d', 5);
+  if (o.blazer) { // black blazer worn over the hoodie, "?" stays visible
+    [-1, 1].forEach(sd => { ctx.beginPath(); ctx.moveTo(sd * 52, shY + 4); ctx.quadraticCurveTo(sd * 68, -112, sd * 62, hipY + 8); ctx.lineTo(sd * 30, hipY + 12); ctx.lineTo(sd * 34, -118); ctx.lineTo(sd * 22, shY + 20); ctx.closePath(); fillStroke(ctx, '#24242c', 6);
+      line(ctx, sd * 34, -118, sd * 26, shY + 22, 3, 'rgba(255,255,255,0.15)'); });
+    circle(ctx, 0, -76, 0.1); ellipse(ctx, -44, -128, 8, 5); ctx.fillStyle = '#e8e8f0'; ctx.fill();
+  }
+  }
+
+  // ---- long hair behind the head (June) ----
+  const hx0 = (o.headX || 0), hy0 = -238 + (o.headY || 0);
+  if (cs.hairBack) { ctx.save(); ctx.translate(hx0, hy0); ctx.rotate(o.headTilt || 0); cs.hairBack(ctx, 74, t); ctx.restore(); }
 
   // ---- head ----
   const hx = (o.headX || 0), hy = -238 + (o.headY || 0);
@@ -123,7 +141,7 @@ function drawHero(ctx, x, y, s, o = {}) {
   const hu = 1 + (o.hairUp || 0) * 0.12;
   const hairPath = () => {
     ctx.beginPath();
-    HAIR2.forEach(c => {
+    (cs.hair || HAIR2).forEach(c => {
       const P = (x, y) => [x * R, (y < -1.0 ? y * hu : y) * R];
       if (c[0] === 'M') ctx.moveTo(...P(c[1], c[2]));
       else if (c[0] === 'L') ctx.lineTo(...P(c[1], c[2]));
@@ -132,9 +150,10 @@ function drawHero(ctx, x, y, s, o = {}) {
     ctx.closePath();
   };
   // red -> blue rim glow around the head silhouette (reference look)
-  if (o.rimRB !== false) {
+  if (o.rimRB !== false && cs.rimRB !== false) {
     const g = ctx.createLinearGradient(-R * 1.3, 0, R * 1.3, 0);
-    g.addColorStop(0, 'rgba(255,45,85,0.95)'); g.addColorStop(0.5, 'rgba(180,70,230,0.55)'); g.addColorStop(1, 'rgba(50,165,255,0.95)');
+    const rc = cs.rimCols || ['rgba(255,45,85,0.95)', 'rgba(180,70,230,0.55)', 'rgba(50,165,255,0.95)'];
+    g.addColorStop(0, rc[0]); g.addColorStop(0.5, rc[1]); g.addColorStop(1, rc[2]);
     ctx.save(); glow(ctx, 'rgba(150,90,255,0.8)', 22); ctx.strokeStyle = g; ctx.lineWidth = 15; ctx.lineJoin = 'round';
     circle(ctx, 0, 0, R); ctx.stroke(); hairPath(); ctx.stroke(); ctx.restore();
   }
@@ -144,15 +163,21 @@ function drawHero(ctx, x, y, s, o = {}) {
   ctx.fillStyle = radial(ctx, -24, -28, R * 1.35, [[0, '#38383f'], [0.5, '#232327'], [1, '#121215']]);
   ctx.fill(); ctx.lineWidth = OL; ctx.strokeStyle = '#000'; ctx.stroke();
   // hair
-  hairPath(); fillStroke(ctx, '#1d1d22', OL, '#000');
-  ctx.strokeStyle = '#0a0a0c'; ctx.lineWidth = 4; ctx.lineCap = 'round';
-  [[-0.5, -1.1, -0.36, -0.72], [-0.05, -1.25, 0.04, -0.74], [0.4, -1.2, 0.46, -0.74], [0.8, -1.0, 0.78, -0.72], [-0.85, -0.85, -0.8, -0.5], [0.97, -0.75, 1.0, -0.5]].forEach(([a, b, c, d]) => {
+  hairPath(); fillStroke(ctx, cs.hairCol || '#1d1d22', OL, '#000');
+  ctx.strokeStyle = cs.strandCol || '#0a0a0c'; ctx.lineWidth = 4; ctx.lineCap = 'round';
+  (cs.strands || [[-0.5, -1.1, -0.36, -0.72], [-0.05, -1.25, 0.04, -0.74], [0.4, -1.2, 0.46, -0.74], [0.8, -1.0, 0.78, -0.72], [-0.85, -0.85, -0.8, -0.5], [0.97, -0.75, 1.0, -0.5]]).forEach(([a, b, c, d]) => {
     ctx.beginPath(); ctx.moveTo(a * R, b * R * hu); ctx.lineTo(c * R, d * R); ctx.stroke(); });
   ctx.beginPath(); ctx.moveTo(-0.62 * R, -0.98 * R); ctx.quadraticCurveTo(-0.25 * R, -1.22 * R, 0.25 * R, -1.16 * R);
   ctx.strokeStyle = 'rgba(110,110,125,0.45)'; ctx.lineWidth = 4; ctx.stroke();
 
+  if (cs.hairFront) cs.hairFront(ctx, R, t);
   // ---- eyes & eyebrows ----
   drawHeroEyes(ctx, o, R, t);
+  if (cs.glasses) {
+    [-1, 1].forEach(sd => { const gx = sd * 0.43 * R + (o.eyes && o.eyes.lx || 0) * 5; rrect(ctx, gx - 27, 0.14 * R - 22, 54, 46, 10); ctx.lineWidth = 6; ctx.strokeStyle = '#0a0a0a'; ctx.stroke();
+      ctx.save(); ctx.globalAlpha = 0.12; ctx.fillStyle = '#cfe6ff'; ctx.fill(); ctx.restore(); line(ctx, gx - 16, 0.14 * R - 14, gx - 4, 0.14 * R - 18, 3, 'rgba(255,255,255,0.35)'); });
+    line(ctx, -0.43 * R + 27, 0.14 * R - 6, 0.43 * R - 27, 0.14 * R - 6, 5, '#0a0a0a');
+  }
   ctx.restore();
 
   // ---- front arm ----
@@ -200,8 +225,10 @@ function drawHeroEyes(ctx, o, R, t) {
   [-1, 1].forEach(side => {
     const cx = side * ex + lx, cy = ey + ly;
     ctx.save();
-    glow(ctx, 'rgba(200,235,255,0.95)', 24);
-    ctx.fillStyle = '#ffffff'; ctx.strokeStyle = '#ffffff';
+    const ST = o.style || {};
+    glow(ctx, ST.eyeGlow || 'rgba(200,235,255,0.95)', 24 * (o.glowMul || 1));
+    ctx.fillStyle = ST.eyeFill || '#ffffff'; ctx.strokeStyle = ST.eyeFill || '#ffffff';
+    if (o.glowMul != null) ctx.globalAlpha = clamp(0.55 + 0.45 * o.glowMul, 0.3, 1);
     if (type === 'happy') {
       ctx.lineWidth = 9; ctx.beginPath(); ctx.arc(cx, cy + 8, 15 * sz, Math.PI * 1.1, Math.PI * 1.9); ctx.stroke();
     } else if (type === 'closed') {
@@ -215,7 +242,7 @@ function drawHeroEyes(ctx, o, R, t) {
       for (let i = 0; i < 40; i++) { const a = i * 0.5 + t * 8 * side; const r = i * 0.5; ctx.lineTo(cx + Math.cos(a) * r, cy + Math.sin(a) * r); }
       ctx.stroke();
     } else {
-      const lid = LIDS[type];
+      const lid = ((o.style || {}).lids || {})[type] || LIDS[type];
       const RY = ry * open;
       if (lid && open > 0.3) {
         // clip everything above the slanted lid line
@@ -227,13 +254,18 @@ function drawHeroEyes(ctx, o, R, t) {
       ellipse(ctx, cx, cy, rx, Math.max(1.5, RY)); ctx.fill();
     }
     ctx.restore();
+    if ((o.style || {}).lashes && !['tiny', 'x', 'spiral'].includes(type)) {
+      const ty = type === 'happy' || type === 'closed' ? cy + 2 : cy - ry * 0.75 * open;
+      [[0.55, -0.35], [0.85, -0.15]].forEach(([fx, a]) => line(ctx, cx + side * rx * fx, ty, cx + side * (rx * fx + 9), ty - 9 + a * 6, 4, '#050506'));
+    }
     // eyebrow
-    const bw = BROWS[e.brows || type] || BROWS.normal;
+    const SB = (o.style || {}).brows || {};
+    const bw = SB[e.brows || type] || BROWS[e.brows || type] || BROWS.normal;
     const bix = side * 0.17 * R + lx * 0.6, box = side * 0.66 * R + lx * 0.6;
     const biy = (bw[0] + 0.04) * R + ly * 0.5, boy = (bw[1] + 0.04) * R + ly * 0.5;
     ctx.beginPath(); ctx.moveTo(bix, biy);
     ctx.quadraticCurveTo((bix + box) / 2, (biy + boy) / 2 - bw[2] * R - 3, box, boy);
-    ctx.lineWidth = 8; ctx.strokeStyle = '#050506'; ctx.stroke();
+    ctx.lineWidth = (o.style || {}).browW || 8; ctx.strokeStyle = '#050506'; ctx.stroke();
   });
   ctx.restore();
 }
