@@ -1,0 +1,941 @@
+{
+ "fps": 30,
+ "durationSec": 227.847,
+ "scenes": [
+  {
+   "id": "s01_offer",
+   "name": "The Crazy Offer",
+   "mood": "playful",
+   "start": 0.0,
+   "end": 7.888,
+   "lines": [
+    {
+     "id": "s01_01",
+     "who": "emma",
+     "text": "Noah! I need you to be my *boyfriend*.",
+     "start": 0.7,
+     "end": 2.62
+    },
+    {
+     "id": "s01_02",
+     "who": "emma",
+     "text": "Just for _one night_.",
+     "start": 2.77,
+     "end": 3.805
+    },
+    {
+     "id": "s01_03",
+     "who": "noah",
+     "text": "My... my _WHAT_?!",
+     "start": 4.155,
+     "end": 5.301
+    },
+    {
+     "id": "s01_04",
+     "who": "noah_vo",
+     "text": "Okay. Let me _rewind_.",
+     "start": 5.801,
+     "end": 7.288
+    }
+   ]
+  },
+  {
+   "id": "s02_hallway",
+   "name": "The Girl Who Never Noticed Me",
+   "mood": "playful",
+   "start": 7.888,
+   "end": 31.223,
+   "lines": [
+    {
+     "id": "s02_01",
+     "who": "noah_vo",
+     "text": "This is me. Noah. Professional _background character_.",
+     "start": 9.288,
+     "end": 11.927
+    },
+    {
+     "id": "s02_02",
+     "who": "noah_vo",
+     "text": "And that... is *Emma*.",
+     "start": 12.227,
+     "end": 13.49
+    },
+    {
+     "id": "s02_03",
+     "who": "noah_vo",
+     "text": "The most popular girl in school. She has _never_ noticed me. Not once.",
+     "start": 13.69,
+     "end": 17.197
+    },
+    {
+     "id": "s02_04",
+     "who": "jake",
+     "text": "Bro. You're _staring_ again.",
+     "start": 17.597,
+     "end": 18.733
+    },
+    {
+     "id": "s02_05",
+     "who": "noah",
+     "text": "I'm not staring! I'm... observing the _lockers_.",
+     "start": 18.933,
+     "end": 21.242
+    },
+    {
+     "id": "s02_06",
+     "who": "jake",
+     "text": "Uh-huh. Very *romantic* lockers.",
+     "start": 21.442,
+     "end": 23.068
+    },
+    {
+     "id": "s02_07",
+     "who": "mia",
+     "text": "Emma, isn't that the guy you always\u2014",
+     "start": 23.568,
+     "end": 25.538
+    },
+    {
+     "id": "s02_08",
+     "who": "emma",
+     "text": "Mia! _Shh!_",
+     "start": 25.538,
+     "end": 26.797
+    },
+    {
+     "id": "s02_09",
+     "who": "noah_vo",
+     "text": "So when she asked me to be her boyfriend... it made _zero_ sense.",
+     "start": 27.297,
+     "end": 30.723
+    }
+   ]
+  },
+  {
+   "id": "s03_request",
+   "name": "The Unexpected Request",
+   "mood": "curious",
+   "start": 31.223,
+   "end": 57.696,
+   "lines": [
+    {
+     "id": "s03_01",
+     "who": "emma",
+     "text": "My cousin is getting _married_ on Saturday.",
+     "start": 32.423,
+     "end": 34.504
+    },
+    {
+     "id": "s03_02",
+     "who": "emma",
+     "text": "And my ex, *Daniel*, will be there. He told everyone I'd come _alone_.",
+     "start": 34.754,
+     "end": 38.473
+    },
+    {
+     "id": "s03_03",
+     "who": "noah",
+     "text": "So you need a _fake_ boyfriend.",
+     "start": 38.773,
+     "end": 40.477
+    },
+    {
+     "id": "s03_04",
+     "who": "emma",
+     "text": "Exactly. One night. I'll even _pay_ you.",
+     "start": 40.677,
+     "end": 43.019
+    },
+    {
+     "id": "s03_05",
+     "who": "noah",
+     "text": "Emma, I can't take your _money_.",
+     "start": 43.319,
+     "end": 45.0
+    },
+    {
+     "id": "s03_06",
+     "who": "emma",
+     "text": "Then do it for _free_?",
+     "start": 45.2,
+     "end": 46.32
+    },
+    {
+     "id": "s03_07",
+     "who": "noah",
+     "text": "Wait. Why _me_? You could ask anyone.",
+     "start": 46.72,
+     "end": 48.611
+    },
+    {
+     "id": "s03_08",
+     "who": "emma",
+     "text": "Because... you're the only one I _trust_.",
+     "start": 49.111,
+     "end": 51.055
+    },
+    {
+     "id": "s03_09",
+     "who": "emma",
+     "text": "So? Are you in or not?",
+     "start": 51.355,
+     "end": 52.73
+    },
+    {
+     "id": "s03_10",
+     "who": "noah",
+     "text": "I'm _in_.",
+     "start": 53.03,
+     "end": 53.798
+    },
+    {
+     "id": "s03_11",
+     "who": "noah_vo",
+     "text": "My brain said _no_. My heart said *absolutely yes*.",
+     "start": 54.198,
+     "end": 57.096
+    }
+   ]
+  },
+  {
+   "id": "s04_training",
+   "name": "The Training Day",
+   "mood": "playful",
+   "start": 57.696,
+   "end": 89.374,
+   "lines": [
+    {
+     "id": "s04_01",
+     "who": "emma",
+     "text": "Step one: the _outfit_.",
+     "start": 58.896,
+     "end": 60.327
+    },
+    {
+     "id": "s04_02",
+     "who": "emma",
+     "text": "No.",
+     "start": 61.527,
+     "end": 62.023
+    },
+    {
+     "id": "s04_03",
+     "who": "emma",
+     "text": "Absolutely _not_.",
+     "start": 63.123,
+     "end": 64.219
+    },
+    {
+     "id": "s04_04",
+     "who": "emma",
+     "text": "Oh. *Wow*. You clean up _nice_.",
+     "start": 65.419,
+     "end": 67.047
+    },
+    {
+     "id": "s04_05",
+     "who": "noah",
+     "text": "Is that... a _compliment_?",
+     "start": 67.347,
+     "end": 68.741
+    },
+    {
+     "id": "s04_06",
+     "who": "emma",
+     "text": "Hold still. Your hair has its own _personality_.",
+     "start": 69.041,
+     "end": 71.727
+    },
+    {
+     "id": "s04_07",
+     "who": "noah",
+     "text": "It's a _free spirit_.",
+     "start": 71.927,
+     "end": 73.241
+    },
+    {
+     "id": "s04_08",
+     "who": "emma",
+     "text": "Step two: our _love story_. How did we meet?",
+     "start": 75.041,
+     "end": 77.346
+    },
+    {
+     "id": "s04_09",
+     "who": "noah",
+     "text": "Uh... I saved you from a _runaway shopping cart_?",
+     "start": 77.646,
+     "end": 80.07
+    },
+    {
+     "id": "s04_10",
+     "who": "emma",
+     "text": "That's _terrible_. I *love* it.",
+     "start": 80.37,
+     "end": 81.902
+    },
+    {
+     "id": "s04_11",
+     "who": "emma",
+     "text": "Hold on. You have chocolate... _right there_.",
+     "start": 82.502,
+     "end": 84.78
+    },
+    {
+     "id": "s04_12",
+     "who": "mia",
+     "text": "No _way_... it's actually *happening*!",
+     "start": 85.58,
+     "end": 87.414
+    },
+    {
+     "id": "s04_13",
+     "who": "jake",
+     "text": "Ha! I _knew_ it!",
+     "start": 88.014,
+     "end": 88.774
+    }
+   ]
+  },
+  {
+   "id": "s05_wedding",
+   "name": "The Wedding Night",
+   "mood": "wedding",
+   "start": 89.374,
+   "end": 108.111,
+   "lines": [
+    {
+     "id": "s05_01",
+     "who": "noah_vo",
+     "text": "Saturday night. The _Lakeview Hotel_.",
+     "start": 92.874,
+     "end": 94.878
+    },
+    {
+     "id": "s05_02",
+     "who": "noah_vo",
+     "text": "I had a suit, a fake love story... and _zero_ confidence.",
+     "start": 95.278,
+     "end": 98.525
+    },
+    {
+     "id": "s05_03",
+     "who": "noah",
+     "text": "*Wow*...",
+     "start": 101.725,
+     "end": 102.434
+    },
+    {
+     "id": "s05_04",
+     "who": "emma",
+     "text": "Breathe, Noah. You're my boyfriend, not a _statue_.",
+     "start": 102.934,
+     "end": 105.442
+    },
+    {
+     "id": "s05_05",
+     "who": "noah",
+     "text": "Right. _Boyfriend_. I can do boyfriend.",
+     "start": 105.642,
+     "end": 107.711
+    }
+   ]
+  },
+  {
+   "id": "s06_ex",
+   "name": "The Ex Returns",
+   "mood": "jealous",
+   "start": 108.111,
+   "end": 128.074,
+   "lines": [
+    {
+     "id": "s06_01",
+     "who": "daniel",
+     "text": "Well, well. _Emma_. I didn't think you'd actually show up.",
+     "start": 110.011,
+     "end": 113.318
+    },
+    {
+     "id": "s06_02",
+     "who": "emma",
+     "text": "Daniel. This is Noah. My *boyfriend*.",
+     "start": 113.618,
+     "end": 115.71
+    },
+    {
+     "id": "s06_03",
+     "who": "daniel",
+     "text": "_Him_? Cute. Did you find him in the lost and found?",
+     "start": 116.01,
+     "end": 119.125
+    },
+    {
+     "id": "s06_04",
+     "who": "noah",
+     "text": "Actually, I found _her_. Runaway shopping cart. Long story.",
+     "start": 119.625,
+     "end": 122.824
+    },
+    {
+     "id": "s06_05",
+     "who": "olivia",
+     "text": "Daniel... let's _go_.",
+     "start": 123.324,
+     "end": 124.675
+    },
+    {
+     "id": "s06_06",
+     "who": "daniel",
+     "text": "Enjoy the party... while it _lasts_.",
+     "start": 124.975,
+     "end": 127.474
+    }
+   ]
+  },
+  {
+   "id": "s07_note",
+   "name": "The Secret Message",
+   "mood": "suspense",
+   "start": 128.074,
+   "end": 143.112,
+   "lines": [
+    {
+     "id": "s07_01",
+     "who": "olivia",
+     "text": "You're Noah, right? Read this. And _don't_ tell Daniel.",
+     "start": 129.674,
+     "end": 133.962
+    },
+    {
+     "id": "s07_02",
+     "who": "noah",
+     "text": "Wait\u2014 who are...?",
+     "start": 134.462,
+     "end": 135.498
+    },
+    {
+     "id": "s07_03",
+     "who": "noah_vo",
+     "text": "_She didn't choose you by accident. Ask her why._",
+     "start": 136.898,
+     "end": 139.423
+    },
+    {
+     "id": "s07_04",
+     "who": "mia",
+     "text": "Did you tell him _yet_?",
+     "start": 140.023,
+     "end": 140.983
+    },
+    {
+     "id": "s07_05",
+     "who": "emma",
+     "text": "Not yet... I'm _scared_.",
+     "start": 141.283,
+     "end": 142.612
+    }
+   ]
+  },
+  {
+   "id": "s08_truth",
+   "name": "The Truth",
+   "mood": "romantic",
+   "start": 143.112,
+   "end": 171.566,
+   "lines": [
+    {
+     "id": "s08_01",
+     "who": "noah",
+     "text": "Emma... why did you _really_ choose me?",
+     "start": 146.412,
+     "end": 148.173
+    },
+    {
+     "id": "s08_02",
+     "who": "emma",
+     "text": "Daniel never really _saw_ me. He only cared how we looked together.",
+     "start": 149.173,
+     "end": 152.497
+    },
+    {
+     "id": "s08_03",
+     "who": "emma",
+     "text": "But you... remember September? I dropped all my books in the hallway.",
+     "start": 153.097,
+     "end": 156.783
+    },
+    {
+     "id": "s08_04",
+     "who": "emma",
+     "text": "Everyone walked past. _You_ stopped. You helped me... and you just _smiled_.",
+     "start": 157.183,
+     "end": 161.035
+    },
+    {
+     "id": "s08_05",
+     "who": "emma",
+     "text": "I've wanted to talk to you ever since. This plan was just my _excuse_.",
+     "start": 161.535,
+     "end": 165.21
+    },
+    {
+     "id": "s08_06",
+     "who": "noah",
+     "text": "So... none of this was _fake_?",
+     "start": 166.01,
+     "end": 167.57
+    },
+    {
+     "id": "s08_07",
+     "who": "emma",
+     "text": "The boyfriend part was. The rest... *wasn't*.",
+     "start": 168.17,
+     "end": 170.766
+    }
+   ]
+  },
+  {
+   "id": "s09_interrupt",
+   "name": "The Interruption",
+   "mood": "jealous",
+   "start": 171.566,
+   "end": 191.394,
+   "lines": [
+    {
+     "id": "s09_01",
+     "who": "daniel",
+     "text": "So _this_ is where you're hiding.",
+     "start": 172.566,
+     "end": 174.847
+    },
+    {
+     "id": "s09_02",
+     "who": "daniel",
+     "text": "Come on, Emma. We both know he's just a _placeholder_.",
+     "start": 175.147,
+     "end": 178.638
+    },
+    {
+     "id": "s09_03",
+     "who": "emma",
+     "text": "No, Daniel. He's the first person who actually _listened_ to me.",
+     "start": 179.138,
+     "end": 182.568
+    },
+    {
+     "id": "s09_04",
+     "who": "emma",
+     "text": "_Goodbye_.",
+     "start": 182.868,
+     "end": 183.485
+    },
+    {
+     "id": "s09_05",
+     "who": "noah",
+     "text": "So... does this mean I still get _paid_?",
+     "start": 185.285,
+     "end": 187.296
+    },
+    {
+     "id": "s09_06",
+     "who": "emma",
+     "text": "You are _unbelievable_.",
+     "start": 187.696,
+     "end": 188.925
+    },
+    {
+     "id": "s09_07",
+     "who": "noah",
+     "text": "Kidding! I'm kidding. _Mostly_.",
+     "start": 189.125,
+     "end": 190.794
+    }
+   ]
+  },
+  {
+   "id": "s10_date",
+   "name": "The Real Date",
+   "mood": "warm",
+   "start": 191.394,
+   "end": 209.418,
+   "lines": [
+    {
+     "id": "s10_01",
+     "who": "emma",
+     "text": "Noah... the _fake_ date is over.",
+     "start": 194.794,
+     "end": 196.572
+    },
+    {
+     "id": "s10_02",
+     "who": "noah",
+     "text": "Oh. Right. Of course.",
+     "start": 196.972,
+     "end": 198.281
+    },
+    {
+     "id": "s10_03",
+     "who": "emma",
+     "text": "So how about a *real* one? Tomorrow. Chocolate cake. My treat.",
+     "start": 198.881,
+     "end": 202.337
+    },
+    {
+     "id": "s10_04",
+     "who": "noah",
+     "text": "Is this... another _plan_?",
+     "start": 202.737,
+     "end": 204.218
+    },
+    {
+     "id": "s10_05",
+     "who": "emma",
+     "text": "No plan. Just _me_.",
+     "start": 204.618,
+     "end": 205.933
+    },
+    {
+     "id": "s10_06",
+     "who": "noah",
+     "text": "Then _yes_. A *hundred percent* yes.",
+     "start": 206.333,
+     "end": 208.218
+    }
+   ]
+  },
+  {
+   "id": "s11_twist",
+   "name": "The Final Twist",
+   "mood": "ending",
+   "start": 209.418,
+   "end": 227.847,
+   "lines": [
+    {
+     "id": "s11_01",
+     "who": "noah_vo",
+     "text": "The next morning, I got a message from _Mia_.",
+     "start": 211.118,
+     "end": 213.363
+    },
+    {
+     "id": "s11_02",
+     "who": "noah",
+     "text": "Wait. This was sent... _two months_ ago?!",
+     "start": 216.163,
+     "end": 218.152
+    },
+    {
+     "id": "s11_03",
+     "who": "noah",
+     "text": "She liked me _first_?!",
+     "start": 218.552,
+     "end": 219.862
+    },
+    {
+     "id": "s11_04",
+     "who": "emma",
+     "text": "Took him long _enough_.",
+     "start": 221.262,
+     "end": 222.347
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "cafe",
+   "at": 0.0,
+   "vol": 0.35,
+   "len": 7.888
+  },
+  {
+   "id": "whoosh",
+   "at": 0.2,
+   "vol": 0.5
+  },
+  {
+   "id": "slam",
+   "at": 0.55,
+   "vol": 0.8
+  },
+  {
+   "id": "money",
+   "at": 2.87,
+   "vol": 0.6
+  },
+  {
+   "id": "zoom",
+   "at": 3.905,
+   "vol": 0.6
+  },
+  {
+   "id": "surprise",
+   "at": 4.155,
+   "vol": 0.6
+  },
+  {
+   "id": "scratch",
+   "at": 5.351,
+   "vol": 0.8
+  },
+  {
+   "id": "rewind",
+   "at": 7.888,
+   "vol": 0.6
+  },
+  {
+   "id": "school",
+   "at": 8.188,
+   "vol": 0.35,
+   "len": 23.035
+  },
+  {
+   "id": "sparkle",
+   "at": 12.827,
+   "vol": 0.45
+  },
+  {
+   "id": "pop",
+   "at": 17.497,
+   "vol": 0.5
+  },
+  {
+   "id": "pop",
+   "at": 25.538,
+   "vol": 0.5
+  },
+  {
+   "id": "city",
+   "at": 31.223,
+   "vol": 0.3,
+   "len": 26.473
+  },
+  {
+   "id": "ding",
+   "at": 41.977,
+   "vol": 0.5
+  },
+  {
+   "id": "sparkle",
+   "at": 45.3,
+   "vol": 0.45
+  },
+  {
+   "id": "heartbeat",
+   "at": 49.111,
+   "vol": 0.6,
+   "len": 2.0
+  },
+  {
+   "id": "boing",
+   "at": 55.198,
+   "vol": 0.5
+  },
+  {
+   "id": "mall",
+   "at": 57.696,
+   "vol": 0.3,
+   "len": 31.678
+  },
+  {
+   "id": "curtain",
+   "at": 60.927,
+   "vol": 0.5
+  },
+  {
+   "id": "buzzer",
+   "at": 61.527,
+   "vol": 0.45
+  },
+  {
+   "id": "curtain",
+   "at": 62.523,
+   "vol": 0.5
+  },
+  {
+   "id": "buzzer",
+   "at": 63.123,
+   "vol": 0.45
+  },
+  {
+   "id": "curtain",
+   "at": 64.719,
+   "vol": 0.5
+  },
+  {
+   "id": "sparkle",
+   "at": 65.319,
+   "vol": 0.45
+  },
+  {
+   "id": "heartbeat",
+   "at": 83.302,
+   "vol": 0.6,
+   "len": 2.6
+  },
+  {
+   "id": "typing",
+   "at": 87.18,
+   "vol": 0.5
+  },
+  {
+   "id": "notify",
+   "at": 87.614,
+   "vol": 0.6
+  },
+  {
+   "id": "party",
+   "at": 89.374,
+   "vol": 0.3,
+   "len": 18.737
+  },
+  {
+   "id": "sparkle",
+   "at": 98.925,
+   "vol": 0.45
+  },
+  {
+   "id": "heartbeat",
+   "at": 99.325,
+   "vol": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "party",
+   "at": 108.111,
+   "vol": 0.3,
+   "len": 19.963
+  },
+  {
+   "id": "doors",
+   "at": 108.311,
+   "vol": 0.7
+  },
+  {
+   "id": "scratch",
+   "at": 108.611,
+   "vol": 0.8
+  },
+  {
+   "id": "dramatic",
+   "at": 108.811,
+   "vol": 0.6
+  },
+  {
+   "id": "sting",
+   "at": 125.975,
+   "vol": 0.6
+  },
+  {
+   "id": "party",
+   "at": 128.074,
+   "vol": 0.3,
+   "len": 15.038
+  },
+  {
+   "id": "whoosh",
+   "at": 134.262,
+   "vol": 0.5
+  },
+  {
+   "id": "paper",
+   "at": 135.698,
+   "vol": 0.6
+  },
+  {
+   "id": "mystery",
+   "at": 136.698,
+   "vol": 0.55
+  },
+  {
+   "id": "night",
+   "at": 143.112,
+   "vol": 0.35,
+   "len": 28.454
+  },
+  {
+   "id": "heartbeat",
+   "at": 166.01,
+   "vol": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "sparkle",
+   "at": 170.17,
+   "vol": 0.45
+  },
+  {
+   "id": "night",
+   "at": 171.566,
+   "vol": 0.35,
+   "len": 19.828
+  },
+  {
+   "id": "door",
+   "at": 171.566,
+   "vol": 0.55
+  },
+  {
+   "id": "dramatic",
+   "at": 171.766,
+   "vol": 0.6
+  },
+  {
+   "id": "door",
+   "at": 183.685,
+   "vol": 0.55
+  },
+  {
+   "id": "night",
+   "at": 191.394,
+   "vol": 0.35,
+   "len": 18.024
+  },
+  {
+   "id": "firework",
+   "at": 207.333,
+   "vol": 0.6
+  },
+  {
+   "id": "firework",
+   "at": 208.133,
+   "vol": 0.6
+  },
+  {
+   "id": "firework",
+   "at": 208.933,
+   "vol": 0.6
+  },
+  {
+   "id": "birds",
+   "at": 209.418,
+   "vol": 0.35,
+   "len": 12.0
+  },
+  {
+   "id": "notify",
+   "at": 210.818,
+   "vol": 0.6
+  },
+  {
+   "id": "surprise",
+   "at": 216.063,
+   "vol": 0.6
+  },
+  {
+   "id": "thud",
+   "at": 219.852,
+   "vol": 0.8
+  },
+  {
+   "id": "sparkle",
+   "at": 222.662,
+   "vol": 0.45
+  },
+  {
+   "id": "whooshheart",
+   "at": 223.462,
+   "vol": 0.6
+  }
+ ]
+}

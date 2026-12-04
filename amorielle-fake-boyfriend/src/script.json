@@ -1,0 +1,904 @@
+{
+ "title": "What If Your Crush Asked You to Pretend to Be Her Boyfriend?!",
+ "markup": "*word* = pink highlight, _word_ = yellow highlight",
+ "scenes": [
+  {
+   "id": "s01_offer",
+   "name": "The Crazy Offer",
+   "mood": "playful",
+   "intro": 0.4,
+   "outro": 0.6,
+   "sfx": [
+    {
+     "id": "cafe",
+     "at": 0.0,
+     "len": 9.0
+    },
+    {
+     "id": "whoosh",
+     "at": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "id": "s01_01",
+     "who": "emma",
+     "text": "Noah! I need you to be my *boyfriend*.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "slam",
+       "at": -0.15
+      }
+     ]
+    },
+    {
+     "id": "s01_02",
+     "who": "emma",
+     "text": "Just for _one night_.",
+     "pre": 0.15,
+     "sfx": [
+      {
+       "id": "money",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "id": "s01_03",
+     "who": "noah",
+     "text": "My... my _WHAT_?!",
+     "pre": 0.35,
+     "speed": 1.05,
+     "sfx": [
+      {
+       "id": "zoom",
+       "at": -0.25
+      },
+      {
+       "id": "surprise",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "s01_04",
+     "who": "noah_vo",
+     "text": "Okay. Let me _rewind_.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "scratch",
+       "at": -0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02_hallway",
+   "name": "The Girl Who Never Noticed Me",
+   "mood": "playful",
+   "intro": 1.2,
+   "outro": 0.5,
+   "sfx": [
+    {
+     "id": "rewind",
+     "at": 0.0
+    },
+    {
+     "id": "school",
+     "at": 0.3,
+     "len": 24.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s02_01",
+     "who": "noah_vo",
+     "text": "This is me. Noah. Professional _background character_.",
+     "pre": 0.2
+    },
+    {
+     "id": "s02_02",
+     "who": "noah_vo",
+     "text": "And that... is *Emma*.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "id": "s02_03",
+     "who": "noah_vo",
+     "text": "The most popular girl in school. She has _never_ noticed me. Not once.",
+     "pre": 0.2
+    },
+    {
+     "id": "s02_04",
+     "who": "jake",
+     "text": "Bro. You're _staring_ again.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "pop",
+       "at": -0.1
+      }
+     ]
+    },
+    {
+     "id": "s02_05",
+     "who": "noah",
+     "text": "I'm not staring! I'm... observing the _lockers_.",
+     "pre": 0.2
+    },
+    {
+     "id": "s02_06",
+     "who": "jake",
+     "text": "Uh-huh. Very *romantic* lockers.",
+     "pre": 0.2
+    },
+    {
+     "id": "s02_07",
+     "who": "mia",
+     "text": "Emma, isn't that the guy you always\u2014",
+     "pre": 0.5
+    },
+    {
+     "id": "s02_08",
+     "who": "emma",
+     "text": "Mia! _Shh!_",
+     "pre": 0.0,
+     "sfx": [
+      {
+       "id": "pop",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "s02_09",
+     "who": "noah_vo",
+     "text": "So when she asked me to be her boyfriend... it made _zero_ sense.",
+     "pre": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s03_request",
+   "name": "The Unexpected Request",
+   "mood": "curious",
+   "intro": 1.0,
+   "outro": 0.6,
+   "sfx": [
+    {
+     "id": "city",
+     "at": 0.0,
+     "len": 34.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s03_01",
+     "who": "emma",
+     "text": "My cousin is getting _married_ on Saturday.",
+     "pre": 0.2
+    },
+    {
+     "id": "s03_02",
+     "who": "emma",
+     "text": "And my ex, *Daniel*, will be there. He told everyone I'd come _alone_.",
+     "pre": 0.25
+    },
+    {
+     "id": "s03_03",
+     "who": "noah",
+     "text": "So you need a _fake_ boyfriend.",
+     "pre": 0.3
+    },
+    {
+     "id": "s03_04",
+     "who": "emma",
+     "text": "Exactly. One night. I'll even _pay_ you.",
+     "pre": 0.2,
+     "sfx": [
+      {
+       "id": "ding",
+       "at": 1.3
+      }
+     ]
+    },
+    {
+     "id": "s03_05",
+     "who": "noah",
+     "text": "Emma, I can't take your _money_.",
+     "pre": 0.3
+    },
+    {
+     "id": "s03_06",
+     "who": "emma",
+     "text": "Then do it for _free_?",
+     "pre": 0.2,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "id": "s03_07",
+     "who": "noah",
+     "text": "Wait. Why _me_? You could ask anyone.",
+     "pre": 0.4
+    },
+    {
+     "id": "s03_08",
+     "who": "emma",
+     "text": "Because... you're the only one I _trust_.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 0.0,
+       "len": 2.0
+      }
+     ]
+    },
+    {
+     "id": "s03_09",
+     "who": "emma",
+     "text": "So? Are you in or not?",
+     "pre": 0.3
+    },
+    {
+     "id": "s03_10",
+     "who": "noah",
+     "text": "I'm _in_.",
+     "pre": 0.3
+    },
+    {
+     "id": "s03_11",
+     "who": "noah_vo",
+     "text": "My brain said _no_. My heart said *absolutely yes*.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "boing",
+       "at": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s04_training",
+   "name": "The Training Day",
+   "mood": "playful",
+   "intro": 1.0,
+   "outro": 0.6,
+   "sfx": [
+    {
+     "id": "mall",
+     "at": 0.0,
+     "len": 50.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s04_01",
+     "who": "emma",
+     "text": "Step one: the _outfit_.",
+     "pre": 0.2
+    },
+    {
+     "id": "s04_02",
+     "who": "emma",
+     "text": "No.",
+     "pre": 1.2,
+     "sfx": [
+      {
+       "id": "curtain",
+       "at": -0.6
+      },
+      {
+       "id": "buzzer",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "s04_03",
+     "who": "emma",
+     "text": "Absolutely _not_.",
+     "pre": 1.1,
+     "sfx": [
+      {
+       "id": "curtain",
+       "at": -0.6
+      },
+      {
+       "id": "buzzer",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "s04_04",
+     "who": "emma",
+     "text": "Oh. *Wow*. You clean up _nice_.",
+     "pre": 1.2,
+     "sfx": [
+      {
+       "id": "curtain",
+       "at": -0.7
+      },
+      {
+       "id": "sparkle",
+       "at": -0.1
+      }
+     ]
+    },
+    {
+     "id": "s04_05",
+     "who": "noah",
+     "text": "Is that... a _compliment_?",
+     "pre": 0.3
+    },
+    {
+     "id": "s04_06",
+     "who": "emma",
+     "text": "Hold still. Your hair has its own _personality_.",
+     "pre": 0.3
+    },
+    {
+     "id": "s04_07",
+     "who": "noah",
+     "text": "It's a _free spirit_.",
+     "pre": 0.2,
+     "sfx": [
+      {
+       "id": "giggle",
+       "at": 0.9
+      }
+     ]
+    },
+    {
+     "id": "s04_08",
+     "who": "emma",
+     "text": "Step two: our _love story_. How did we meet?",
+     "pre": 1.8
+    },
+    {
+     "id": "s04_09",
+     "who": "noah",
+     "text": "Uh... I saved you from a _runaway shopping cart_?",
+     "pre": 0.3
+    },
+    {
+     "id": "s04_10",
+     "who": "emma",
+     "text": "That's _terrible_. I *love* it.",
+     "pre": 0.3
+    },
+    {
+     "id": "s04_11",
+     "who": "emma",
+     "text": "Hold on. You have chocolate... _right there_.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 0.8,
+       "len": 2.6
+      }
+     ]
+    },
+    {
+     "id": "s04_12",
+     "who": "mia",
+     "text": "No _way_... it's actually *happening*!",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "gasp",
+       "at": -0.3
+      },
+      {
+       "id": "typing",
+       "at": 1.6
+      }
+     ]
+    },
+    {
+     "id": "s04_13",
+     "who": "jake",
+     "text": "Ha! I _knew_ it!",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "notify",
+       "at": -0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05_wedding",
+   "name": "The Wedding Night",
+   "mood": "wedding",
+   "intro": 3.2,
+   "outro": 0.4,
+   "sfx": [
+    {
+     "id": "party",
+     "at": 0.0,
+     "len": 30.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s05_01",
+     "who": "noah_vo",
+     "text": "Saturday night. The _Lakeview Hotel_.",
+     "pre": 0.3
+    },
+    {
+     "id": "s05_02",
+     "who": "noah_vo",
+     "text": "I had a suit, a fake love story... and _zero_ confidence.",
+     "pre": 0.4
+    },
+    {
+     "id": "s05_03",
+     "who": "noah",
+     "text": "*Wow*...",
+     "pre": 3.2,
+     "speed": 0.85,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": -2.8
+      },
+      {
+       "id": "heartbeat",
+       "at": -2.4,
+       "len": 3.0
+      }
+     ]
+    },
+    {
+     "id": "s05_04",
+     "who": "emma",
+     "text": "Breathe, Noah. You're my boyfriend, not a _statue_.",
+     "pre": 0.5
+    },
+    {
+     "id": "s05_05",
+     "who": "noah",
+     "text": "Right. _Boyfriend_. I can do boyfriend.",
+     "pre": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s06_ex",
+   "name": "The Ex Returns",
+   "mood": "jealous",
+   "intro": 1.6,
+   "outro": 0.6,
+   "sfx": [
+    {
+     "id": "party",
+     "at": 0.0,
+     "len": 30.0
+    },
+    {
+     "id": "doors",
+     "at": 0.2
+    },
+    {
+     "id": "scratch",
+     "at": 0.5
+    },
+    {
+     "id": "dramatic",
+     "at": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "id": "s06_01",
+     "who": "daniel",
+     "text": "Well, well. _Emma_. I didn't think you'd actually show up.",
+     "pre": 0.3
+    },
+    {
+     "id": "s06_02",
+     "who": "emma",
+     "text": "Daniel. This is Noah. My *boyfriend*.",
+     "pre": 0.3
+    },
+    {
+     "id": "s06_03",
+     "who": "daniel",
+     "text": "_Him_? Cute. Did you find him in the lost and found?",
+     "pre": 0.3
+    },
+    {
+     "id": "s06_04",
+     "who": "noah",
+     "text": "Actually, I found _her_. Runaway shopping cart. Long story.",
+     "pre": 0.5
+    },
+    {
+     "id": "s06_05",
+     "who": "olivia",
+     "text": "Daniel... let's _go_.",
+     "pre": 0.5
+    },
+    {
+     "id": "s06_06",
+     "who": "daniel",
+     "text": "Enjoy the party... while it _lasts_.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "sting",
+       "at": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07_note",
+   "name": "The Secret Message",
+   "mood": "suspense",
+   "intro": 1.0,
+   "outro": 0.5,
+   "sfx": [
+    {
+     "id": "party",
+     "at": 0.0,
+     "len": 24.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s07_01",
+     "who": "olivia",
+     "text": "You're Noah, right? Read this. And _don't_ tell Daniel.",
+     "pre": 0.6
+    },
+    {
+     "id": "s07_02",
+     "who": "noah",
+     "text": "Wait\u2014 who are...?",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "whoosh",
+       "at": -0.2
+      }
+     ]
+    },
+    {
+     "id": "s07_03",
+     "who": "noah_vo",
+     "text": "_She didn't choose you by accident. Ask her why._",
+     "pre": 1.4,
+     "sfx": [
+      {
+       "id": "paper",
+       "at": -1.2
+      },
+      {
+       "id": "mystery",
+       "at": -0.2
+      }
+     ]
+    },
+    {
+     "id": "s07_04",
+     "who": "mia",
+     "text": "Did you tell him _yet_?",
+     "pre": 0.6
+    },
+    {
+     "id": "s07_05",
+     "who": "emma",
+     "text": "Not yet... I'm _scared_.",
+     "pre": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s08_truth",
+   "name": "The Truth",
+   "mood": "romantic",
+   "intro": 3.0,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "night",
+     "at": 0.0,
+     "len": 52.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s08_01",
+     "who": "noah",
+     "text": "Emma... why did you _really_ choose me?",
+     "pre": 0.3
+    },
+    {
+     "id": "s08_02",
+     "who": "emma",
+     "text": "Daniel never really _saw_ me. He only cared how we looked together.",
+     "pre": 1.0
+    },
+    {
+     "id": "s08_03",
+     "who": "emma",
+     "text": "But you... remember September? I dropped all my books in the hallway.",
+     "pre": 0.6
+    },
+    {
+     "id": "s08_04",
+     "who": "emma",
+     "text": "Everyone walked past. _You_ stopped. You helped me... and you just _smiled_.",
+     "pre": 0.4
+    },
+    {
+     "id": "s08_05",
+     "who": "emma",
+     "text": "I've wanted to talk to you ever since. This plan was just my _excuse_.",
+     "pre": 0.5
+    },
+    {
+     "id": "s08_06",
+     "who": "noah",
+     "text": "So... none of this was _fake_?",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 0.0,
+       "len": 3.0
+      }
+     ]
+    },
+    {
+     "id": "s08_07",
+     "who": "emma",
+     "text": "The boyfriend part was. The rest... *wasn't*.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09_interrupt",
+   "name": "The Interruption",
+   "mood": "jealous",
+   "intro": 0.6,
+   "outro": 0.6,
+   "sfx": [
+    {
+     "id": "night",
+     "at": 0.0,
+     "len": 30.0
+    },
+    {
+     "id": "door",
+     "at": 0.0
+    },
+    {
+     "id": "dramatic",
+     "at": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "id": "s09_01",
+     "who": "daniel",
+     "text": "So _this_ is where you're hiding.",
+     "pre": 0.4
+    },
+    {
+     "id": "s09_02",
+     "who": "daniel",
+     "text": "Come on, Emma. We both know he's just a _placeholder_.",
+     "pre": 0.3
+    },
+    {
+     "id": "s09_03",
+     "who": "emma",
+     "text": "No, Daniel. He's the first person who actually _listened_ to me.",
+     "pre": 0.5
+    },
+    {
+     "id": "s09_04",
+     "who": "emma",
+     "text": "_Goodbye_.",
+     "pre": 0.3
+    },
+    {
+     "id": "s09_05",
+     "who": "noah",
+     "text": "So... does this mean I still get _paid_?",
+     "pre": 1.8,
+     "sfx": [
+      {
+       "id": "door",
+       "at": -1.6
+      }
+     ]
+    },
+    {
+     "id": "s09_06",
+     "who": "emma",
+     "text": "You are _unbelievable_.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "giggle",
+       "at": -0.4
+      }
+     ]
+    },
+    {
+     "id": "s09_07",
+     "who": "noah",
+     "text": "Kidding! I'm kidding. _Mostly_.",
+     "pre": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s10_date",
+   "name": "The Real Date",
+   "mood": "warm",
+   "intro": 3.2,
+   "outro": 1.2,
+   "sfx": [
+    {
+     "id": "night",
+     "at": 0.0,
+     "len": 34.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s10_01",
+     "who": "emma",
+     "text": "Noah... the _fake_ date is over.",
+     "pre": 0.2
+    },
+    {
+     "id": "s10_02",
+     "who": "noah",
+     "text": "Oh. Right. Of course.",
+     "pre": 0.4
+    },
+    {
+     "id": "s10_03",
+     "who": "emma",
+     "text": "So how about a *real* one? Tomorrow. Chocolate cake. My treat.",
+     "pre": 0.6
+    },
+    {
+     "id": "s10_04",
+     "who": "noah",
+     "text": "Is this... another _plan_?",
+     "pre": 0.4
+    },
+    {
+     "id": "s10_05",
+     "who": "emma",
+     "text": "No plan. Just _me_.",
+     "pre": 0.4
+    },
+    {
+     "id": "s10_06",
+     "who": "noah",
+     "text": "Then _yes_. A *hundred percent* yes.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "firework",
+       "at": 1.0
+      },
+      {
+       "id": "firework",
+       "at": 1.8
+      },
+      {
+       "id": "firework",
+       "at": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11_twist",
+   "name": "The Final Twist",
+   "mood": "ending",
+   "intro": 1.4,
+   "outro": 5.5,
+   "sfx": [
+    {
+     "id": "birds",
+     "at": 0.0,
+     "len": 12.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "s11_01",
+     "who": "noah_vo",
+     "text": "The next morning, I got a message from _Mia_.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "notify",
+       "at": -0.3
+      }
+     ]
+    },
+    {
+     "id": "s11_02",
+     "who": "noah",
+     "text": "Wait. This was sent... _two months_ ago?!",
+     "pre": 2.8,
+     "sfx": [
+      {
+       "id": "surprise",
+       "at": -0.1
+      }
+     ]
+    },
+    {
+     "id": "s11_03",
+     "who": "noah",
+     "text": "She liked me _first_?!",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "thud",
+       "at": 1.3
+      }
+     ]
+    },
+    {
+     "id": "s11_04",
+     "who": "emma",
+     "text": "Took him long _enough_.",
+     "pre": 1.4,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 1.4
+      },
+      {
+       "id": "whooshheart",
+       "at": 2.2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
