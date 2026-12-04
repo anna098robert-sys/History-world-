@@ -1,0 +1,363 @@
+[
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "Every morning at 8:47, I do the same thing. I stare at the back of Emma's head... for forty-three minutes straight.",
+  "pause": 0.8,
+  "say": "Every morning at eight forty-seven, I do the same thing. I stare at the back of Emma's head... for forty-three minutes straight."
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "Two rows ahead. Third seat from the window. I know how that sounds. It's not creepy. It's... research.",
+  "pause": 1.0
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "And every time she turns around, I suddenly become very, very interested in my pencil.",
+  "pause": 1.4
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "My heart does this thing... like it's trying to escape through my hoodie.",
+  "pause": 1.2
+ },
+ {
+  "scene": "classroom",
+  "who": "vo",
+  "sub": "In two months, I've said exactly eleven words to her. Four of them were \"sorry.\" Three of them were \"here,\" during roll call.",
+  "pause": 1.2,
+  "say": "In two months, I've said exactly eleven words to her. Four of them were sorry. Three of them were here, during roll call."
+ },
+ {
+  "scene": "title",
+  "hold": 4.2
+ },
+ {
+  "scene": "note",
+  "who": "vo",
+  "sub": "Then, one Tuesday, something weird happened.",
+  "pause": 0.6
+ },
+ {
+  "scene": "note",
+  "who": "vo",
+  "sub": "I got to my desk, and there was a note. Folded twice. Purple ink.",
+  "pause": 0.5
+ },
+ {
+  "scene": "note",
+  "hold": 2.6
+ },
+ {
+  "scene": "note",
+  "who": "vo",
+  "sub": "\"Nice hoodie\". With a smiley face. I've worn this hoodie almost every day for two years. Nobody has ever said anything nice about it.",
+  "pause": 0.6,
+  "say": "Nice hoodie. With a smiley face. I've worn this hoodie almost every day for two years. Nobody has ever said anything nice about it."
+ },
+ {
+  "scene": "note",
+  "who": "boy",
+  "sub": "Wait... who...?",
+  "pause": 0.8,
+  "say": "Wait... who?"
+ },
+ {
+  "scene": "note",
+  "who": "vo",
+  "sub": "I looked around the room like a detective. Nobody looked guilty. Except... no. Impossible.",
+  "pause": 1.4
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "After that, things got strange. Emma started smiling at me in the hallway. Not at the person behind me. I checked. Twice.",
+  "pause": 0.6
+ },
+ {
+  "scene": "mystery",
+  "who": "boy",
+  "sub": "Did you know a group of flamingos is called a flamboyance?",
+  "pause": 0.5
+ },
+ {
+  "scene": "mystery",
+  "who": "emma",
+  "sub": "No way. That's actually amazing.",
+  "pause": 0.8
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "She laughed at my flamingo fact. Nobody laughs at my flamingo facts.",
+  "pause": 0.8
+ },
+ {
+  "scene": "mystery",
+  "who": "emma",
+  "sub": "Hey, hoodie boy. Nice drawing in your notebook, by the way.",
+  "pause": 0.4
+ },
+ {
+  "scene": "mystery",
+  "who": "boy",
+  "sub": "You... saw that?",
+  "pause": 0.5,
+  "say": "You saw that?"
+ },
+ {
+  "scene": "mystery",
+  "who": "emma",
+  "sub": "Maybe.",
+  "pause": 1.0
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "And sometimes, in math class, I'd look up... and she'd already be looking at me. Then we'd both look away so fast, I'm surprised nobody got whiplash.",
+  "pause": 0.8
+ },
+ {
+  "scene": "mystery",
+  "who": "vo",
+  "sub": "More notes came. \"Cool drawing.\" \"Your laugh is funny.\" \"See you tomorrow.\" Always purple ink.",
+  "pause": 1.4,
+  "say": "More notes came. Cool drawing. Your laugh is funny. See you tomorrow. Always purple ink."
+ },
+ {
+  "scene": "jealousy",
+  "who": "vo",
+  "sub": "And then, on Thursday, I saw it.",
+  "pause": 0.4
+ },
+ {
+  "scene": "jealousy",
+  "hold": 2.4
+ },
+ {
+  "scene": "jealousy",
+  "who": "vo",
+  "sub": "Emma, laughing with Ryan from the basketball team. Ryan, who is tall. Ryan, who probably owns more than one hoodie.",
+  "pause": 0.8
+ },
+ {
+  "scene": "jealousy",
+  "who": "vo",
+  "sub": "Of course. The notes were a joke. Or a mistake. Or meant for someone else entirely.",
+  "pause": 0.8
+ },
+ {
+  "scene": "jealousy",
+  "who": "vo",
+  "sub": "That night, I practiced not caring. I was terrible at it.",
+  "pause": 0.6
+ },
+ {
+  "scene": "jealousy",
+  "who": "boy",
+  "sub": "Oh, hi Emma. Didn't see you there. I'm fine. Totally fine. Super fine.",
+  "pause": 0.6
+ },
+ {
+  "scene": "jealousy",
+  "who": "vo",
+  "sub": "Mirror me was not convinced.",
+  "pause": 1.4
+ },
+ {
+  "scene": "morning",
+  "who": "emma",
+  "sub": "Hey! You left so fast yesterday.",
+  "pause": 0.4
+ },
+ {
+  "scene": "morning",
+  "who": "boy",
+  "sub": "Oh. Yeah. You looked... busy. With Ryan.",
+  "pause": 0.6
+ },
+ {
+  "scene": "morning",
+  "who": "emma",
+  "sub": "Wait. Are you jealous?",
+  "pause": 0.5
+ },
+ {
+  "scene": "morning",
+  "who": "boy",
+  "sub": "What? No. Me? Jealous? I don't even know what that word means.",
+  "pause": 0.8
+ },
+ {
+  "scene": "morning",
+  "who": "emma",
+  "sub": "Ryan's my cousin. He's been helping me with a... project.",
+  "pause": 0.6
+ },
+ {
+  "scene": "morning",
+  "who": "boy",
+  "sub": "...Oh.",
+  "pause": 1.2,
+  "say": "Oh."
+ },
+ {
+  "scene": "confession",
+  "who": "vo",
+  "sub": "A project. I spent the whole day wondering what kind of project makes you laugh like that.",
+  "pause": 0.6
+ },
+ {
+  "scene": "confession",
+  "who": "vo",
+  "sub": "After class, I made a decision. Probably the bravest, dumbest decision of my life.",
+  "pause": 0.6
+ },
+ {
+  "scene": "confession",
+  "who": "vo",
+  "sub": "My hands were shaking. My heart was doing the hoodie thing again. Every step across that courtyard felt like walking onto a stage.",
+  "pause": 0.8
+ },
+ {
+  "scene": "confession",
+  "hold": 2.6
+ },
+ {
+  "scene": "confession",
+  "who": "boy",
+  "sub": "Emma! Wait. Can I say something? It's kind of stupid.",
+  "pause": 0.4
+ },
+ {
+  "scene": "confession",
+  "who": "emma",
+  "sub": "I like stupid.",
+  "pause": 0.8
+ },
+ {
+  "scene": "confession",
+  "who": "boy",
+  "sub": "Okay. So... I like you. Like, a lot. Since the first day. And I know you probably don't, and that's fine. I just didn't want to keep pretending I'm interested in my pencil.",
+  "pause": 0.6
+ },
+ {
+  "scene": "confession",
+  "who": "emma",
+  "sub": "Your pencil?",
+  "pause": 0.4
+ },
+ {
+  "scene": "confession",
+  "who": "boy",
+  "sub": "Long story.",
+  "pause": 1.2
+ },
+ {
+  "scene": "twist",
+  "who": "vo",
+  "sub": "She didn't say anything. She just smiled... and opened her bag.",
+  "pause": 0.6
+ },
+ {
+  "scene": "twist",
+  "who": "vo",
+  "sub": "She handed me a letter. Folded twice. Purple ink.",
+  "pause": 0.5
+ },
+ {
+  "scene": "twist",
+  "hold": 2.6
+ },
+ {
+  "scene": "twist",
+  "who": "vo",
+  "sub": "\"I hope you like me too.\"",
+  "pause": 0.9,
+  "say": "I hope you like me too."
+ },
+ {
+  "scene": "twist",
+  "who": "vo",
+  "sub": "It was dated September 4th. The first day of school.",
+  "pause": 0.8,
+  "say": "It was dated September fourth. The first day of school."
+ },
+ {
+  "scene": "twist",
+  "who": "emma",
+  "sub": "I wrote it on the first day. Ryan has been trying to make me give it to you for two months. That was the project.",
+  "pause": 0.5
+ },
+ {
+  "scene": "twist",
+  "who": "emma",
+  "sub": "The notes were just... practice.",
+  "pause": 0.7
+ },
+ {
+  "scene": "twist",
+  "who": "boy",
+  "sub": "You... liked me first?",
+  "pause": 0.6
+ },
+ {
+  "scene": "twist",
+  "who": "emma",
+  "sub": "Don't let it go to your head, hoodie boy.",
+  "pause": 1.2
+ },
+ {
+  "scene": "twist",
+  "who": "boy",
+  "sub": "Can I at least keep the letter?",
+  "pause": 0.4
+ },
+ {
+  "scene": "twist",
+  "who": "emma",
+  "sub": "Only if you write me one back.",
+  "pause": 1.4
+ },
+ {
+  "scene": "ending",
+  "who": "vo",
+  "sub": "We walked home together that evening. The long way. Then the even longer way.",
+  "pause": 0.6
+ },
+ {
+  "scene": "ending",
+  "who": "vo",
+  "sub": "Somewhere between the bakery and the bridge, she took my hand. Or I took hers. We still argue about it.",
+  "pause": 0.8
+ },
+ {
+  "scene": "ending",
+  "hold": 4.0
+ },
+ {
+  "scene": "ending",
+  "who": "vo",
+  "sub": "That night, I wrote her a letter. Purple ink. Obviously.",
+  "pause": 1.2
+ },
+ {
+  "scene": "ending",
+  "who": "vo",
+  "sub": "So... what if your crush likes you back?",
+  "pause": 0.8
+ },
+ {
+  "scene": "ending",
+  "who": "vo",
+  "sub": "Maybe they're just waiting for you to look up from your pencil.",
+  "pause": 2.2
+ },
+ {
+  "scene": "endcard",
+  "hold": 7.0
+ }
+]
