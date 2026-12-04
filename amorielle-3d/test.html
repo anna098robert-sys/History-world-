@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { makeKid } from './chars3d.js';
+const W=1920,H=1080;
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H); r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFSoftShadowMap; r.toneMapping=THREE.ACESFilmicToneMapping; r.outputColorSpace=THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0xdfe9f5); scene.fog=new THREE.Fog(0xdfe9f5,9,22);
+// hallway
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(40,20),new THREE.MeshStandardMaterial({color:0xcfd6e2,roughness:0.35})); floor.rotation.x=-Math.PI/2; floor.receiveShadow=true; scene.add(floor);
+const wall=new THREE.Mesh(new THREE.PlaneGeometry(40,8),new THREE.MeshStandardMaterial({color:0xe8eef6})); wall.position.set(0,4,-3); wall.receiveShadow=true; scene.add(wall);
+for(let i=-12;i<12;i++){const l=new THREE.Mesh(new THREE.BoxGeometry(0.78,2.2,0.5),new THREE.MeshStandardMaterial({color:i%5==2?0xe86a5a:0x4f86c6,roughness:0.4,metalness:0.2})); l.position.set(i*0.82,1.1,-2.75); l.castShadow=l.receiveShadow=true; scene.add(l);
+ const v=new THREE.Mesh(new THREE.BoxGeometry(0.4,0.04,0.02),new THREE.MeshStandardMaterial({color:0x2a3a5a})); v.position.set(i*0.82,1.9,-2.49); scene.add(v);}
+for(let i=-3;i<4;i++){const w=new THREE.Mesh(new THREE.PlaneGeometry(2.2,1.0),new THREE.MeshBasicMaterial({color:0xffffff})); w.position.set(i*3.4,3.2,-2.99); scene.add(w);}
+scene.add(new THREE.HemisphereLight(0xffffff,0x9aa6c0,1.1));
+const sun=new THREE.DirectionalLight(0xfff1dd,2.2); sun.position.set(-4,7,6); sun.castShadow=true; sun.shadow.mapSize.set(2048,2048); sun.shadow.camera.left=-6; sun.shadow.camera.right=6; sun.shadow.camera.top=6; sun.shadow.camera.bottom=-2; sun.shadow.radius=4; scene.add(sun);
+const rim=new THREE.DirectionalLight(0xffc0d8,1.2); rim.position.set(3,3,-4); scene.add(rim);
+const boy=makeKid('boy'), emma=makeKid('emma');
+boy.root.position.set(-0.75,0,0); boy.root.rotation.y=0.45; emma.root.position.set(0.75,0,0.1); emma.root.rotation.y=-0.45;
+boy.setExpr('surprised',false,1,0.9); emma.setExpr('happy',false,1,0.6);
+boy.headPivot.rotation.z=0.06; emma.headPivot.rotation.z=-0.08;
+emma.arms[1].sh.rotation.set(-0.3,0,-2.4); emma.arms[1].elbow.rotation.z=-0.6;
+boy.arms[0].sh.rotation.set(-0.4,0,0.5); boy.arms[0].elbow.rotation.x=-1.6;
+scene.add(boy.root,emma.root);
+const cam=new THREE.PerspectiveCamera(30,W/H,0.1,100); cam.position.set(0,1.75,5.6); cam.lookAt(0,1.45,0);
+const comp=new EffectComposer(r); comp.addPass(new RenderPass(scene,cam));
+comp.addPass(new BokehPass(scene,cam,{focus:5.5,aperture:0.0022,maxblur:0.008})); comp.addPass(new OutputPass());
+comp.render(); window.done=1;
+</script></body></html>
