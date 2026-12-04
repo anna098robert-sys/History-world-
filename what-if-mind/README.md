@@ -29,3 +29,13 @@ His thoughts appear in thought bubbles (toothpaste, strawberries, a purple eleph
 Then the AMORIELLE end card.
 
 **Voices:** Kokoro TTS, `am_puck` for the boy (thoughts and dialogue) and `af_bella` for Emma. Rebuild with `./build.sh`.
+
+## Professional edit (`../videos/amorielle-crush-reads-my-mind-edited.mp4`)
+`editor.js` is an editing layer on top of the unchanged 2D art. Each scene is drawn offscreen, then:
+- **Hook in the first 3 seconds:** a flash-forward ("I can hear your thoughts." / "…All of them?") with a freeze-frame and record scratch, then a fast title.
+- **Camera:** hard-cut punch-ins on the speaker, quick comedic zooms with an impact sound, shakes on shocked reactions, slow pushes on romantic lines, constant gentle drift (no static shots), and whip-pan transitions with a whoosh.
+- **Freeze-frames** on the four big reveals, with speed lines, a frame border, a record scratch and reaction text.
+- **Animated subtitles** word by word in sync with the voice. Funny words are yellow, romantic words pink, exclamations shake, and thoughts are marked with 💭.
+- **Reactions used sparingly:** HOW?!, SUS 🤨, 🐘🍕😎, 😳, BUSTED 💗, heart bursts and soft flashes.
+- **Sound:** music drops out before the reveals; whooshes, pops, impacts, heartbeats and record scratches are added from the edit list; the voice sits about 16 dB above the music.
+- **Finish:** per-scene colour grade and vignette, and a closing question for viewers before the AMORIELLE end card.

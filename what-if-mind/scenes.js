@@ -41,6 +41,17 @@ function classroomPair(ctx, lt, boyO, emmaO) {
 // ============================================================
 const SCENE_DEFS = {};
 
+SCENE_DEFS.teaser = {
+  music: [[-1, 0, 'mystery_soft']], sfx: [[-1, 0.05, 'heartbeat']],
+  draw(ctx, lt, L, E) {
+    const boyShot = lt > L(1) - 0.08;
+    camera(ctx, boyShot ? 870 : 1090, boyShot ? 560 : 580, boyShot ? kf(lt, [[L(1), 1.9], [L(1) + 0.35, 2.25]]) : kf(lt, [[0, 1.75], [E(0), 1.9]]));
+    bgGates(ctx, lt);
+    K(ctx, 'boy', 880, 940, 0.95, { expr: boyShot ? 'shocked' : 'shy', blush: 1, look: [1, 0], sweat: boyShot }, lt);
+    K(ctx, 'emma', 1090, 940, 0.95, { expr: 'normal', look: [-1, 0], blush: 0.4 }, lt);
+  }
+};
+
 SCENE_DEFS.hallway = {
   music: [[-1, 0, 'crush_pizz'], [2, 0, 'heartbeat_pad'], [3, 0, 'crush_pizz']],
   sfx: [[-1, 0.2, 'school_bell'], [2, 0.1, 'sparkle'], [3, 0.3, 'boing'], [3, 4.0, 'pop'], [4, 0.0, 'laugh_f'], [5, 0.1, 'record_scratch'], [7, 0.6, 'pop']],
@@ -232,7 +243,18 @@ SCENE_DEFS.walk = {
 
 SCENE_DEFS.endcard = {
   music: [[-1, 0, 'crush_end']], sfx: [[-1, 1.9, 'chime']],
-  draw(ctx, lt) { endCardAmorielle(ctx, lt); flash(ctx, seg(lt, 6.8, 7.4), '0,0,0'); }
+  draw(ctx, lt) {
+    if (lt < 4.0) {
+      ctx.fillStyle = vgrad(ctx, 0, H, [[0, '#2a1450'], [1, '#5a2a7a']]); ctx.fillRect(0, 0, W, H);
+      floatingHearts(ctx, lt, 16, 80, W - 80, H + 80);
+      const a = easeOutBack(seg(lt, 0.1, 0.6));
+      ctx.save(); ctx.translate(W / 2, 420); ctx.scale(a, a);
+      outlinedText(ctx, 'WOULD YOU WANT YOUR CRUSH', 0, -70, 96, '#ffffff', '#140a1e', 16);
+      outlinedText(ctx, 'TO READ YOUR MIND? 💭', 0, 50, 104, '#ff6fb5', '#140a1e', 16);
+      ctx.restore();
+      ctx.save(); ctx.globalAlpha = seg(lt, 0.9, 1.4); outlinedText(ctx, 'Tell us in the comments! 👇', W / 2, 700, 64, '#ffd84a', '#140a1e', 10); ctx.restore();
+    } else endCardAmorielle(ctx, lt - 4.0);
+  }
 };
 
 // ============================================================
@@ -257,23 +279,26 @@ function drawSubtitles(ctx, T) {
   ctx.restore();
 }
 function renderAt(ctx, T, subs = true) {
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none'; noGlow(ctx);
-  CUR_WHO = null; for (const l of TIMING.lines) if (l.who && l.who !== 'vo' && T >= l.start && T < l.start + l.dur) CUR_WHO = l.who;
-  let sc = SCENES_RT[SCENES_RT.length - 1]; for (const s of SCENES_RT) if (T < s.end) { sc = s; break; }
-  const lt = Math.min(T - sc.start, sc.dur - 1e-6);
+  // the scene is drawn offscreen at the (possibly frozen) story time, then the edit layer composes the frame
+  const Ts = freezeTime(T);
+  const sctx = sceneCanvas().getContext('2d');
+  sctx.setTransform(1, 0, 0, 1, 0, 0); sctx.globalAlpha = 1; sctx.globalCompositeOperation = 'source-over'; sctx.filter = 'none'; noGlow(sctx);
+  CUR_WHO = null; for (const l of TIMING.lines) if (l.who && l.who !== 'vo' && Ts >= l.start && Ts < l.start + l.dur) CUR_WHO = l.who;
+  let sc = SCENES_RT[SCENES_RT.length - 1]; for (const s of SCENES_RT) if (Ts < s.end) { sc = s; break; }
+  const lt = Math.min(Ts - sc.start, sc.dur - 1e-6);
   const L = k => (sc.lines[k] ? sc.lines[k].start - sc.start : sc.dur), E = k => (sc.lines[k] ? sc.lines[k].start + sc.lines[k].dur - sc.start : sc.dur);
-  ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);
-  ctx.save(); sc.def.draw(ctx, lt, L, E); ctx.restore();
+  sctx.fillStyle = '#000'; sctx.fillRect(0, 0, W, H);
+  sctx.save(); sc.def.draw(sctx, lt, L, E); sctx.restore();
+  sctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none'; noGlow(ctx);
-  vignette(ctx, 0.22);
-  flash(ctx, Math.max(1 - seg(lt, 0, 0.35), seg(lt, sc.dur - 0.3, sc.dur)), '0,0,0');
-  if (subs) drawSubtitles(ctx, T);
+  composeFrame(ctx, T, sc, lt);
   return sc;
 }
 function cueSheet() {
   const music = [], sfx = [];
   SCENES_RT.forEach(sc => { const at = (k, off) => +((k < 0 ? sc.start : sc.lines[k].start) + off).toFixed(3);
     (sc.def.music || []).forEach(([k, off, style]) => music.push({ t: at(k, off), style })); (sc.def.sfx || []).forEach(([k, off, name]) => sfx.push({ t: at(k, off), name })); });
+  ED.sfx.forEach(e => sfx.push({ t: +e.t.toFixed(3), name: e.name }));
   music.sort((a, b) => a.t - b.t); sfx.sort((a, b) => a.t - b.t);
-  return { total: TOTAL, fps: FPS, music, sfx, speech: TIMING.lines.filter(l => l.sub).map(l => [l.start, l.start + l.dur]) };
+  return { total: TOTAL, fps: FPS, music, sfx, drops: ED.drops, speech: TIMING.lines.filter(l => l.sub).map(l => [l.start, l.start + l.dur]) };
 }

@@ -345,11 +345,16 @@ def main():
     for s0, s1 in cues['speech']:
         a, b = int(max(0, s0 - 0.15) * SR), int(min(total, s1 + 0.3) * SR); duck[a:b] = 0.12
     k = int(0.3 * SR); duck = np.convolve(duck, np.ones(k) / k, mode='same')
+    # dramatic music drops (silence before a reveal), if the cue sheet asks for them
+    mdrop = np.ones(n)
+    for d0, d1 in cues.get('drops', []):
+        mdrop[int(max(0, d0) * SR):int(min(total, d1) * SR)] = 0.06
+    kd = int(0.12 * SR); mdrop = np.convolve(mdrop, np.ones(kd) / kd, mode='same')
     M = mus.buf[:n]; F = fx.buf[:n]
     M = M / (np.percentile(np.abs(M), 99.5) + 1e-9)
     F = F / (np.percentile(np.abs(F[np.abs(F) > 1e-4]), 99.5) + 1e-9)
     V = vo / (np.abs(vo).max() + 1e-9)
-    v, m_, f_ = V[:, None] * 0.85, M * (0.34 * duck)[:, None], F * 0.3 * duck[:, None] ** 0.5
+    v, m_, f_ = V[:, None] * 0.85, M * (0.34 * duck * mdrop)[:, None], F * 0.3 * duck[:, None] ** 0.5
     sp = duck < 0.5
     rms = lambda x: np.sqrt((x ** 2).mean()) + 1e-12
     print('voice vs music during speech: %+.1f dB' % (20 * np.log10(rms(v[sp]) / rms(m_[sp]))))

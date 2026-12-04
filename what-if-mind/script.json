@@ -1,5 +1,22 @@
 [
  {
+  "scene": "teaser",
+  "who": "emma",
+  "sub": "I can hear your thoughts.",
+  "pause": 0.5
+ },
+ {
+  "scene": "teaser",
+  "who": "boy",
+  "sub": "...All of them?",
+  "say": "All of them?",
+  "pause": 1.3
+ },
+ {
+  "scene": "title",
+  "hold": 2.8
+ },
+ {
   "scene": "hallway",
   "who": "vo",
   "sub": "Step one: walk normally. How do I walk normally? Left foot. Right foot. Why are my arms doing this?",
@@ -25,7 +42,7 @@
   "scene": "hallway",
   "who": "emma",
   "sub": "It's not toothpaste.",
-  "pause": 0.6
+  "pause": 1.3
  },
  {
   "scene": "hallway",
@@ -44,12 +61,8 @@
   "scene": "hallway",
   "who": "vo",
   "sub": "Wait. I never said toothpaste. ...Did I say toothpaste?",
-  "pause": 1.2,
+  "pause": 1.0,
   "say": "Wait. I never said toothpaste. Did I say toothpaste?"
- },
- {
-  "scene": "title",
-  "hold": 4.2
  },
  {
   "scene": "classroom",
@@ -86,7 +99,7 @@
   "scene": "classroom",
   "who": "vo",
   "sub": "She went back to her notes like nothing happened. My brain did not go back to anything.",
-  "pause": 1.2
+  "pause": 1.0
  },
  {
   "scene": "classroom",
@@ -104,7 +117,7 @@
   "scene": "mystery",
   "who": "vo",
   "sub": "Test number one. If you can hear me... scratch your nose.",
-  "pause": 1.6
+  "pause": 1.0
  },
  {
   "scene": "mystery",
@@ -139,7 +152,7 @@
   "scene": "mystery",
   "who": "vo",
   "sub": "Oh no. Oh no, no, no.",
-  "pause": 1.2
+  "pause": 1.0
  },
  {
   "scene": "cafeteria",
@@ -188,7 +201,7 @@
   "scene": "cafeteria",
   "who": "vo",
   "sub": "I wanted to crawl inside my hoodie and live there forever.",
-  "pause": 1.4
+  "pause": 1.0
  },
  {
   "scene": "gates",
@@ -224,7 +237,7 @@
   "scene": "gates",
   "who": "emma",
   "sub": "I can hear your thoughts.",
-  "pause": 1.0
+  "pause": 1.5
  },
  {
   "scene": "gates",
@@ -243,7 +256,7 @@
   "scene": "gates",
   "who": "boy",
   "sub": "So... all of them.",
-  "pause": 1.2
+  "pause": 1.0
  },
  {
   "scene": "gates",
@@ -275,7 +288,7 @@
   "scene": "confession",
   "who": "emma",
   "sub": "I think... because I like you. Like, a lot. I think my heart just... tuned in.",
-  "pause": 1.0
+  "pause": 1.2
  },
  {
   "scene": "confession",
@@ -288,7 +301,7 @@
   "scene": "confession",
   "who": "emma",
   "sub": "Wow is good. I like wow.",
-  "pause": 1.4
+  "pause": 1.0
  },
  {
   "scene": "confession",
@@ -314,7 +327,7 @@
   "scene": "confession",
   "who": "emma",
   "sub": "You already did. In your head. Three times.",
-  "pause": 1.2
+  "pause": 1.0
  },
  {
   "scene": "walk",
@@ -338,7 +351,7 @@
   "scene": "walk",
   "who": "emma",
   "sub": "Boyfriend!",
-  "pause": 0.6
+  "pause": 1.3
  },
  {
   "scene": "walk",
@@ -351,7 +364,7 @@
   "scene": "walk",
   "who": "emma",
   "sub": "You were going to ask. The answer is yes. You're my boyfriend now.",
-  "pause": 1.2
+  "pause": 1.0
  },
  {
   "scene": "walk",
@@ -361,10 +374,10 @@
   "scene": "walk",
   "who": "vo",
   "sub": "You know what? Having your thoughts read isn't so bad. As long as it's by the right person.",
-  "pause": 2.4
+  "pause": 2.0
  },
  {
   "scene": "endcard",
-  "hold": 7.0
+  "hold": 9.0
  }
 ]
