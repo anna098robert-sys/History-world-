@@ -1,0 +1,783 @@
+{
+ "title": "What If Your Crush Was a Vampire?!",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook \u2014 the rooftop",
+   "mood": "eerie",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "amb_roof",
+     "at": 0.0,
+     "len": 20.0
+    },
+    {
+     "id": "hit",
+     "at": 0.0
+    },
+    {
+     "id": "bats",
+     "at": 0.3
+    },
+    {
+     "id": "glow",
+     "at": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "id": "v01",
+     "who": "noah_vo",
+     "text": "The girl I'm in love with is a hundred and seventeen years old.",
+     "pre": 0.2
+    },
+    {
+     "id": "v02",
+     "who": "noah_vo",
+     "text": "Last night, she saved my life. And my best friend tried to kill her.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "crossbow_load",
+       "at": 1.4
+      },
+      {
+       "id": "heartbeat",
+       "at": 0.0,
+       "len": 3.0
+      }
+     ]
+    },
+    {
+     "id": "v03",
+     "who": "noah_vo",
+     "text": "Honestly? That's not even the weirdest part.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "scratch",
+       "at": 2.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02_meet",
+   "name": "Meet the crush",
+   "mood": "dreamy",
+   "intro": 1.4,
+   "outro": 0.6,
+   "sfx": [
+    {
+     "id": "rewind",
+     "at": 0.0
+    },
+    {
+     "id": "amb_library",
+     "at": 0.6,
+     "len": 46.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "v04",
+     "who": "noah_vo",
+     "text": "Let me rewind. I'm Noah. The guy teachers forget when they take attendance.",
+     "pre": 0.2
+    },
+    {
+     "id": "v05",
+     "who": "noah_vo",
+     "text": "This year, our school started Night Study Hall. After sunset, in the old library.",
+     "pre": 0.5
+    },
+    {
+     "id": "v05b",
+     "who": "noah_vo",
+     "text": "And on the very first night... she walked in.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "doors",
+       "at": 2.4
+      },
+      {
+       "id": "flicker",
+       "at": 2.6
+      },
+      {
+       "id": "glow",
+       "at": 3.0
+      }
+     ]
+    },
+    {
+     "id": "l06",
+     "who": "emma",
+     "text": "Is this seat taken?",
+     "pre": 3.4
+    },
+    {
+     "id": "l07",
+     "who": "noah",
+     "text": "No! I mean, yes. I mean... it's yours. It's all yours.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "pencils",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "id": "l08",
+     "who": "emma",
+     "text": "You're funny, Noah.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "catch",
+       "at": -0.3
+      }
+     ]
+    },
+    {
+     "id": "l09",
+     "who": "noah",
+     "text": "Wait... you know my name?",
+     "pre": 0.3
+    },
+    {
+     "id": "l10",
+     "who": "emma",
+     "text": "I know a lot of things.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "shimmer",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "id": "v11",
+     "who": "noah_vo",
+     "text": "She'd been at our school for one day. She knew my name. My brain stopped working for a week.",
+     "pre": 0.6
+    },
+    {
+     "id": "l12",
+     "who": "jake",
+     "text": "Dude. She showed up exactly at sunset. Who does that?",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "pop",
+       "at": -0.2
+      }
+     ]
+    },
+    {
+     "id": "l13",
+     "who": "noah",
+     "text": "Beautiful people, Jake.",
+     "pre": 0.3
+    },
+    {
+     "id": "l14",
+     "who": "jake",
+     "text": "Uh-huh. Want some gum? It's garlic flavor.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "wrapper",
+       "at": 1.0
+      },
+      {
+       "id": "dun",
+       "at": 2.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03_clues",
+   "name": "Strange clues",
+   "mood": "mystery",
+   "intro": 0.8,
+   "outro": 0.6,
+   "sfx": [
+    {
+     "id": "amb_night",
+     "at": 0.0,
+     "len": 60.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "v15",
+     "who": "noah_vo",
+     "text": "Then the weird stuff started. Clue number one: I took a selfie with her.",
+     "pre": 0.2,
+     "sfx": [
+      {
+       "id": "shutter",
+       "at": 4.0
+      }
+     ]
+    },
+    {
+     "id": "v16",
+     "who": "noah_vo",
+     "text": "She wasn't in it. Just me... smiling at nothing.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "dun",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "id": "v17",
+     "who": "noah_vo",
+     "text": "Clue number two: her hands. Cold. Like, refrigerator cold.",
+     "pre": 1.0,
+     "sfx": [
+      {
+       "id": "frost",
+       "at": 2.2
+      }
+     ]
+    },
+    {
+     "id": "l18",
+     "who": "emma",
+     "text": "Bad circulation.",
+     "pre": 0.4
+    },
+    {
+     "id": "l19",
+     "who": "noah",
+     "text": "Right. Totally normal. Love that for you.",
+     "pre": 0.3
+    },
+    {
+     "id": "v20",
+     "who": "noah_vo",
+     "text": "Clue number three: she never ate. She just watched me eat. Kind of... hungry.",
+     "pre": 1.0,
+     "sfx": [
+      {
+       "id": "slurp",
+       "at": 1.2
+      }
+     ]
+    },
+    {
+     "id": "l21",
+     "who": "emma",
+     "text": "You smell nice.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "glow",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "l22",
+     "who": "noah",
+     "text": "It's... the cafeteria spaghetti?",
+     "pre": 0.4
+    },
+    {
+     "id": "l23",
+     "who": "emma",
+     "text": "No. It's you.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 0.6,
+       "len": 2.6
+      }
+     ]
+    },
+    {
+     "id": "v24",
+     "who": "noah_vo",
+     "text": "And clue number four... I found her in a school photo. From nineteen twenty-six.",
+     "pre": 1.6,
+     "sfx": [
+      {
+       "id": "dust",
+       "at": -0.6
+      },
+      {
+       "id": "sting",
+       "at": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s04_reveal",
+   "name": "The vampire revelation",
+   "mood": "tower",
+   "intro": 0.6,
+   "outro": 3.4,
+   "sfx": [
+    {
+     "id": "amb_tower",
+     "at": 0.0,
+     "len": 64.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "v25",
+     "who": "noah_vo",
+     "text": "So one night, when she left early, I did the smartest thing a guy in love can do. I followed her.",
+     "pre": 0.2,
+     "sfx": [
+      {
+       "id": "steps",
+       "at": 1.0
+      },
+      {
+       "id": "bats",
+       "at": 3.6
+      },
+      {
+       "id": "steps",
+       "at": 5.0
+      }
+     ]
+    },
+    {
+     "id": "l26",
+     "who": "emma",
+     "text": "Noah?! You weren't supposed to see this!",
+     "pre": 2.6,
+     "sfx": [
+      {
+       "id": "clang",
+       "at": -0.7
+      }
+     ]
+    },
+    {
+     "id": "l27",
+     "who": "noah",
+     "text": "Is that... ketchup?",
+     "pre": 0.4
+    },
+    {
+     "id": "l28",
+     "who": "emma",
+     "text": "It's... type O negative.",
+     "pre": 0.5
+    },
+    {
+     "id": "l29",
+     "who": "noah",
+     "text": "That's not a flavor, Emma!",
+     "pre": 0.3
+    },
+    {
+     "id": "l30",
+     "who": "emma",
+     "text": "I'm a vampire, Noah.",
+     "pre": 1.0,
+     "speed": 0.9,
+     "sfx": [
+      {
+       "id": "reveal",
+       "at": -0.5
+      },
+      {
+       "id": "bats",
+       "at": 1.4
+      }
+     ]
+    },
+    {
+     "id": "l31",
+     "who": "noah",
+     "text": "Okay. Okay. Are you going to... eat me?",
+     "pre": 1.6
+    },
+    {
+     "id": "l32",
+     "who": "emma",
+     "text": "I get this from the hospital blood bank. I haven't bitten anyone in a hundred years.",
+     "pre": 0.5
+    },
+    {
+     "id": "l33",
+     "who": "noah",
+     "text": "A HUNDRED years?!",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "boing",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "l34",
+     "who": "emma",
+     "text": "I was seventeen in nineteen twenty-six. I'm still seventeen. Technically.",
+     "pre": 0.4
+    },
+    {
+     "id": "l35",
+     "who": "emma",
+     "text": "I just wanted one normal year. One year where somebody liked me... for me.",
+     "pre": 1.0
+    },
+    {
+     "id": "l36",
+     "who": "noah",
+     "text": "Emma. I do like you. Fangs and all.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 2.2,
+       "len": 2.4
+      },
+      {
+       "id": "bong",
+       "at": 4.6
+      },
+      {
+       "id": "bats",
+       "at": 4.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05_danger",
+   "name": "Danger and the twist",
+   "mood": "danger",
+   "intro": 0.6,
+   "outro": 1.0,
+   "sfx": [
+    {
+     "id": "amb_roof",
+     "at": 0.0,
+     "len": 60.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "v37",
+     "who": "noah_vo",
+     "text": "I thought that was the big secret. I was so, so wrong.",
+     "pre": 0.2
+    },
+    {
+     "id": "l38",
+     "who": "jake",
+     "text": "Noah! Get away from her!",
+     "pre": 1.8,
+     "sfx": [
+      {
+       "id": "thwack",
+       "at": -1.0
+      }
+     ]
+    },
+    {
+     "id": "l39",
+     "who": "noah",
+     "text": "Jake?! You're a vampire hunter?!",
+     "pre": 0.3
+    },
+    {
+     "id": "l40",
+     "who": "jake",
+     "text": "Third generation. Why do you think I eat garlic gum?!",
+     "pre": 0.3
+    },
+    {
+     "id": "l41",
+     "who": "noah",
+     "text": "If you want her, you'll have to go through me!",
+     "pre": 0.5
+    },
+    {
+     "id": "l42",
+     "who": "jake",
+     "text": "Noah... I'm not aiming at her.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "crossbow_load",
+       "at": 1.2
+      }
+     ]
+    },
+    {
+     "id": "l43",
+     "who": "mia",
+     "text": "Aww. You ruined the surprise.",
+     "pre": 1.4,
+     "sfx": [
+      {
+       "id": "reveal",
+       "at": -1.2
+      }
+     ]
+    },
+    {
+     "id": "v44",
+     "who": "noah_vo",
+     "text": "Mia. Sweet, bubbly Mia. The one who kept pushing me and Emma together.",
+     "pre": 0.4
+    },
+    {
+     "id": "l45",
+     "who": "mia",
+     "text": "Do you know how hard it is to make a vampire fall for her dinner?",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "whoosh_big",
+       "at": 3.2
+      }
+     ]
+    },
+    {
+     "id": "l46",
+     "who": "emma",
+     "text": "Let him go, Mia!",
+     "pre": 2.0,
+     "sfx": [
+      {
+       "id": "whoosh_big",
+       "at": 1.0
+      },
+      {
+       "id": "clash",
+       "at": 2.4
+      },
+      {
+       "id": "clash",
+       "at": 3.2
+      },
+      {
+       "id": "thwack",
+       "at": 4.0
+      },
+      {
+       "id": "spark",
+       "at": 4.15
+      },
+      {
+       "id": "whoosh_big",
+       "at": 4.6
+      },
+      {
+       "id": "catch",
+       "at": 6.0
+      }
+     ]
+    },
+    {
+     "id": "l47",
+     "who": "mia",
+     "text": "This isn't over, Emma. I made you. I can unmake you.",
+     "pre": 6.8,
+     "sfx": [
+      {
+       "id": "batswarm",
+       "at": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06_ending",
+   "name": "Sunrise confession",
+   "mood": "tender",
+   "intro": 1.6,
+   "outro": 1.2,
+   "sfx": [
+    {
+     "id": "amb_dawn",
+     "at": 0.0,
+     "len": 52.0
+    },
+    {
+     "id": "sizzle",
+     "at": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "l48",
+     "who": "emma",
+     "text": "Mia turned me in nineteen twenty-six. Ever since, she's hunted one family. Every generation.",
+     "pre": 1.0
+    },
+    {
+     "id": "l49",
+     "who": "noah",
+     "text": "Which family?",
+     "pre": 0.6
+    },
+    {
+     "id": "l50",
+     "who": "emma",
+     "text": "Yours.",
+     "pre": 1.0,
+     "sfx": [
+      {
+       "id": "sting",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "id": "l51",
+     "who": "emma",
+     "text": "That boy in the photo was your great-grandfather. I couldn't save him. So I promised to protect his family. Forever.",
+     "pre": 1.2
+    },
+    {
+     "id": "l52",
+     "who": "emma",
+     "text": "Then I met you... and I broke my only rule. I fell in love again.",
+     "pre": 0.8
+    },
+    {
+     "id": "l53",
+     "who": "noah",
+     "text": "So... was any of it real?",
+     "pre": 0.8
+    },
+    {
+     "id": "l54",
+     "who": "emma",
+     "text": "Every second.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 0.6,
+       "len": 3.0
+      }
+     ]
+    },
+    {
+     "id": "l55",
+     "who": "jake",
+     "text": "Guys. I'm still here. Also, my crossbow is still loaded.",
+     "pre": 2.6
+    },
+    {
+     "id": "l56",
+     "who": "jake",
+     "text": "Not for you, Emma. Mostly.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "wrapper",
+       "at": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07_cliff",
+   "name": "Cliffhanger",
+   "mood": "cliff",
+   "intro": 1.2,
+   "outro": 8.2,
+   "sfx": [
+    {
+     "id": "amb_bedroom",
+     "at": 0.0,
+     "len": 15.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "v57",
+     "who": "noah_vo",
+     "text": "I thought the worst was over. Then, that night... my phone buzzed.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "buzz",
+       "at": 4.4
+      },
+      {
+       "id": "notify",
+       "at": 4.5
+      },
+      {
+       "id": "sting",
+       "at": 7.2
+      },
+      {
+       "id": "curtain",
+       "at": 9.0
+      },
+      {
+       "id": "hit",
+       "at": 10.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08_outro",
+   "name": "Outro",
+   "mood": "outro",
+   "intro": 0.6,
+   "outro": 3.6,
+   "sfx": [
+    {
+     "id": "chime",
+     "at": 0.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "v58",
+     "who": "noah_vo",
+     "text": "So... would you still date someone who's a hundred years older than you? Tell me in the comments.",
+     "pre": 0.3
+    },
+    {
+     "id": "v59",
+     "who": "noah_vo",
+     "text": "And subscribe to Amorielle. Because episode two is going to bite.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "bats",
+       "at": 3.2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

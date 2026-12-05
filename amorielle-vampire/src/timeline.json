@@ -1,0 +1,831 @@
+{
+ "fps": 30,
+ "durationSec": 245.012,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook \u2014 the rooftop",
+   "mood": "eerie",
+   "start": 0.0,
+   "end": 11.648,
+   "lines": [
+    {
+     "id": "v01",
+     "who": "noah_vo",
+     "text": "The girl I'm in love with is a hundred and seventeen years old.",
+     "start": 0.8,
+     "end": 3.826
+    },
+    {
+     "id": "v02",
+     "who": "noah_vo",
+     "text": "Last night, she saved my life. And my best friend tried to kill her.",
+     "start": 4.426,
+     "end": 8.05
+    },
+    {
+     "id": "v03",
+     "who": "noah_vo",
+     "text": "Honestly? That's not even the weirdest part.",
+     "start": 8.65,
+     "end": 10.848
+    }
+   ]
+  },
+  {
+   "id": "s02_meet",
+   "name": "Meet the crush",
+   "mood": "dreamy",
+   "start": 11.648,
+   "end": 53.551,
+   "lines": [
+    {
+     "id": "v04",
+     "who": "noah_vo",
+     "text": "Let me rewind. I'm Noah. The guy teachers forget when they take attendance.",
+     "start": 13.248,
+     "end": 17.379
+    },
+    {
+     "id": "v05",
+     "who": "noah_vo",
+     "text": "This year, our school started Night Study Hall. After sunset, in the old library.",
+     "start": 17.879,
+     "end": 22.267
+    },
+    {
+     "id": "v05b",
+     "who": "noah_vo",
+     "text": "And on the very first night... she walked in.",
+     "start": 22.667,
+     "end": 24.99
+    },
+    {
+     "id": "l06",
+     "who": "emma",
+     "text": "Is this seat taken?",
+     "start": 28.39,
+     "end": 29.997
+    },
+    {
+     "id": "l07",
+     "who": "noah",
+     "text": "No! I mean, yes. I mean... it's yours. It's all yours.",
+     "start": 30.297,
+     "end": 33.593
+    },
+    {
+     "id": "l08",
+     "who": "emma",
+     "text": "You're funny, Noah.",
+     "start": 33.993,
+     "end": 35.41
+    },
+    {
+     "id": "l09",
+     "who": "noah",
+     "text": "Wait... you know my name?",
+     "start": 35.71,
+     "end": 37.539
+    },
+    {
+     "id": "l10",
+     "who": "emma",
+     "text": "I know a lot of things.",
+     "start": 37.939,
+     "end": 39.576
+    },
+    {
+     "id": "v11",
+     "who": "noah_vo",
+     "text": "She'd been at our school for one day. She knew my name. My brain stopped working for a week.",
+     "start": 40.176,
+     "end": 44.614
+    },
+    {
+     "id": "l12",
+     "who": "jake",
+     "text": "Dude. She showed up exactly at sunset. Who does that?",
+     "start": 45.114,
+     "end": 47.947
+    },
+    {
+     "id": "l13",
+     "who": "noah",
+     "text": "Beautiful people, Jake.",
+     "start": 48.247,
+     "end": 50.232
+    },
+    {
+     "id": "l14",
+     "who": "jake",
+     "text": "Uh-huh. Want some gum? It's garlic flavor.",
+     "start": 50.532,
+     "end": 52.951
+    }
+   ]
+  },
+  {
+   "id": "s03_clues",
+   "name": "Strange clues",
+   "mood": "mystery",
+   "start": 53.551,
+   "end": 85.461,
+   "lines": [
+    {
+     "id": "v15",
+     "who": "noah_vo",
+     "text": "Then the weird stuff started. Clue number one: I took a selfie with her.",
+     "start": 54.551,
+     "end": 58.135
+    },
+    {
+     "id": "v16",
+     "who": "noah_vo",
+     "text": "She wasn't in it. Just me... smiling at nothing.",
+     "start": 58.635,
+     "end": 61.161
+    },
+    {
+     "id": "v17",
+     "who": "noah_vo",
+     "text": "Clue number two: her hands. Cold. Like, refrigerator cold.",
+     "start": 62.161,
+     "end": 65.292
+    },
+    {
+     "id": "l18",
+     "who": "emma",
+     "text": "Bad circulation.",
+     "start": 65.692,
+     "end": 66.791
+    },
+    {
+     "id": "l19",
+     "who": "noah",
+     "text": "Right. Totally normal. Love that for you.",
+     "start": 67.091,
+     "end": 69.17
+    },
+    {
+     "id": "v20",
+     "who": "noah_vo",
+     "text": "Clue number three: she never ate. She just watched me eat. Kind of... hungry.",
+     "start": 70.17,
+     "end": 73.873
+    },
+    {
+     "id": "l21",
+     "who": "emma",
+     "text": "You smell nice.",
+     "start": 74.473,
+     "end": 75.43
+    },
+    {
+     "id": "l22",
+     "who": "noah",
+     "text": "It's... the cafeteria spaghetti?",
+     "start": 75.83,
+     "end": 77.623
+    },
+    {
+     "id": "l23",
+     "who": "emma",
+     "text": "No. It's you.",
+     "start": 78.123,
+     "end": 79.122
+    },
+    {
+     "id": "v24",
+     "who": "noah_vo",
+     "text": "And clue number four... I found her in a school photo. From nineteen twenty-six.",
+     "start": 80.722,
+     "end": 84.861
+    }
+   ]
+  },
+  {
+   "id": "s04_reveal",
+   "name": "The vampire revelation",
+   "mood": "tower",
+   "start": 85.461,
+   "end": 134.544,
+   "lines": [
+    {
+     "id": "v25",
+     "who": "noah_vo",
+     "text": "So one night, when she left early, I did the smartest thing a guy in love can do. I followed her.",
+     "start": 86.261,
+     "end": 91.274
+    },
+    {
+     "id": "l26",
+     "who": "emma",
+     "text": "Noah?! You weren't supposed to see this!",
+     "start": 93.874,
+     "end": 96.16
+    },
+    {
+     "id": "l27",
+     "who": "noah",
+     "text": "Is that... ketchup?",
+     "start": 96.56,
+     "end": 98.237
+    },
+    {
+     "id": "l28",
+     "who": "emma",
+     "text": "It's... type O negative.",
+     "start": 98.737,
+     "end": 100.502
+    },
+    {
+     "id": "l29",
+     "who": "noah",
+     "text": "That's not a flavor, Emma!",
+     "start": 100.802,
+     "end": 102.775
+    },
+    {
+     "id": "l30",
+     "who": "emma",
+     "text": "I'm a vampire, Noah.",
+     "start": 103.775,
+     "end": 105.48
+    },
+    {
+     "id": "l31",
+     "who": "noah",
+     "text": "Okay. Okay. Are you going to... eat me?",
+     "start": 107.08,
+     "end": 109.658
+    },
+    {
+     "id": "l32",
+     "who": "emma",
+     "text": "I get this from the hospital blood bank. I haven't bitten anyone in a hundred years.",
+     "start": 110.158,
+     "end": 115.035
+    },
+    {
+     "id": "l33",
+     "who": "noah",
+     "text": "A HUNDRED years?!",
+     "start": 115.335,
+     "end": 117.004
+    },
+    {
+     "id": "l34",
+     "who": "emma",
+     "text": "I was seventeen in nineteen twenty-six. I'm still seventeen. Technically.",
+     "start": 117.404,
+     "end": 122.29
+    },
+    {
+     "id": "l35",
+     "who": "emma",
+     "text": "I just wanted one normal year. One year where somebody liked me... for me.",
+     "start": 123.29,
+     "end": 128.006
+    },
+    {
+     "id": "l36",
+     "who": "noah",
+     "text": "Emma. I do like you. Fangs and all.",
+     "start": 128.806,
+     "end": 131.144
+    }
+   ]
+  },
+  {
+   "id": "s05_danger",
+   "name": "Danger and the twist",
+   "mood": "danger",
+   "start": 134.544,
+   "end": 179.284,
+   "lines": [
+    {
+     "id": "v37",
+     "who": "noah_vo",
+     "text": "I thought that was the big secret. I was so, so wrong.",
+     "start": 135.344,
+     "end": 138.299
+    },
+    {
+     "id": "l38",
+     "who": "jake",
+     "text": "Noah! Get away from her!",
+     "start": 140.099,
+     "end": 141.686
+    },
+    {
+     "id": "l39",
+     "who": "noah",
+     "text": "Jake?! You're a vampire hunter?!",
+     "start": 141.986,
+     "end": 144.135
+    },
+    {
+     "id": "l40",
+     "who": "jake",
+     "text": "Third generation. Why do you think I eat garlic gum?!",
+     "start": 144.435,
+     "end": 147.521
+    },
+    {
+     "id": "l41",
+     "who": "noah",
+     "text": "If you want her, you'll have to go through me!",
+     "start": 148.021,
+     "end": 150.454
+    },
+    {
+     "id": "l42",
+     "who": "jake",
+     "text": "Noah... I'm not aiming at her.",
+     "start": 150.954,
+     "end": 152.698
+    },
+    {
+     "id": "l43",
+     "who": "mia",
+     "text": "Aww. You ruined the surprise.",
+     "start": 154.098,
+     "end": 156.333
+    },
+    {
+     "id": "v44",
+     "who": "noah_vo",
+     "text": "Mia. Sweet, bubbly Mia. The one who kept pushing me and Emma together.",
+     "start": 156.733,
+     "end": 160.346
+    },
+    {
+     "id": "l45",
+     "who": "mia",
+     "text": "Do you know how hard it is to make a vampire fall for her dinner?",
+     "start": 160.646,
+     "end": 164.529
+    },
+    {
+     "id": "l46",
+     "who": "emma",
+     "text": "Let him go, Mia!",
+     "start": 166.529,
+     "end": 167.872
+    },
+    {
+     "id": "l47",
+     "who": "mia",
+     "text": "This isn't over, Emma. I made you. I can unmake you.",
+     "start": 174.672,
+     "end": 178.284
+    }
+   ]
+  },
+  {
+   "id": "s06_ending",
+   "name": "Sunrise confession",
+   "mood": "tender",
+   "start": 179.284,
+   "end": 219.291,
+   "lines": [
+    {
+     "id": "l48",
+     "who": "emma",
+     "text": "Mia turned me in nineteen twenty-six. Ever since, she's hunted one family. Every generation.",
+     "start": 181.884,
+     "end": 187.862
+    },
+    {
+     "id": "l49",
+     "who": "noah",
+     "text": "Which family?",
+     "start": 188.462,
+     "end": 189.875
+    },
+    {
+     "id": "l50",
+     "who": "emma",
+     "text": "Yours.",
+     "start": 190.875,
+     "end": 191.895
+    },
+    {
+     "id": "l51",
+     "who": "emma",
+     "text": "That boy in the photo was your great-grandfather. I couldn't save him. So I promised to protect his family. Forever.",
+     "start": 193.095,
+     "end": 200.161
+    },
+    {
+     "id": "l52",
+     "who": "emma",
+     "text": "Then I met you... and I broke my only rule. I fell in love again.",
+     "start": 200.961,
+     "end": 205.079
+    },
+    {
+     "id": "l53",
+     "who": "noah",
+     "text": "So... was any of it real?",
+     "start": 205.879,
+     "end": 207.725
+    },
+    {
+     "id": "l54",
+     "who": "emma",
+     "text": "Every second.",
+     "start": 208.525,
+     "end": 209.8
+    },
+    {
+     "id": "l55",
+     "who": "jake",
+     "text": "Guys. I'm still here. Also, my crossbow is still loaded.",
+     "start": 212.4,
+     "end": 215.817
+    },
+    {
+     "id": "l56",
+     "who": "jake",
+     "text": "Not for you, Emma. Mostly.",
+     "start": 216.417,
+     "end": 218.091
+    }
+   ]
+  },
+  {
+   "id": "s07_cliff",
+   "name": "Cliffhanger",
+   "mood": "cliff",
+   "start": 219.291,
+   "end": 232.113,
+   "lines": [
+    {
+     "id": "v57",
+     "who": "noah_vo",
+     "text": "I thought the worst was over. Then, that night... my phone buzzed.",
+     "start": 220.791,
+     "end": 223.913
+    }
+   ]
+  },
+  {
+   "id": "s08_outro",
+   "name": "Outro",
+   "mood": "outro",
+   "start": 232.113,
+   "end": 245.012,
+   "lines": [
+    {
+     "id": "v58",
+     "who": "noah_vo",
+     "text": "So... would you still date someone who's a hundred years older than you? Tell me in the comments.",
+     "start": 233.013,
+     "end": 237.314
+    },
+    {
+     "id": "v59",
+     "who": "noah_vo",
+     "text": "And subscribe to Amorielle. Because episode two is going to bite.",
+     "start": 237.814,
+     "end": 241.412
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "amb_roof",
+   "at": 0.0,
+   "vol": 0.4,
+   "len": 11.648
+  },
+  {
+   "id": "hit",
+   "at": 0.0,
+   "vol": 0.7
+  },
+  {
+   "id": "bats",
+   "at": 0.3,
+   "vol": 0.45
+  },
+  {
+   "id": "glow",
+   "at": 1.2,
+   "vol": 0.4
+  },
+  {
+   "id": "heartbeat",
+   "at": 4.426,
+   "vol": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "crossbow_load",
+   "at": 5.826,
+   "vol": 0.5
+  },
+  {
+   "id": "scratch",
+   "at": 11.05,
+   "vol": 0.8
+  },
+  {
+   "id": "rewind",
+   "at": 11.648,
+   "vol": 0.6
+  },
+  {
+   "id": "amb_library",
+   "at": 12.248,
+   "vol": 0.35,
+   "len": 41.303
+  },
+  {
+   "id": "doors",
+   "at": 25.067,
+   "vol": 0.7
+  },
+  {
+   "id": "flicker",
+   "at": 25.267,
+   "vol": 0.45
+  },
+  {
+   "id": "glow",
+   "at": 25.667,
+   "vol": 0.4
+  },
+  {
+   "id": "pencils",
+   "at": 30.897,
+   "vol": 0.5
+  },
+  {
+   "id": "catch",
+   "at": 33.693,
+   "vol": 0.45
+  },
+  {
+   "id": "shimmer",
+   "at": 38.539,
+   "vol": 0.4
+  },
+  {
+   "id": "pop",
+   "at": 44.914,
+   "vol": 0.5
+  },
+  {
+   "id": "wrapper",
+   "at": 51.532,
+   "vol": 0.45
+  },
+  {
+   "id": "dun",
+   "at": 52.932,
+   "vol": 0.55
+  },
+  {
+   "id": "amb_night",
+   "at": 53.551,
+   "vol": 0.35,
+   "len": 31.91
+  },
+  {
+   "id": "shutter",
+   "at": 58.551,
+   "vol": 0.55
+  },
+  {
+   "id": "dun",
+   "at": 58.735,
+   "vol": 0.55
+  },
+  {
+   "id": "frost",
+   "at": 64.361,
+   "vol": 0.45
+  },
+  {
+   "id": "slurp",
+   "at": 71.37,
+   "vol": 0.5
+  },
+  {
+   "id": "glow",
+   "at": 74.473,
+   "vol": 0.4
+  },
+  {
+   "id": "heartbeat",
+   "at": 78.723,
+   "vol": 0.6,
+   "len": 2.6
+  },
+  {
+   "id": "dust",
+   "at": 80.122,
+   "vol": 0.45
+  },
+  {
+   "id": "sting",
+   "at": 84.322,
+   "vol": 0.6
+  },
+  {
+   "id": "amb_tower",
+   "at": 85.461,
+   "vol": 0.4,
+   "len": 49.083
+  },
+  {
+   "id": "steps",
+   "at": 87.261,
+   "vol": 0.5
+  },
+  {
+   "id": "bats",
+   "at": 89.861,
+   "vol": 0.45
+  },
+  {
+   "id": "steps",
+   "at": 91.261,
+   "vol": 0.5
+  },
+  {
+   "id": "clang",
+   "at": 93.174,
+   "vol": 0.7
+  },
+  {
+   "id": "reveal",
+   "at": 103.275,
+   "vol": 0.6
+  },
+  {
+   "id": "bats",
+   "at": 105.175,
+   "vol": 0.45
+  },
+  {
+   "id": "boing",
+   "at": 115.335,
+   "vol": 0.5
+  },
+  {
+   "id": "heartbeat",
+   "at": 131.006,
+   "vol": 0.6,
+   "len": 2.4
+  },
+  {
+   "id": "bong",
+   "at": 133.406,
+   "vol": 0.7
+  },
+  {
+   "id": "bats",
+   "at": 133.606,
+   "vol": 0.45
+  },
+  {
+   "id": "amb_roof",
+   "at": 134.544,
+   "vol": 0.4,
+   "len": 44.74
+  },
+  {
+   "id": "thwack",
+   "at": 139.099,
+   "vol": 0.75
+  },
+  {
+   "id": "crossbow_load",
+   "at": 152.154,
+   "vol": 0.5
+  },
+  {
+   "id": "reveal",
+   "at": 152.898,
+   "vol": 0.6
+  },
+  {
+   "id": "whoosh_big",
+   "at": 163.846,
+   "vol": 0.6
+  },
+  {
+   "id": "whoosh_big",
+   "at": 167.529,
+   "vol": 0.6
+  },
+  {
+   "id": "clash",
+   "at": 168.929,
+   "vol": 0.55
+  },
+  {
+   "id": "clash",
+   "at": 169.729,
+   "vol": 0.55
+  },
+  {
+   "id": "thwack",
+   "at": 170.529,
+   "vol": 0.75
+  },
+  {
+   "id": "spark",
+   "at": 170.679,
+   "vol": 0.55
+  },
+  {
+   "id": "whoosh_big",
+   "at": 171.129,
+   "vol": 0.6
+  },
+  {
+   "id": "catch",
+   "at": 172.529,
+   "vol": 0.45
+  },
+  {
+   "id": "batswarm",
+   "at": 178.272,
+   "vol": 0.6
+  },
+  {
+   "id": "amb_dawn",
+   "at": 179.284,
+   "vol": 0.35,
+   "len": 40.007
+  },
+  {
+   "id": "sizzle",
+   "at": 179.684,
+   "vol": 0.4
+  },
+  {
+   "id": "sting",
+   "at": 190.975,
+   "vol": 0.6
+  },
+  {
+   "id": "heartbeat",
+   "at": 209.125,
+   "vol": 0.6,
+   "len": 3.0
+  },
+  {
+   "id": "wrapper",
+   "at": 218.017,
+   "vol": 0.45
+  },
+  {
+   "id": "amb_bedroom",
+   "at": 219.291,
+   "vol": 0.3,
+   "len": 12.822
+  },
+  {
+   "id": "buzz",
+   "at": 225.191,
+   "vol": 0.6
+  },
+  {
+   "id": "notify",
+   "at": 225.291,
+   "vol": 0.6
+  },
+  {
+   "id": "sting",
+   "at": 227.991,
+   "vol": 0.6
+  },
+  {
+   "id": "curtain",
+   "at": 229.791,
+   "vol": 0.5
+  },
+  {
+   "id": "hit",
+   "at": 231.191,
+   "vol": 0.7
+  },
+  {
+   "id": "chime",
+   "at": 232.113,
+   "vol": 0.5
+  },
+  {
+   "id": "bats",
+   "at": 241.014,
+   "vol": 0.45
+  }
+ ]
+}
