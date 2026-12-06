@@ -1,0 +1,80 @@
+{
+  "title": "RED CAP HISTORY — Lost in the Age of Dinosaurs",
+  "scenes": [
+    {
+      "id": "s01_hook", "name": "Hook — the eye in the ferns", "mood": "suspense", "intro": 1.2, "outro": 1.0,
+      "sfx": [{"id": "jungle", "at": 0.0, "len": 12.0}, {"id": "breath", "at": 0.6}, {"id": "heartbeat", "at": 0.8, "len": 4.0}],
+      "lines": [
+        {"id": "r01", "who": "hero", "text": "Okay. Don't move. Don't breathe. Don't even blink.", "pre": 0.4, "speed": 0.95},
+        {"id": "r02", "who": "hero", "text": "This... is the worst field trip ever.", "pre": 3.2, "sfx": [{"id": "snort", "at": -2.8}, {"id": "whoosh", "at": -2.5}, {"id": "catch", "at": -1.6}, {"id": "roar", "at": 2.4}]}
+      ]
+    },
+    {
+      "id": "s02_museum", "name": "One hour earlier", "mood": "museum", "intro": 1.0, "outro": 2.4,
+      "sfx": [{"id": "rewind", "at": 0.0}, {"id": "museum", "at": 0.5, "len": 14.0}],
+      "lines": [
+        {"id": "r03", "who": "hero", "text": "One hour ago, I was at the natural history museum, looking at a real T. rex tooth.", "pre": 0.4},
+        {"id": "r04", "who": "hero", "text": "The sign said: do not touch. So obviously... I touched it.", "pre": 0.6, "sfx": [{"id": "glow", "at": 3.0}, {"id": "portal", "at": 3.8}]}
+      ]
+    },
+    {
+      "id": "s03_arrival", "name": "Sixty-six million years ago", "mood": "wonder", "intro": 1.6, "outro": 0.8,
+      "sfx": [{"id": "land", "at": 0.2}, {"id": "valley", "at": 0.4, "len": 30.0}, {"id": "bellow", "at": 6.0}],
+      "lines": [
+        {"id": "r05", "who": "hero", "text": "Whoa.", "pre": 1.4, "speed": 0.85},
+        {"id": "r06", "who": "hero", "text": "Sixty-six million years ago. The very end of the age of dinosaurs. This is Hell Creek. One day, it will be Montana.", "pre": 1.2},
+        {"id": "r07", "who": "hero", "text": "That giant flying thing is Quetzalcoatlus. Its wings were almost as long as a school bus.", "pre": 1.2, "sfx": [{"id": "wings", "at": -0.6}, {"id": "screech", "at": 3.2}]}
+      ]
+    },
+    {
+      "id": "s04_spike", "name": "Spike", "mood": "cute", "intro": 0.8, "outro": 0.8,
+      "sfx": [{"id": "valley", "at": 0.0, "len": 26.0}],
+      "lines": [
+        {"id": "r08", "who": "hero", "text": "And this little guy is a baby Triceratops. Hi, buddy! Want a fern?", "pre": 0.6, "sfx": [{"id": "sniff", "at": -0.5}, {"id": "chomp", "at": 4.6}]},
+        {"id": "r09", "who": "hero", "text": "He likes me! Okay. I'm calling you... Spike.", "pre": 1.0, "sfx": [{"id": "squeak", "at": -0.6}]},
+        {"id": "r10", "who": "hero", "text": "And that... must be Spike's mom. Hi, ma'am. I was just leaving.", "pre": 2.6, "sfx": [{"id": "stomp", "at": -2.4}, {"id": "stomp", "at": -1.6}, {"id": "snort_big", "at": -0.6}]}
+      ]
+    },
+    {
+      "id": "s05_raptors", "name": "Raptors", "mood": "chase", "intro": 0.6, "outro": 1.0,
+      "sfx": [{"id": "jungle", "at": 0.0, "len": 30.0}],
+      "lines": [
+        {"id": "r11", "who": "hero", "text": "I was feeling pretty good. Then the ferns started... moving.", "pre": 0.4, "sfx": [{"id": "rustle", "at": 2.4}]},
+        {"id": "r12", "who": "hero", "text": "Raptors. And yes, they had feathers. Big, angry, chicken feathers.", "pre": 1.4, "sfx": [{"id": "hiss", "at": -0.6}, {"id": "chirp", "at": 2.0}]},
+        {"id": "r13", "who": "hero", "text": "RUN!", "pre": 0.4, "sfx": [{"id": "run", "at": 0.3, "len": 5.4}, {"id": "screech_small", "at": 1.2}, {"id": "whoosh", "at": 2.6}, {"id": "screech_small", "at": 3.6}, {"id": "splash", "at": 6.0}]},
+        {"id": "r14", "who": "hero", "text": "Note to self: raptors don't like swimming. Neither do I.", "pre": 6.6, "sfx": [{"id": "river", "at": -0.4, "len": 6.0}]}
+      ]
+    },
+    {
+      "id": "s06_trex", "name": "Tyrannosaurus rex", "mood": "danger", "intro": 0.8, "outro": 1.2,
+      "sfx": [{"id": "river", "at": 0.0, "len": 6.0}, {"id": "valley", "at": 0.0, "len": 46.0}],
+      "lines": [
+        {"id": "r15", "who": "hero", "text": "Then my water bottle started doing... this.", "pre": 0.4, "sfx": [{"id": "boom", "at": 2.4}, {"id": "boom", "at": 3.4}, {"id": "boom", "at": 4.4}]},
+        {"id": "r16", "who": "hero", "text": "Tyrannosaurus rex. The strongest bite of any land animal. Ever.", "pre": 3.0, "sfx": [{"id": "roar", "at": -2.8}]},
+        {"id": "r17", "who": "hero", "text": "And I was basically... a snack with a hat.", "pre": 0.5, "sfx": [{"id": "run", "at": 2.4, "len": 3.6}, {"id": "boom", "at": 2.8}, {"id": "boom", "at": 3.6}, {"id": "boom", "at": 4.4}, {"id": "thud", "at": 5.6}]},
+        {"id": "r18", "who": "hero", "text": "Please don't smell me. Please don't smell me.", "pre": 3.4, "speed": 1.05, "sfx": [{"id": "heartbeat", "at": -1.0, "len": 6.0}]},
+        {"id": "r19", "who": "hero", "text": "It smelled me.", "pre": 2.4, "sfx": [{"id": "sniff_big", "at": -2.2}, {"id": "snort", "at": -0.6}, {"id": "roar", "at": 1.2}]},
+        {"id": "r20", "who": "hero", "text": "Spike's mom! She came back for me!", "pre": 2.6, "sfx": [{"id": "stomp", "at": -2.4}, {"id": "stomp", "at": -1.8}, {"id": "bellow", "at": -1.4}, {"id": "clash", "at": -0.4}, {"id": "roar", "at": 2.2}, {"id": "clash", "at": 3.0}, {"id": "boom", "at": 4.4}]}
+      ]
+    },
+    {
+      "id": "s07_sunset", "name": "Sunset and the asteroid", "mood": "bittersweet", "intro": 1.2, "outro": 2.6,
+      "sfx": [{"id": "dusk", "at": 0.0, "len": 34.0}],
+      "lines": [
+        {"id": "r21", "who": "hero", "text": "By sunset, everything was calm again. Spike even walked me to the top of the hill.", "pre": 0.6, "sfx": [{"id": "squeak", "at": 4.6}]},
+        {"id": "r22", "who": "hero", "text": "And then I saw it. A tiny bright light in the sky... getting bigger.", "pre": 1.6, "sfx": [{"id": "rumble", "at": 1.6, "len": 8.0}]},
+        {"id": "r23", "who": "hero", "text": "Wait. Sixty-six million years ago... that's the asteroid.", "pre": 0.8},
+        {"id": "r24", "who": "hero", "text": "Spike... I have to go.", "pre": 1.4, "speed": 0.92, "sfx": [{"id": "glow", "at": 1.6}, {"id": "portal", "at": 2.6}]}
+      ]
+    },
+    {
+      "id": "s08_return", "name": "Back in the museum", "mood": "ending", "intro": 1.6, "outro": 3.0,
+      "sfx": [{"id": "museum", "at": 0.0, "len": 22.0}, {"id": "land", "at": 0.3}],
+      "lines": [
+        {"id": "r25", "who": "hero", "text": "Back in the museum, everything looked exactly the same.", "pre": 0.6},
+        {"id": "r26", "who": "hero", "text": "Then a little bird landed on the window. And I smiled. Because birds... are the dinosaurs that survived.", "pre": 1.4, "sfx": [{"id": "tweet", "at": -1.0}, {"id": "tap", "at": 1.0}]},
+        {"id": "r27", "who": "hero", "text": "Next time... I'm reading the sign.", "pre": 1.2, "sfx": [{"id": "chime", "at": 2.6}]}
+      ]
+    }
+  ]
+}

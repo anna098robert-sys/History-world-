@@ -1,0 +1,609 @@
+{
+ "fps": 30,
+ "durationSec": 139.702,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook \u2014 the eye in the ferns",
+   "mood": "suspense",
+   "start": 0.0,
+   "end": 9.715,
+   "lines": [
+    {
+     "id": "r01",
+     "who": "hero",
+     "text": "Okay. Don't move. Don't breathe. Don't even blink.",
+     "start": 1.6,
+     "end": 3.899
+    },
+    {
+     "id": "r02",
+     "who": "hero",
+     "text": "This... is the worst field trip ever.",
+     "start": 7.099,
+     "end": 8.715
+    }
+   ]
+  },
+  {
+   "id": "s02_museum",
+   "name": "One hour earlier",
+   "mood": "museum",
+   "start": 9.715,
+   "end": 22.541,
+   "lines": [
+    {
+     "id": "r03",
+     "who": "hero",
+     "text": "One hour ago, I was at the natural history museum, looking at a real T. rex tooth.",
+     "start": 11.115,
+     "end": 16.275
+    },
+    {
+     "id": "r04",
+     "who": "hero",
+     "text": "The sign said: do not touch. So obviously... I touched it.",
+     "start": 16.875,
+     "end": 20.141
+    }
+   ]
+  },
+  {
+   "id": "s03_arrival",
+   "name": "Sixty-six million years ago",
+   "mood": "wonder",
+   "start": 22.541,
+   "end": 40.796,
+   "lines": [
+    {
+     "id": "r05",
+     "who": "hero",
+     "text": "Whoa.",
+     "start": 25.541,
+     "end": 26.125
+    },
+    {
+     "id": "r06",
+     "who": "hero",
+     "text": "Sixty-six million years ago. The very end of the age of dinosaurs. This is Hell Creek. One day, it will be Montana.",
+     "start": 27.325,
+     "end": 33.849
+    },
+    {
+     "id": "r07",
+     "who": "hero",
+     "text": "That giant flying thing is Quetzalcoatlus. Its wings were almost as long as a school bus.",
+     "start": 35.049,
+     "end": 39.996
+    }
+   ]
+  },
+  {
+   "id": "s04_spike",
+   "name": "Spike",
+   "mood": "cute",
+   "start": 40.796,
+   "end": 55.179,
+   "lines": [
+    {
+     "id": "r08",
+     "who": "hero",
+     "text": "And this little guy is a baby Triceratops. Hi, buddy! Want a fern?",
+     "start": 42.196,
+     "end": 45.811
+    },
+    {
+     "id": "r09",
+     "who": "hero",
+     "text": "He likes me! Okay. I'm calling you... Spike.",
+     "start": 46.811,
+     "end": 48.938
+    },
+    {
+     "id": "r10",
+     "who": "hero",
+     "text": "And that... must be Spike's mom. Hi, ma'am. I was just leaving.",
+     "start": 51.538,
+     "end": 54.379
+    }
+   ]
+  },
+  {
+   "id": "s05_raptors",
+   "name": "Raptors",
+   "mood": "chase",
+   "start": 55.179,
+   "end": 74.754,
+   "lines": [
+    {
+     "id": "r11",
+     "who": "hero",
+     "text": "I was feeling pretty good. Then the ferns started... moving.",
+     "start": 56.179,
+     "end": 58.89
+    },
+    {
+     "id": "r12",
+     "who": "hero",
+     "text": "Raptors. And yes, they had feathers. Big, angry, chicken feathers.",
+     "start": 60.29,
+     "end": 63.43
+    },
+    {
+     "id": "r13",
+     "who": "hero",
+     "text": "RUN!",
+     "start": 63.83,
+     "end": 64.321
+    },
+    {
+     "id": "r14",
+     "who": "hero",
+     "text": "Note to self: raptors don't like swimming. Neither do I.",
+     "start": 70.921,
+     "end": 73.754
+    }
+   ]
+  },
+  {
+   "id": "s06_trex",
+   "name": "Tyrannosaurus rex",
+   "mood": "danger",
+   "start": 74.754,
+   "end": 101.068,
+   "lines": [
+    {
+     "id": "r15",
+     "who": "hero",
+     "text": "Then my water bottle started doing... this.",
+     "start": 75.954,
+     "end": 78.151
+    },
+    {
+     "id": "r16",
+     "who": "hero",
+     "text": "Tyrannosaurus rex. The strongest bite of any land animal. Ever.",
+     "start": 81.151,
+     "end": 84.564
+    },
+    {
+     "id": "r17",
+     "who": "hero",
+     "text": "And I was basically... a snack with a hat.",
+     "start": 85.064,
+     "end": 87.013
+    },
+    {
+     "id": "r18",
+     "who": "hero",
+     "text": "Please don't smell me. Please don't smell me.",
+     "start": 90.413,
+     "end": 92.347
+    },
+    {
+     "id": "r19",
+     "who": "hero",
+     "text": "It smelled me.",
+     "start": 94.747,
+     "end": 95.571
+    },
+    {
+     "id": "r20",
+     "who": "hero",
+     "text": "Spike's mom! She came back for me!",
+     "start": 98.171,
+     "end": 99.868
+    }
+   ]
+  },
+  {
+   "id": "s07_sunset",
+   "name": "Sunset and the asteroid",
+   "mood": "bittersweet",
+   "start": 101.068,
+   "end": 120.934,
+   "lines": [
+    {
+     "id": "r21",
+     "who": "hero",
+     "text": "By sunset, everything was calm again. Spike even walked me to the top of the hill.",
+     "start": 102.868,
+     "end": 107.292
+    },
+    {
+     "id": "r22",
+     "who": "hero",
+     "text": "And then I saw it. A tiny bright light in the sky... getting bigger.",
+     "start": 108.892,
+     "end": 112.16
+    },
+    {
+     "id": "r23",
+     "who": "hero",
+     "text": "Wait. Sixty-six million years ago... that's the asteroid.",
+     "start": 112.96,
+     "end": 115.773
+    },
+    {
+     "id": "r24",
+     "who": "hero",
+     "text": "Spike... I have to go.",
+     "start": 117.173,
+     "end": 118.334
+    }
+   ]
+  },
+  {
+   "id": "s08_return",
+   "name": "Back in the museum",
+   "mood": "ending",
+   "start": 120.934,
+   "end": 139.702,
+   "lines": [
+    {
+     "id": "r25",
+     "who": "hero",
+     "text": "Back in the museum, everything looked exactly the same.",
+     "start": 123.134,
+     "end": 126.232
+    },
+    {
+     "id": "r26",
+     "who": "hero",
+     "text": "Then a little bird landed on the window. And I smiled. Because birds... are the dinosaurs that survived.",
+     "start": 127.632,
+     "end": 133.549
+    },
+    {
+     "id": "r27",
+     "who": "hero",
+     "text": "Next time... I'm reading the sign.",
+     "start": 134.749,
+     "end": 136.702
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "jungle",
+   "at": 0.0,
+   "vol": 0.4,
+   "len": 9.715
+  },
+  {
+   "id": "breath",
+   "at": 0.6,
+   "vol": 0.5
+  },
+  {
+   "id": "heartbeat",
+   "at": 0.8,
+   "vol": 0.55,
+   "len": 4.0
+  },
+  {
+   "id": "snort",
+   "at": 4.299,
+   "vol": 0.7
+  },
+  {
+   "id": "whoosh",
+   "at": 4.599,
+   "vol": 0.5
+  },
+  {
+   "id": "catch",
+   "at": 5.499,
+   "vol": 0.45
+  },
+  {
+   "id": "roar",
+   "at": 9.499,
+   "vol": 0.85
+  },
+  {
+   "id": "rewind",
+   "at": 9.715,
+   "vol": 0.5
+  },
+  {
+   "id": "museum",
+   "at": 10.215,
+   "vol": 0.25,
+   "len": 12.326
+  },
+  {
+   "id": "glow",
+   "at": 19.875,
+   "vol": 0.45
+  },
+  {
+   "id": "portal",
+   "at": 20.675,
+   "vol": 0.7
+  },
+  {
+   "id": "land",
+   "at": 22.741,
+   "vol": 0.6
+  },
+  {
+   "id": "valley",
+   "at": 22.941,
+   "vol": 0.35,
+   "len": 17.855
+  },
+  {
+   "id": "bellow",
+   "at": 28.541,
+   "vol": 0.6
+  },
+  {
+   "id": "wings",
+   "at": 34.449,
+   "vol": 0.55
+  },
+  {
+   "id": "screech",
+   "at": 38.249,
+   "vol": 0.5
+  },
+  {
+   "id": "valley",
+   "at": 40.796,
+   "vol": 0.35,
+   "len": 14.383
+  },
+  {
+   "id": "sniff",
+   "at": 41.696,
+   "vol": 0.5
+  },
+  {
+   "id": "squeak",
+   "at": 46.211,
+   "vol": 0.5
+  },
+  {
+   "id": "chomp",
+   "at": 46.796,
+   "vol": 0.5
+  },
+  {
+   "id": "stomp",
+   "at": 49.138,
+   "vol": 0.75
+  },
+  {
+   "id": "stomp",
+   "at": 49.938,
+   "vol": 0.75
+  },
+  {
+   "id": "snort_big",
+   "at": 50.938,
+   "vol": 0.7
+  },
+  {
+   "id": "jungle",
+   "at": 55.179,
+   "vol": 0.4,
+   "len": 19.575
+  },
+  {
+   "id": "rustle",
+   "at": 58.579,
+   "vol": 0.6
+  },
+  {
+   "id": "hiss",
+   "at": 59.69,
+   "vol": 0.55
+  },
+  {
+   "id": "chirp",
+   "at": 62.29,
+   "vol": 0.5
+  },
+  {
+   "id": "run",
+   "at": 64.13,
+   "vol": 0.5,
+   "len": 5.4
+  },
+  {
+   "id": "screech_small",
+   "at": 65.03,
+   "vol": 0.5
+  },
+  {
+   "id": "whoosh",
+   "at": 66.43,
+   "vol": 0.5
+  },
+  {
+   "id": "screech_small",
+   "at": 67.43,
+   "vol": 0.5
+  },
+  {
+   "id": "splash",
+   "at": 69.83,
+   "vol": 0.7
+  },
+  {
+   "id": "river",
+   "at": 70.521,
+   "vol": 0.4,
+   "len": 6.0
+  },
+  {
+   "id": "river",
+   "at": 74.754,
+   "vol": 0.4,
+   "len": 6.0
+  },
+  {
+   "id": "valley",
+   "at": 74.754,
+   "vol": 0.35,
+   "len": 26.314
+  },
+  {
+   "id": "roar",
+   "at": 78.351,
+   "vol": 0.85
+  },
+  {
+   "id": "boom",
+   "at": 78.354,
+   "vol": 0.8
+  },
+  {
+   "id": "boom",
+   "at": 79.354,
+   "vol": 0.8
+  },
+  {
+   "id": "boom",
+   "at": 80.354,
+   "vol": 0.8
+  },
+  {
+   "id": "run",
+   "at": 87.464,
+   "vol": 0.5,
+   "len": 3.6
+  },
+  {
+   "id": "boom",
+   "at": 87.864,
+   "vol": 0.8
+  },
+  {
+   "id": "boom",
+   "at": 88.664,
+   "vol": 0.8
+  },
+  {
+   "id": "heartbeat",
+   "at": 89.413,
+   "vol": 0.55,
+   "len": 6.0
+  },
+  {
+   "id": "boom",
+   "at": 89.464,
+   "vol": 0.8
+  },
+  {
+   "id": "thud",
+   "at": 90.664,
+   "vol": 0.7
+  },
+  {
+   "id": "sniff_big",
+   "at": 92.547,
+   "vol": 0.65
+  },
+  {
+   "id": "snort",
+   "at": 94.147,
+   "vol": 0.7
+  },
+  {
+   "id": "stomp",
+   "at": 95.771,
+   "vol": 0.75
+  },
+  {
+   "id": "roar",
+   "at": 95.947,
+   "vol": 0.85
+  },
+  {
+   "id": "stomp",
+   "at": 96.371,
+   "vol": 0.75
+  },
+  {
+   "id": "bellow",
+   "at": 96.771,
+   "vol": 0.6
+  },
+  {
+   "id": "clash",
+   "at": 97.771,
+   "vol": 0.8
+  },
+  {
+   "id": "roar",
+   "at": 100.371,
+   "vol": 0.85
+  },
+  {
+   "id": "dusk",
+   "at": 101.068,
+   "vol": 0.35,
+   "len": 19.866
+  },
+  {
+   "id": "clash",
+   "at": 101.171,
+   "vol": 0.8
+  },
+  {
+   "id": "boom",
+   "at": 102.571,
+   "vol": 0.8
+  },
+  {
+   "id": "squeak",
+   "at": 107.468,
+   "vol": 0.5
+  },
+  {
+   "id": "rumble",
+   "at": 110.492,
+   "vol": 0.5,
+   "len": 8.0
+  },
+  {
+   "id": "glow",
+   "at": 118.773,
+   "vol": 0.45
+  },
+  {
+   "id": "portal",
+   "at": 119.773,
+   "vol": 0.7
+  },
+  {
+   "id": "museum",
+   "at": 120.934,
+   "vol": 0.25,
+   "len": 18.768
+  },
+  {
+   "id": "land",
+   "at": 121.234,
+   "vol": 0.6
+  },
+  {
+   "id": "tweet",
+   "at": 126.632,
+   "vol": 0.5
+  },
+  {
+   "id": "tap",
+   "at": 128.632,
+   "vol": 0.5
+  },
+  {
+   "id": "chime",
+   "at": 137.349,
+   "vol": 0.45
+  }
+ ]
+}
