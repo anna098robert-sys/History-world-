@@ -1,0 +1,130 @@
+{
+  "title": "What If You Were Home Alone With Your Crush?!",
+  "scenes": [
+    {
+      "id": "s01_hook", "name": "Hook — kitchen on fire", "mood": "chaos", "intro": 0.4, "outro": 1.0,
+      "sfx": [{"id": "alarm", "at": 0.0, "len": 5.2}, {"id": "boil", "at": 0.0, "len": 6.0}, {"id": "extinguisher", "at": 0.5}],
+      "lines": [
+        {"id": "h01", "who": "noah", "text": "My crush has been in my house for forty-seven minutes. I've already almost burned it down.", "pre": 1.3},
+        {"id": "h02", "who": "emma", "text": "Noah! It's a toaster!", "pre": 0.3, "sfx": [{"id": "giggle", "at": 0.9}]},
+        {"id": "h03", "who": "noah", "text": "Okay. Let me explain.", "pre": 0.4, "sfx": [{"id": "scratch", "at": 1.5}, {"id": "rewind", "at": 2.2}]}
+      ]
+    },
+    {
+      "id": "s02_setup", "name": "The setup", "mood": "panic", "intro": 1.0, "outro": 0.8,
+      "sfx": [{"id": "school", "at": 0.0, "len": 9.0}, {"id": "buzz", "at": 0.6}],
+      "lines": [
+        {"id": "a01", "who": "noah", "text": "Meet Emma. The girl I've liked since eighth grade. Four years. Zero conversations longer than: can I borrow a pen?", "pre": 2.6, "sfx": [{"id": "ghost", "at": -1.0}]},
+        {"id": "a02", "who": "noah", "text": "And now she's coming to my house. Alone. Tonight.", "pre": 0.4, "sfx": [{"id": "hit", "at": 2.6}]},
+        {"id": "a03", "who": "noah", "text": "Hey, Emma. Welcome to my... house.", "pre": 5.2, "sfx": [{"id": "whoosh", "at": -5.0}, {"id": "closet", "at": -4.2}, {"id": "spray", "at": -2.6}, {"id": "cough", "at": -1.6}]},
+        {"id": "a04", "who": "noah", "text": "Why did I say it like a vampire?", "pre": 0.6, "sfx": [{"id": "doorbell", "at": 2.2}, {"id": "hit", "at": 2.8}]}
+      ]
+    },
+    {
+      "id": "s03_arrive", "name": "The awkward start", "mood": "awkward", "intro": 0.8, "outro": 0.6,
+      "sfx": [{"id": "rain", "at": 0.0, "len": 40.0}],
+      "lines": [
+        {"id": "b01", "who": "emma", "text": "Hi! I brought pizza. I figured science works better with cheese.", "pre": 0.6, "sfx": [{"id": "door", "at": -0.8}]},
+        {"id": "b02", "who": "noah", "text": "Yes. Cheese. Science. Great. Come in. Inside. Into the house.", "pre": 0.3},
+        {"id": "b03", "who": "noah", "text": "Smooth. Incredibly smooth.", "pre": 0.4},
+        {"id": "b04", "who": "emma", "text": "Is that you... in a dinosaur costume?", "pre": 1.4, "sfx": [{"id": "roar", "at": 1.6}]},
+        {"id": "b05", "who": "noah", "text": "It was a phase.", "pre": 0.3},
+        {"id": "b06", "who": "emma", "text": "Was?", "pre": 0.4},
+        {"id": "b07", "who": "noah", "text": "...Mostly was.", "pre": 0.6},
+        {"id": "b08", "who": "noah", "text": "Fun fact: silence is ten times louder when your crush is in the room.", "pre": 3.0, "sfx": [{"id": "tick", "at": -2.8, "len": 3.0}, {"id": "gulp", "at": -1.0}]},
+        {"id": "b09", "who": "emma", "text": "So... do you always smell like a whole cologne store?", "pre": 0.6},
+        {"id": "b10", "who": "noah", "text": "It's a new scent. It's called... Panic.", "pre": 0.4, "sfx": [{"id": "laugh_hit", "at": 2.4}]}
+      ]
+    },
+    {
+      "id": "s04_cook", "name": "The cooking disaster", "mood": "chaos", "intro": 0.6, "outro": 0.6,
+      "sfx": [{"id": "kitchen", "at": 0.0, "len": 34.0}],
+      "lines": [
+        {"id": "c01", "who": "noah", "text": "Pizza's good, but I'll make us real dinner. Pasta. I'm basically a chef.", "pre": 0.2},
+        {"id": "c02", "who": "emma", "text": "You can cook?", "pre": 0.3},
+        {"id": "c03", "who": "noah", "text": "I could not cook.", "pre": 0.5, "sfx": [{"id": "snap", "at": 1.3}, {"id": "boil", "at": 2.0, "len": 3.5}, {"id": "alarm", "at": 3.4, "len": 2.0}, {"id": "extinguisher", "at": 4.6}]},
+        {"id": "c04", "who": "emma", "text": "You said you could cook!", "pre": 5.4},
+        {"id": "c05", "who": "noah", "text": "I said I could try to cook!", "pre": 0.2},
+        {"id": "c06", "who": "emma", "text": "You know you're kind of cute when you're a disaster?", "pre": 4.4, "sfx": [{"id": "heartbeat", "at": -3.4, "len": 1.4}, {"id": "flour", "at": -1.8}, {"id": "flour", "at": -1.1}]},
+        {"id": "c07", "who": "noah", "text": "Did... did she just call me cute? Somebody rewind that.", "pre": 0.6, "sfx": [{"id": "sparkle", "at": 0.0}]}
+      ]
+    },
+    {
+      "id": "s05_volcano", "name": "The volcano and the jealousy", "mood": "sad_comic", "intro": 0.8, "outro": 0.6,
+      "sfx": [{"id": "rain", "at": 0.0, "len": 34.0}],
+      "lines": [
+        {"id": "d01", "who": "noah", "text": "Saturday. A heart. He has no idea. Great. She has a boyfriend. Of course she does.", "pre": 2.4, "sfx": [{"id": "buzz", "at": -2.2}, {"id": "sad", "at": -0.6}]},
+        {"id": "d02", "who": "emma", "text": "Noah... that's a lot of vinegar.", "pre": 1.6, "sfx": [{"id": "pour", "at": -1.4}]},
+        {"id": "d03", "who": "noah", "text": "Yeah. It's fine. Everything's fine.", "pre": 0.3, "sfx": [{"id": "eruption", "at": 2.4}]},
+        {"id": "d04", "who": "emma", "text": "Okay. What's wrong? You've been weird for five minutes.", "pre": 3.6, "sfx": [{"id": "drip", "at": -1.0}, {"id": "crickets", "at": -0.9}]},
+        {"id": "d05", "who": "noah", "text": "Nothing! I'm just... thinking about... geology.", "pre": 0.3},
+        {"id": "d06", "who": "emma", "text": "Geology.", "pre": 0.5},
+        {"id": "d07", "who": "noah", "text": "I'm a terrible liar. And now I'm a terrible liar covered in fake lava.", "pre": 0.5}
+      ]
+    },
+    {
+      "id": "s06_storm", "name": "The storm", "mood": "cozy", "intro": 0.6, "outro": 0.8,
+      "sfx": [{"id": "rain_heavy", "at": 0.0, "len": 30.0}, {"id": "thunder", "at": 0.3}, {"id": "powerdown", "at": 0.5}],
+      "lines": [
+        {"id": "e01", "who": "emma", "text": "Okay, full honesty? I'm really scared of thunder.", "pre": 1.0},
+        {"id": "e02", "who": "noah", "text": "She's holding my arm. Stay calm. Don't move. Don't breathe. Be a statue.", "pre": 0.5, "sfx": [{"id": "heartbeat", "at": 0.2, "len": 3.0}]},
+        {"id": "e03", "who": "emma", "text": "Where did you learn this?", "pre": 4.6, "sfx": [{"id": "whoosh", "at": -4.2}, {"id": "fairy", "at": -3.0}, {"id": "sparkle", "at": -1.4}]},
+        {"id": "e04", "who": "noah", "text": "I saw it in a video once. Stars help. Supposedly.", "pre": 0.3},
+        {"id": "e05", "who": "emma", "text": "...They do.", "pre": 0.7}
+      ]
+    },
+    {
+      "id": "s07_truth", "name": "Truth or truth", "mood": "tender", "intro": 1.0, "outro": 0.6,
+      "sfx": [{"id": "rain", "at": 0.0, "len": 36.0}],
+      "lines": [
+        {"id": "f01", "who": "emma", "text": "Let's play a game. Truth or truth.", "pre": 0.2},
+        {"id": "f02", "who": "noah", "text": "That's not a game. That's an interrogation.", "pre": 0.3},
+        {"id": "f03", "who": "emma", "text": "Exactly. Why are you always so quiet around me at school?", "pre": 0.3},
+        {"id": "f04", "who": "noah", "text": "Because when you're around, my brain does a factory reset.", "pre": 1.0},
+        {"id": "f05", "who": "emma", "text": "My turn. Is there someone you like?", "pre": 0.8, "sfx": [{"id": "heartbeat", "at": 1.0, "len": 3.0}]},
+        {"id": "f06", "who": "noah", "text": "This is it. Option one: tell the truth. Option two: move to another country.", "pre": 0.8, "sfx": [{"id": "freeze", "at": -0.5}]},
+        {"id": "f07", "who": "noah", "text": "Maybe. But she's... taken. I think.", "pre": 0.6, "sfx": [{"id": "unfreeze", "at": -0.3}]},
+        {"id": "f08", "who": "emma", "text": "Taken? Who told you that?", "pre": 0.5}
+      ]
+    },
+    {
+      "id": "s08_twist", "name": "The twist and the confession", "mood": "twist", "intro": 0.4, "outro": 0.8,
+      "sfx": [{"id": "rain", "at": 0.0, "len": 54.0}],
+      "lines": [
+        {"id": "g01", "who": "noah", "text": "I saw your phone. Can't wait for Saturday, he has no idea. So... congrats on your boyfriend.", "pre": 0.2},
+        {"id": "g02", "who": "emma", "text": "Noah. Saturday is your birthday. Your mom and I are planning your surprise party.", "pre": 2.4, "sfx": [{"id": "tada", "at": -0.6}]},
+        {"id": "g03", "who": "noah", "text": "So the he-has-no-idea guy... was me. I was jealous... of myself.", "pre": 0.6, "sfx": [{"id": "boing", "at": 1.0}]},
+        {"id": "g04", "who": "emma", "text": "Can I tell you a secret? I asked your mom if we could do the project here. I didn't need help with volcanoes.", "pre": 1.4},
+        {"id": "g05", "who": "noah", "text": "Then... why?", "pre": 0.5},
+        {"id": "g06", "who": "emma", "text": "Because I wanted one evening where you'd actually talk to me.", "pre": 0.8, "sfx": [{"id": "heartbeat", "at": 0.6, "len": 3.0}]},
+        {"id": "g07", "who": "noah", "text": "Emma. I've liked you since eighth grade.", "pre": 1.0},
+        {"id": "g08", "who": "emma", "text": "Since the dinosaur phase?", "pre": 0.6},
+        {"id": "g09", "who": "noah", "text": "The dinosaur phase is ongoing.", "pre": 0.4},
+        {"id": "g10", "who": "mom", "text": "Hi kids! How's the volcano going?", "pre": 4.2, "sfx": [{"id": "powerup", "at": -1.6}, {"id": "tv", "at": -1.4}, {"id": "ringtone", "at": -1.2}, {"id": "crash", "at": 0.6}]},
+        {"id": "g11", "who": "emma", "text": "Going great, Mrs. Parker!", "pre": 1.0},
+        {"id": "g12", "who": "noah", "text": "Worst timing in human history.", "pre": 0.4}
+      ]
+    },
+    {
+      "id": "s09_porch", "name": "Happy ending", "mood": "warm", "intro": 1.4, "outro": 0.6,
+      "sfx": [{"id": "night", "at": 0.0, "len": 30.0}],
+      "lines": [
+        {"id": "p01", "who": "emma", "text": "Thanks for tonight. Best science project ever.", "pre": 0.2},
+        {"id": "p02", "who": "noah", "text": "We never finished the volcano.", "pre": 0.3},
+        {"id": "p03", "who": "emma", "text": "Then I guess I'll have to come back.", "pre": 0.4, "sfx": [{"id": "kiss", "at": 2.4}, {"id": "heartbeat", "at": 2.5, "len": 2.0}]},
+        {"id": "p04", "who": "emma", "text": "And act surprised on Saturday!", "pre": 2.6, "sfx": [{"id": "steps", "at": -2.0}]},
+        {"id": "p05", "who": "noah", "text": "I almost burned down my kitchen, got attacked by a volcano, got jealous of myself, and fell out of a blanket fort.", "pre": 1.0},
+        {"id": "p06", "who": "noah", "text": "Best night of my life.", "pre": 0.5, "sfx": [{"id": "sparkle", "at": 0.3}]}
+      ]
+    },
+    {
+      "id": "s10_outro", "name": "Outro", "mood": "outro", "intro": 0.4, "outro": 3.6,
+      "sfx": [{"id": "night", "at": 0.0, "len": 8.0}],
+      "lines": [
+        {"id": "o01", "who": "noah", "text": "So... what would you do if you were home alone with your crush? Tell me in the comments.", "pre": 0.2},
+        {"id": "o02", "who": "noah", "text": "And be honest: would you also set the toaster on fire?", "pre": 0.4},
+        {"id": "o03", "who": "noah", "text": "Subscribe to Amorielle, for more stories that make your heart race.", "pre": 0.5, "sfx": [{"id": "chime", "at": 2.8}]}
+      ]
+    }
+  ]
+}

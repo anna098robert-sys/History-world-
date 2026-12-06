@@ -1,0 +1,882 @@
+{
+ "fps": 30,
+ "durationSec": 268.28,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook \u2014 kitchen on fire",
+   "mood": "chaos",
+   "start": 0.0,
+   "end": 10.799,
+   "lines": [
+    {
+     "id": "h01",
+     "who": "noah",
+     "text": "My crush has been in my house for forty-seven minutes. I've already almost burned it down.",
+     "start": 1.7,
+     "end": 6.276
+    },
+    {
+     "id": "h02",
+     "who": "emma",
+     "text": "Noah! It's a toaster!",
+     "start": 6.576,
+     "end": 7.91
+    },
+    {
+     "id": "h03",
+     "who": "noah",
+     "text": "Okay. Let me explain.",
+     "start": 8.31,
+     "end": 9.799
+    }
+   ]
+  },
+  {
+   "id": "s02_setup",
+   "name": "The setup",
+   "mood": "panic",
+   "start": 10.799,
+   "end": 34.134,
+   "lines": [
+    {
+     "id": "a01",
+     "who": "noah",
+     "text": "Meet Emma. The girl I've liked since eighth grade. Four years. Zero conversations longer than: can I borrow a pen?",
+     "start": 14.399,
+     "end": 20.532
+    },
+    {
+     "id": "a02",
+     "who": "noah",
+     "text": "And now she's coming to my house. Alone. Tonight.",
+     "start": 20.932,
+     "end": 23.697
+    },
+    {
+     "id": "a03",
+     "who": "noah",
+     "text": "Hey, Emma. Welcome to my... house.",
+     "start": 28.897,
+     "end": 30.878
+    },
+    {
+     "id": "a04",
+     "who": "noah",
+     "text": "Why did I say it like a vampire?",
+     "start": 31.478,
+     "end": 33.334
+    }
+   ]
+  },
+  {
+   "id": "s03_arrive",
+   "name": "The awkward start",
+   "mood": "awkward",
+   "start": 34.134,
+   "end": 69.057,
+   "lines": [
+    {
+     "id": "b01",
+     "who": "emma",
+     "text": "Hi! I brought pizza. I figured science works better with cheese.",
+     "start": 35.534,
+     "end": 39.556
+    },
+    {
+     "id": "b02",
+     "who": "noah",
+     "text": "Yes. Cheese. Science. Great. Come in. Inside. Into the house.",
+     "start": 39.856,
+     "end": 43.318
+    },
+    {
+     "id": "b03",
+     "who": "noah",
+     "text": "Smooth. Incredibly smooth.",
+     "start": 43.718,
+     "end": 45.808
+    },
+    {
+     "id": "b04",
+     "who": "emma",
+     "text": "Is that you... in a dinosaur costume?",
+     "start": 47.208,
+     "end": 49.835
+    },
+    {
+     "id": "b05",
+     "who": "noah",
+     "text": "It was a phase.",
+     "start": 50.135,
+     "end": 51.725
+    },
+    {
+     "id": "b06",
+     "who": "emma",
+     "text": "Was?",
+     "start": 52.125,
+     "end": 53.034
+    },
+    {
+     "id": "b07",
+     "who": "noah",
+     "text": "...Mostly was.",
+     "start": 53.634,
+     "end": 55.214
+    },
+    {
+     "id": "b08",
+     "who": "noah",
+     "text": "Fun fact: silence is ten times louder when your crush is in the room.",
+     "start": 58.214,
+     "end": 62.101
+    },
+    {
+     "id": "b09",
+     "who": "emma",
+     "text": "So... do you always smell like a whole cologne store?",
+     "start": 62.701,
+     "end": 65.679
+    },
+    {
+     "id": "b10",
+     "who": "noah",
+     "text": "It's a new scent. It's called... Panic.",
+     "start": 66.079,
+     "end": 68.457
+    }
+   ]
+  },
+  {
+   "id": "s04_cook",
+   "name": "The cooking disaster",
+   "mood": "chaos",
+   "start": 69.057,
+   "end": 98.446,
+   "lines": [
+    {
+     "id": "c01",
+     "who": "noah",
+     "text": "Pizza's good, but I'll make us real dinner. Pasta. I'm basically a chef.",
+     "start": 69.857,
+     "end": 74.237
+    },
+    {
+     "id": "c02",
+     "who": "emma",
+     "text": "You can cook?",
+     "start": 74.537,
+     "end": 75.757
+    },
+    {
+     "id": "c03",
+     "who": "noah",
+     "text": "I could not cook.",
+     "start": 76.257,
+     "end": 77.903
+    },
+    {
+     "id": "c04",
+     "who": "emma",
+     "text": "You said you could cook!",
+     "start": 83.303,
+     "end": 84.839
+    },
+    {
+     "id": "c05",
+     "who": "noah",
+     "text": "I said I could try to cook!",
+     "start": 85.039,
+     "end": 87.06
+    },
+    {
+     "id": "c06",
+     "who": "emma",
+     "text": "You know you're kind of cute when you're a disaster?",
+     "start": 91.46,
+     "end": 94.003
+    },
+    {
+     "id": "c07",
+     "who": "noah",
+     "text": "Did... did she just call me cute? Somebody rewind that.",
+     "start": 94.603,
+     "end": 97.846
+    }
+   ]
+  },
+  {
+   "id": "s05_volcano",
+   "name": "The volcano and the jealousy",
+   "mood": "sad_comic",
+   "start": 98.446,
+   "end": 129.709,
+   "lines": [
+    {
+     "id": "d01",
+     "who": "noah",
+     "text": "Saturday. A heart. He has no idea. Great. She has a boyfriend. Of course she does.",
+     "start": 101.646,
+     "end": 106.127
+    },
+    {
+     "id": "d02",
+     "who": "emma",
+     "text": "Noah... that's a lot of vinegar.",
+     "start": 107.727,
+     "end": 109.752
+    },
+    {
+     "id": "d03",
+     "who": "noah",
+     "text": "Yeah. It's fine. Everything's fine.",
+     "start": 110.052,
+     "end": 112.363
+    },
+    {
+     "id": "d04",
+     "who": "emma",
+     "text": "Okay. What's wrong? You've been weird for five minutes.",
+     "start": 115.963,
+     "end": 119.254
+    },
+    {
+     "id": "d05",
+     "who": "noah",
+     "text": "Nothing! I'm just... thinking about... geology.",
+     "start": 119.554,
+     "end": 122.474
+    },
+    {
+     "id": "d06",
+     "who": "emma",
+     "text": "Geology.",
+     "start": 122.974,
+     "end": 124.115
+    },
+    {
+     "id": "d07",
+     "who": "noah",
+     "text": "I'm a terrible liar. And now I'm a terrible liar covered in fake lava.",
+     "start": 124.615,
+     "end": 129.109
+    }
+   ]
+  },
+  {
+   "id": "s06_storm",
+   "name": "The storm",
+   "mood": "cozy",
+   "start": 129.709,
+   "end": 149.356,
+   "lines": [
+    {
+     "id": "e01",
+     "who": "emma",
+     "text": "Okay, full honesty? I'm really scared of thunder.",
+     "start": 131.309,
+     "end": 134.058
+    },
+    {
+     "id": "e02",
+     "who": "noah",
+     "text": "She's holding my arm. Stay calm. Don't move. Don't breathe. Be a statue.",
+     "start": 134.558,
+     "end": 138.198
+    },
+    {
+     "id": "e03",
+     "who": "emma",
+     "text": "Where did you learn this?",
+     "start": 142.798,
+     "end": 143.852
+    },
+    {
+     "id": "e04",
+     "who": "noah",
+     "text": "I saw it in a video once. Stars help. Supposedly.",
+     "start": 144.152,
+     "end": 147.139
+    },
+    {
+     "id": "e05",
+     "who": "emma",
+     "text": "...They do.",
+     "start": 147.839,
+     "end": 148.556
+    }
+   ]
+  },
+  {
+   "id": "s07_truth",
+   "name": "Truth or truth",
+   "mood": "tender",
+   "start": 149.356,
+   "end": 177.964,
+   "lines": [
+    {
+     "id": "f01",
+     "who": "emma",
+     "text": "Let's play a game. Truth or truth.",
+     "start": 150.556,
+     "end": 152.97
+    },
+    {
+     "id": "f02",
+     "who": "noah",
+     "text": "That's not a game. That's an interrogation.",
+     "start": 153.27,
+     "end": 155.883
+    },
+    {
+     "id": "f03",
+     "who": "emma",
+     "text": "Exactly. Why are you always so quiet around me at school?",
+     "start": 156.183,
+     "end": 159.612
+    },
+    {
+     "id": "f04",
+     "who": "noah",
+     "text": "Because when you're around, my brain does a factory reset.",
+     "start": 160.612,
+     "end": 163.773
+    },
+    {
+     "id": "f05",
+     "who": "emma",
+     "text": "My turn. Is there someone you like?",
+     "start": 164.573,
+     "end": 166.728
+    },
+    {
+     "id": "f06",
+     "who": "noah",
+     "text": "This is it. Option one: tell the truth. Option two: move to another country.",
+     "start": 167.528,
+     "end": 172.106
+    },
+    {
+     "id": "f07",
+     "who": "noah",
+     "text": "Maybe. But she's... taken. I think.",
+     "start": 172.706,
+     "end": 175.045
+    },
+    {
+     "id": "f08",
+     "who": "emma",
+     "text": "Taken? Who told you that?",
+     "start": 175.545,
+     "end": 177.364
+    }
+   ]
+  },
+  {
+   "id": "s08_twist",
+   "name": "The twist and the confession",
+   "mood": "twist",
+   "start": 177.964,
+   "end": 231.062,
+   "lines": [
+    {
+     "id": "g01",
+     "who": "noah",
+     "text": "I saw your phone. Can't wait for Saturday, he has no idea. So... congrats on your boyfriend.",
+     "start": 178.564,
+     "end": 183.715
+    },
+    {
+     "id": "g02",
+     "who": "emma",
+     "text": "Noah. Saturday is your birthday. Your mom and I are planning your surprise party.",
+     "start": 186.115,
+     "end": 191.083
+    },
+    {
+     "id": "g03",
+     "who": "noah",
+     "text": "So the he-has-no-idea guy... was me. I was jealous... of myself.",
+     "start": 191.683,
+     "end": 195.668
+    },
+    {
+     "id": "g04",
+     "who": "emma",
+     "text": "Can I tell you a secret? I asked your mom if we could do the project here. I didn't need help with volcanoes.",
+     "start": 197.068,
+     "end": 203.407
+    },
+    {
+     "id": "g05",
+     "who": "noah",
+     "text": "Then... why?",
+     "start": 203.907,
+     "end": 205.291
+    },
+    {
+     "id": "g06",
+     "who": "emma",
+     "text": "Because I wanted one evening where you'd actually talk to me.",
+     "start": 206.091,
+     "end": 209.517
+    },
+    {
+     "id": "g07",
+     "who": "noah",
+     "text": "Emma. I've liked you since eighth grade.",
+     "start": 210.517,
+     "end": 212.81
+    },
+    {
+     "id": "g08",
+     "who": "emma",
+     "text": "Since the dinosaur phase?",
+     "start": 213.41,
+     "end": 215.238
+    },
+    {
+     "id": "g09",
+     "who": "noah",
+     "text": "The dinosaur phase is ongoing.",
+     "start": 215.638,
+     "end": 218.092
+    },
+    {
+     "id": "g10",
+     "who": "mom",
+     "text": "Hi kids! How's the volcano going?",
+     "start": 222.292,
+     "end": 224.36
+    },
+    {
+     "id": "g11",
+     "who": "emma",
+     "text": "Going great, Mrs. Parker!",
+     "start": 225.36,
+     "end": 227.531
+    },
+    {
+     "id": "g12",
+     "who": "noah",
+     "text": "Worst timing in human history.",
+     "start": 227.931,
+     "end": 230.262
+    }
+   ]
+  },
+  {
+   "id": "s09_porch",
+   "name": "Happy ending",
+   "mood": "warm",
+   "start": 231.062,
+   "end": 253.13,
+   "lines": [
+    {
+     "id": "p01",
+     "who": "emma",
+     "text": "Thanks for tonight. Best science project ever.",
+     "start": 232.662,
+     "end": 235.281
+    },
+    {
+     "id": "p02",
+     "who": "noah",
+     "text": "We never finished the volcano.",
+     "start": 235.581,
+     "end": 237.269
+    },
+    {
+     "id": "p03",
+     "who": "emma",
+     "text": "Then I guess I'll have to come back.",
+     "start": 237.669,
+     "end": 239.391
+    },
+    {
+     "id": "p04",
+     "who": "emma",
+     "text": "And act surprised on Saturday!",
+     "start": 241.991,
+     "end": 243.692
+    },
+    {
+     "id": "p05",
+     "who": "noah",
+     "text": "I almost burned down my kitchen, got attacked by a volcano, got jealous of myself, and fell out of a blanket fort.",
+     "start": 244.692,
+     "end": 250.529
+    },
+    {
+     "id": "p06",
+     "who": "noah",
+     "text": "Best night of my life.",
+     "start": 251.029,
+     "end": 252.53
+    }
+   ]
+  },
+  {
+   "id": "s10_outro",
+   "name": "Outro",
+   "mood": "outro",
+   "start": 253.13,
+   "end": 268.28,
+   "lines": [
+    {
+     "id": "o01",
+     "who": "noah",
+     "text": "So... what would you do if you were home alone with your crush? Tell me in the comments.",
+     "start": 253.73,
+     "end": 257.444
+    },
+    {
+     "id": "o02",
+     "who": "noah",
+     "text": "And be honest: would you also set the toaster on fire?",
+     "start": 257.844,
+     "end": 260.718
+    },
+    {
+     "id": "o03",
+     "who": "noah",
+     "text": "Subscribe to Amorielle, for more stories that make your heart race.",
+     "start": 261.218,
+     "end": 264.68
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "alarm",
+   "at": 0.0,
+   "vol": 0.35,
+   "len": 5.2
+  },
+  {
+   "id": "boil",
+   "at": 0.0,
+   "vol": 0.3,
+   "len": 6.0
+  },
+  {
+   "id": "extinguisher",
+   "at": 0.5,
+   "vol": 0.6
+  },
+  {
+   "id": "scratch",
+   "at": 9.81,
+   "vol": 0.7
+  },
+  {
+   "id": "rewind",
+   "at": 10.51,
+   "vol": 0.55
+  },
+  {
+   "id": "school",
+   "at": 10.799,
+   "vol": 0.3,
+   "len": 9.0
+  },
+  {
+   "id": "buzz",
+   "at": 11.399,
+   "vol": 0.55
+  },
+  {
+   "id": "ghost",
+   "at": 13.399,
+   "vol": 0.5
+  },
+  {
+   "id": "hit",
+   "at": 23.532,
+   "vol": 0.6
+  },
+  {
+   "id": "whoosh",
+   "at": 23.897,
+   "vol": 0.5
+  },
+  {
+   "id": "closet",
+   "at": 24.697,
+   "vol": 0.55
+  },
+  {
+   "id": "spray",
+   "at": 26.297,
+   "vol": 0.5
+  },
+  {
+   "id": "doorbell",
+   "at": 33.678,
+   "vol": 0.65
+  },
+  {
+   "id": "rain",
+   "at": 34.134,
+   "vol": 0.25,
+   "len": 34.923
+  },
+  {
+   "id": "hit",
+   "at": 34.278,
+   "vol": 0.6
+  },
+  {
+   "id": "door",
+   "at": 34.734,
+   "vol": 0.55
+  },
+  {
+   "id": "roar",
+   "at": 48.808,
+   "vol": 0.35
+  },
+  {
+   "id": "tick",
+   "at": 55.414,
+   "vol": 0.45,
+   "len": 3.0
+  },
+  {
+   "id": "gulp",
+   "at": 57.214,
+   "vol": 0.6
+  },
+  {
+   "id": "laugh_hit",
+   "at": 68.479,
+   "vol": 0.4
+  },
+  {
+   "id": "kitchen",
+   "at": 69.057,
+   "vol": 0.25,
+   "len": 29.389
+  },
+  {
+   "id": "snap",
+   "at": 77.557,
+   "vol": 0.5
+  },
+  {
+   "id": "boil",
+   "at": 78.257,
+   "vol": 0.3,
+   "len": 3.5
+  },
+  {
+   "id": "alarm",
+   "at": 79.657,
+   "vol": 0.35,
+   "len": 2.0
+  },
+  {
+   "id": "extinguisher",
+   "at": 80.857,
+   "vol": 0.6
+  },
+  {
+   "id": "heartbeat",
+   "at": 88.06,
+   "vol": 0.55,
+   "len": 1.4
+  },
+  {
+   "id": "flour",
+   "at": 89.66,
+   "vol": 0.45
+  },
+  {
+   "id": "flour",
+   "at": 90.36,
+   "vol": 0.45
+  },
+  {
+   "id": "sparkle",
+   "at": 94.603,
+   "vol": 0.45
+  },
+  {
+   "id": "rain",
+   "at": 98.446,
+   "vol": 0.25,
+   "len": 31.263
+  },
+  {
+   "id": "buzz",
+   "at": 99.446,
+   "vol": 0.55
+  },
+  {
+   "id": "sad",
+   "at": 101.046,
+   "vol": 0.45
+  },
+  {
+   "id": "pour",
+   "at": 106.327,
+   "vol": 0.45
+  },
+  {
+   "id": "eruption",
+   "at": 112.452,
+   "vol": 0.7
+  },
+  {
+   "id": "drip",
+   "at": 114.963,
+   "vol": 0.5
+  },
+  {
+   "id": "crickets",
+   "at": 115.063,
+   "vol": 0.5
+  },
+  {
+   "id": "rain_heavy",
+   "at": 129.709,
+   "vol": 0.4,
+   "len": 19.647
+  },
+  {
+   "id": "thunder",
+   "at": 130.009,
+   "vol": 0.75
+  },
+  {
+   "id": "powerdown",
+   "at": 130.209,
+   "vol": 0.55
+  },
+  {
+   "id": "heartbeat",
+   "at": 134.758,
+   "vol": 0.55,
+   "len": 3.0
+  },
+  {
+   "id": "whoosh",
+   "at": 138.598,
+   "vol": 0.5
+  },
+  {
+   "id": "fairy",
+   "at": 139.798,
+   "vol": 0.4
+  },
+  {
+   "id": "sparkle",
+   "at": 141.398,
+   "vol": 0.45
+  },
+  {
+   "id": "rain",
+   "at": 149.356,
+   "vol": 0.25,
+   "len": 28.608
+  },
+  {
+   "id": "heartbeat",
+   "at": 165.573,
+   "vol": 0.55,
+   "len": 3.0
+  },
+  {
+   "id": "freeze",
+   "at": 167.028,
+   "vol": 0.45
+  },
+  {
+   "id": "unfreeze",
+   "at": 172.406,
+   "vol": 0.45
+  },
+  {
+   "id": "rain",
+   "at": 177.964,
+   "vol": 0.25,
+   "len": 53.098
+  },
+  {
+   "id": "tada",
+   "at": 185.515,
+   "vol": 0.55
+  },
+  {
+   "id": "boing",
+   "at": 192.683,
+   "vol": 0.5
+  },
+  {
+   "id": "heartbeat",
+   "at": 206.691,
+   "vol": 0.55,
+   "len": 3.0
+  },
+  {
+   "id": "powerup",
+   "at": 220.692,
+   "vol": 0.55
+  },
+  {
+   "id": "tv",
+   "at": 220.892,
+   "vol": 0.35
+  },
+  {
+   "id": "ringtone",
+   "at": 221.092,
+   "vol": 0.45
+  },
+  {
+   "id": "crash",
+   "at": 222.892,
+   "vol": 0.7
+  },
+  {
+   "id": "night",
+   "at": 231.062,
+   "vol": 0.3,
+   "len": 22.068
+  },
+  {
+   "id": "steps",
+   "at": 239.991,
+   "vol": 0.45
+  },
+  {
+   "id": "kiss",
+   "at": 240.069,
+   "vol": 0.5
+  },
+  {
+   "id": "heartbeat",
+   "at": 240.169,
+   "vol": 0.55,
+   "len": 2.0
+  },
+  {
+   "id": "sparkle",
+   "at": 251.329,
+   "vol": 0.45
+  },
+  {
+   "id": "night",
+   "at": 253.13,
+   "vol": 0.3,
+   "len": 8.0
+  },
+  {
+   "id": "chime",
+   "at": 264.018,
+   "vol": 0.5
+  }
+ ]
+}
