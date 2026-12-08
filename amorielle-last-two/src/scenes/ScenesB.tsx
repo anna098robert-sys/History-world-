@@ -264,7 +264,7 @@ export const S12Outro: React.FC = () => {
   const {t, L} = useSceneClock('s12_outro', f);
   const logoAt = L('o02').end + 0.3;
   return (
-    <Scene bg="#0a0a2a" overlay={<><Vignette strength={0.4} color="20,5,40" /><Bloom opacity={0.35} /></>}>
+    <Scene bg="#0a0a2a" overlay={<><Vignette strength={0.4} color="20,5,40" /><Bloom opacity={0.35} />{t >= logoAt && <LogoCard t={t - logoAt} />}</>}>
       <Camera zoom={ip(t, [0, logoAt], [1.5, 1.7])} fx={960} fy={faceY(RY, RS) + 160}>
         <Roof sunset={1} night={1} railY={780} />
         <Person look={N} x={RX_N + 60} y={RY} s={RS} expr="smile" blush={0.6} turn={0.2} lookX={0.3} armR="reach" frame={f} seed={1} sway={2} />
@@ -274,7 +274,6 @@ export const S12Outro: React.FC = () => {
       <svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
         <Petals n={34} seed="o1" />
       </svg>
-      {t >= logoAt && <LogoCard t={t - logoAt} />}
     </Scene>
   );
 };
