@@ -1,0 +1,906 @@
+{
+ "fps": 30,
+ "durationSec": 248.505,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook",
+   "mood": "suspense",
+   "start": 0.0,
+   "end": 10.162,
+   "lines": [
+    {
+     "id": "a01",
+     "who": "emma_vo",
+     "text": "If you ever find a door at your school that isn't on any map... don't open it.",
+     "start": 1.8,
+     "end": 5.629
+    },
+    {
+     "id": "a02",
+     "who": "emma_vo",
+     "text": "Trust me. We did.",
+     "start": 6.229,
+     "end": 7.375
+    },
+    {
+     "id": "a03",
+     "who": "noah",
+     "text": "Run, Emma! Run!",
+     "start": 7.875,
+     "end": 9.162
+    }
+   ]
+  },
+  {
+   "id": "s02_after",
+   "name": "Staying after school",
+   "mood": "cozy",
+   "start": 10.162,
+   "end": 32.317,
+   "lines": [
+    {
+     "id": "b01",
+     "who": "emma_vo",
+     "text": "It all started on Friday. Our teacher made us partners for the history project. Me... and Noah. The boy I've had a crush on since September.",
+     "start": 11.762,
+     "end": 20.429
+    },
+    {
+     "id": "b02",
+     "who": "noah",
+     "text": "Emma... it's been three hours. My brain is officially melting.",
+     "start": 21.129,
+     "end": 24.247
+    },
+    {
+     "id": "b03",
+     "who": "emma",
+     "text": "We're almost done. Just one more page.",
+     "start": 24.547,
+     "end": 26.686
+    },
+    {
+     "id": "b04",
+     "who": "emma_vo",
+     "text": "He thought I was focused on the project. I was not focused on the project.",
+     "start": 27.286,
+     "end": 31.517
+    }
+   ]
+  },
+  {
+   "id": "s03_handle",
+   "name": "The hidden handle",
+   "mood": "mystery",
+   "start": 32.317,
+   "end": 49.251,
+   "lines": [
+    {
+     "id": "c01",
+     "who": "emma_vo",
+     "text": "Then I saw it. A tiny metal handle... behind the old bookshelf.",
+     "start": 33.717,
+     "end": 37.376
+    },
+    {
+     "id": "c02",
+     "who": "emma",
+     "text": "Noah, help me move this.",
+     "start": 37.776,
+     "end": 39.221
+    },
+    {
+     "id": "c03",
+     "who": "noah",
+     "text": "Why do I feel like this is exactly how horror movies start?",
+     "start": 39.521,
+     "end": 42.672
+    },
+    {
+     "id": "c04",
+     "who": "emma_vo",
+     "text": "Behind the shelf was a door. An old wooden door. Hidden right inside the wall.",
+     "start": 43.872,
+     "end": 48.451
+    }
+   ]
+  },
+  {
+   "id": "s04_open",
+   "name": "Opening the door",
+   "mood": "mystery",
+   "start": 49.251,
+   "end": 62.717,
+   "lines": [
+    {
+     "id": "d01",
+     "who": "noah",
+     "text": "Okay. We found a creepy secret door. Now we close it, and we go home. Right?",
+     "start": 50.651,
+     "end": 54.722
+    },
+    {
+     "id": "d02",
+     "who": "emma",
+     "text": "Aren't you even a little bit curious?",
+     "start": 55.022,
+     "end": 56.622
+    },
+    {
+     "id": "d03",
+     "who": "noah",
+     "text": "I'm a lot of bit scared.",
+     "start": 56.922,
+     "end": 58.387
+    },
+    {
+     "id": "d04",
+     "who": "emma_vo",
+     "text": "But when I pushed the door open... he followed me anyway.",
+     "start": 58.987,
+     "end": 61.917
+    }
+   ]
+  },
+  {
+   "id": "s05_room",
+   "name": "The secret room",
+   "mood": "eerie",
+   "start": 62.717,
+   "end": 79.596,
+   "lines": [
+    {
+     "id": "e01",
+     "who": "emma_vo",
+     "text": "Inside was a classroom nobody had used in years. Dusty desks. Broken clocks. Hundreds of old photographs.",
+     "start": 64.717,
+     "end": 71.931
+    },
+    {
+     "id": "e02",
+     "who": "noah",
+     "text": "Emma... every clock in here stopped at the same time. Eleven fifty-five.",
+     "start": 72.631,
+     "end": 76.884
+    },
+    {
+     "id": "e03",
+     "who": "emma",
+     "text": "Look at this photo...",
+     "start": 77.384,
+     "end": 78.796
+    }
+   ]
+  },
+  {
+   "id": "s06_photo",
+   "name": "The future photograph",
+   "mood": "eerie",
+   "start": 79.596,
+   "end": 93.075,
+   "lines": [
+    {
+     "id": "f01",
+     "who": "emma_vo",
+     "text": "It was us. Me and Noah. Standing in this exact room.",
+     "start": 80.796,
+     "end": 84.02
+    },
+    {
+     "id": "f02",
+     "who": "noah",
+     "text": "That's... impossible. We've never been here before.",
+     "start": 84.52,
+     "end": 87.359
+    },
+    {
+     "id": "f03",
+     "who": "emma",
+     "text": "Noah... look at the date.",
+     "start": 87.759,
+     "end": 89.522
+    },
+    {
+     "id": "f04",
+     "who": "emma_vo",
+     "text": "The photo was dated twenty years from now.",
+     "start": 90.022,
+     "end": 92.275
+    }
+   ]
+  },
+  {
+   "id": "s07_slam",
+   "name": "The door slams",
+   "mood": "danger",
+   "start": 93.075,
+   "end": 101.745,
+   "lines": [
+    {
+     "id": "g01",
+     "who": "emma_vo",
+     "text": "And then...",
+     "start": 94.075,
+     "end": 94.75
+    },
+    {
+     "id": "g02",
+     "who": "noah",
+     "text": "Please tell me that was the wind.",
+     "start": 96.35,
+     "end": 98.523
+    },
+    {
+     "id": "g03",
+     "who": "emma",
+     "text": "There are no windows in here, Noah.",
+     "start": 98.923,
+     "end": 100.945
+    }
+   ]
+  },
+  {
+   "id": "s08_computer",
+   "name": "The computer warning",
+   "mood": "eerie",
+   "start": 101.745,
+   "end": 111.916,
+   "lines": [
+    {
+     "id": "h01",
+     "who": "emma_vo",
+     "text": "An old computer in the corner turned on. By itself.",
+     "start": 102.945,
+     "end": 106.0
+    },
+    {
+     "id": "h02",
+     "who": "noah",
+     "text": "Do not... open... the third drawer.",
+     "start": 107.0,
+     "end": 109.323
+    },
+    {
+     "id": "h03",
+     "who": "emma",
+     "text": "What third drawer?",
+     "start": 109.723,
+     "end": 111.116
+    }
+   ]
+  },
+  {
+   "id": "s09_drawers",
+   "name": "The three drawers",
+   "mood": "mystery",
+   "start": 111.916,
+   "end": 124.833,
+   "lines": [
+    {
+     "id": "i01",
+     "who": "emma_vo",
+     "text": "There was a desk with three drawers. And of course, Noah's hand went straight for the third one.",
+     "start": 113.116,
+     "end": 118.176
+    },
+    {
+     "id": "i02",
+     "who": "emma",
+     "text": "Noah, no! It literally said don't!",
+     "start": 118.476,
+     "end": 120.795
+    },
+    {
+     "id": "i03",
+     "who": "noah",
+     "text": "Okay, okay! Drawer number one. Safe choice.",
+     "start": 121.195,
+     "end": 124.033
+    }
+   ]
+  },
+  {
+   "id": "s10_recorder",
+   "name": "The recorder",
+   "mood": "eerie",
+   "start": 124.833,
+   "end": 139.371,
+   "lines": [
+    {
+     "id": "j01",
+     "who": "emma_vo",
+     "text": "Inside the first drawer was an old voice recorder. I pressed play.",
+     "start": 126.033,
+     "end": 129.753
+    },
+    {
+     "id": "j02",
+     "who": "recorder",
+     "text": "If you're hearing this... you have until midnight. Get out before the clock stops.",
+     "start": 130.553,
+     "end": 135.032
+    },
+    {
+     "id": "j03",
+     "who": "emma",
+     "text": "That's my voice. Noah... that's my voice.",
+     "start": 135.732,
+     "end": 138.571
+    }
+   ]
+  },
+  {
+   "id": "s11_countdown",
+   "name": "The countdown",
+   "mood": "danger",
+   "start": 139.371,
+   "end": 147.284,
+   "lines": [
+    {
+     "id": "k01",
+     "who": "emma_vo",
+     "text": "Behind us, the broken clock started ticking again.",
+     "start": 140.571,
+     "end": 143.34
+    },
+    {
+     "id": "k02",
+     "who": "noah",
+     "text": "Eleven fifty-five. We have five minutes!",
+     "start": 143.74,
+     "end": 146.484
+    }
+   ]
+  },
+  {
+   "id": "s12_changing",
+   "name": "The changing room",
+   "mood": "danger",
+   "start": 147.284,
+   "end": 161.399,
+   "lines": [
+    {
+     "id": "l01",
+     "who": "emma_vo",
+     "text": "Then the room started changing. The photos vanished. The desks moved on their own. And the walls... stretched.",
+     "start": 148.484,
+     "end": 154.985
+    },
+    {
+     "id": "l02",
+     "who": "noah",
+     "text": "The door is gone! Emma, the door is gone!",
+     "start": 155.385,
+     "end": 157.904
+    },
+    {
+     "id": "l03",
+     "who": "emma",
+     "text": "Keep looking! There has to be a way out!",
+     "start": 158.204,
+     "end": 160.599
+    }
+   ]
+  },
+  {
+   "id": "s13_names",
+   "name": "The list of names",
+   "mood": "eerie",
+   "start": 161.399,
+   "end": 172.864,
+   "lines": [
+    {
+     "id": "m01",
+     "who": "emma_vo",
+     "text": "The computer flashed again. A list of names. Students who had found this room before us.",
+     "start": 162.599,
+     "end": 167.632
+    },
+    {
+     "id": "m02",
+     "who": "noah",
+     "text": "Emma... the last two names.",
+     "start": 168.232,
+     "end": 170.17
+    },
+    {
+     "id": "m03",
+     "who": "emma",
+     "text": "...They're ours.",
+     "start": 170.77,
+     "end": 172.064
+    }
+   ]
+  },
+  {
+   "id": "s14_silhouette",
+   "name": "The silhouette",
+   "mood": "dread",
+   "start": 172.864,
+   "end": 185.489,
+   "lines": [
+    {
+     "id": "n01",
+     "who": "emma_vo",
+     "text": "That's when we realized... we weren't alone.",
+     "start": 174.464,
+     "end": 176.52
+    },
+    {
+     "id": "n02",
+     "who": "noah",
+     "text": "Don't... move.",
+     "start": 177.72,
+     "end": 179.185
+    },
+    {
+     "id": "n03",
+     "who": "emma_vo",
+     "text": "Something tall was standing in the dark. Watching us. And Noah... took my hand.",
+     "start": 179.985,
+     "end": 184.689
+    }
+   ]
+  },
+  {
+   "id": "s15_escape",
+   "name": "Escape",
+   "mood": "escape",
+   "start": 185.489,
+   "end": 197.775,
+   "lines": [
+    {
+     "id": "o01",
+     "who": "emma_vo",
+     "text": "Eleven fifty-nine. And then... the door burst open.",
+     "start": 186.689,
+     "end": 189.901
+    },
+    {
+     "id": "o02",
+     "who": "noah",
+     "text": "Now! Run!",
+     "start": 190.201,
+     "end": 191.634
+    },
+    {
+     "id": "o03",
+     "who": "emma_vo",
+     "text": "We ran. We didn't stop until we were outside, in the sunlight. Still holding hands.",
+     "start": 192.234,
+     "end": 196.975
+    }
+   ]
+  },
+  {
+   "id": "s16_monday",
+   "name": "Monday morning",
+   "mood": "warm",
+   "start": 197.775,
+   "end": 216.444,
+   "lines": [
+    {
+     "id": "p01",
+     "who": "emma_vo",
+     "text": "On Monday, everything was normal. Too normal. Noah met me at my locker like nothing ever happened.",
+     "start": 199.175,
+     "end": 204.861
+    },
+    {
+     "id": "p02",
+     "who": "noah",
+     "text": "So... we're never talking about Friday again, right?",
+     "start": 205.361,
+     "end": 207.811
+    },
+    {
+     "id": "p03",
+     "who": "emma",
+     "text": "Never. Ever.",
+     "start": 208.111,
+     "end": 209.127
+    },
+    {
+     "id": "p04",
+     "who": "noah",
+     "text": "Also... about holding your hand. I wasn't just scared.",
+     "start": 209.727,
+     "end": 212.403
+    },
+    {
+     "id": "p05",
+     "who": "emma",
+     "text": "...I know.",
+     "start": 212.803,
+     "end": 213.425
+    },
+    {
+     "id": "p06",
+     "who": "noah",
+     "text": "Wait... what is this?",
+     "start": 214.425,
+     "end": 215.644
+    }
+   ]
+  },
+  {
+   "id": "s17_twist",
+   "name": "The final twist",
+   "mood": "dread",
+   "start": 216.444,
+   "end": 228.359,
+   "lines": [
+    {
+     "id": "q01",
+     "who": "emma_vo",
+     "text": "Inside his locker was a photograph. Of us. In the secret room.",
+     "start": 217.644,
+     "end": 221.5
+    },
+    {
+     "id": "q02",
+     "who": "emma",
+     "text": "Noah... who took this picture?",
+     "start": 222.1,
+     "end": 223.706
+    },
+    {
+     "id": "q03",
+     "who": "emma_vo",
+     "text": "Because behind us, in the dark... someone was standing there.",
+     "start": 224.306,
+     "end": 227.559
+    }
+   ]
+  },
+  {
+   "id": "s18_final",
+   "name": "Final screen",
+   "mood": "outro",
+   "start": 228.359,
+   "end": 248.505,
+   "lines": [
+    {
+     "id": "r01",
+     "who": "emma_vo",
+     "text": "And now, every day after school... the door at the end of the hallway is open. Just a little.",
+     "start": 229.959,
+     "end": 235.221
+    },
+    {
+     "id": "r02",
+     "who": "emma_vo",
+     "text": "Would you go back inside? Tell us in the comments... and subscribe to Amorielle. Because every heart has a story.",
+     "start": 236.021,
+     "end": 242.505
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "hall_night",
+   "at": 0.0,
+   "vol": 0.3,
+   "len": 10.162
+  },
+  {
+   "id": "flicker",
+   "at": 0.8,
+   "vol": 0.35
+  },
+  {
+   "id": "creak",
+   "at": 2.2,
+   "vol": 0.5
+  },
+  {
+   "id": "run_steps",
+   "at": 7.875,
+   "vol": 0.5
+  },
+  {
+   "id": "whoosh",
+   "at": 8.775,
+   "vol": 0.5
+  },
+  {
+   "id": "classroom",
+   "at": 10.162,
+   "vol": 0.22,
+   "len": 22.155
+  },
+  {
+   "id": "pencil",
+   "at": 24.747,
+   "vol": 0.4
+  },
+  {
+   "id": "classroom",
+   "at": 32.317,
+   "vol": 0.22,
+   "len": 16.934
+  },
+  {
+   "id": "sparkle",
+   "at": 35.317,
+   "vol": 0.45
+  },
+  {
+   "id": "scrape",
+   "at": 39.821,
+   "vol": 0.5
+  },
+  {
+   "id": "reveal",
+   "at": 44.272,
+   "vol": 0.5
+  },
+  {
+   "id": "classroom",
+   "at": 49.251,
+   "vol": 0.22,
+   "len": 13.466
+  },
+  {
+   "id": "creak",
+   "at": 59.287,
+   "vol": 0.5
+  },
+  {
+   "id": "secret_room",
+   "at": 62.717,
+   "vol": 0.3,
+   "len": 16.879
+  },
+  {
+   "id": "flicker",
+   "at": 65.117,
+   "vol": 0.35
+  },
+  {
+   "id": "flicker",
+   "at": 70.717,
+   "vol": 0.35
+  },
+  {
+   "id": "secret_room",
+   "at": 79.596,
+   "vol": 0.3,
+   "len": 13.479
+  },
+  {
+   "id": "sting",
+   "at": 80.796,
+   "vol": 0.5
+  },
+  {
+   "id": "heartbeat",
+   "at": 90.622,
+   "vol": 0.5
+  },
+  {
+   "id": "secret_room",
+   "at": 93.075,
+   "vol": 0.3,
+   "len": 8.67
+  },
+  {
+   "id": "slam",
+   "at": 95.075,
+   "vol": 0.75
+  },
+  {
+   "id": "alarm_low",
+   "at": 95.275,
+   "vol": 0.3
+  },
+  {
+   "id": "secret_room",
+   "at": 101.745,
+   "vol": 0.3,
+   "len": 10.171
+  },
+  {
+   "id": "boot",
+   "at": 103.545,
+   "vol": 0.45
+  },
+  {
+   "id": "beep",
+   "at": 107.0,
+   "vol": 0.4
+  },
+  {
+   "id": "secret_room",
+   "at": 111.916,
+   "vol": 0.3,
+   "len": 12.917
+  },
+  {
+   "id": "whoosh",
+   "at": 118.476,
+   "vol": 0.5
+  },
+  {
+   "id": "drawer",
+   "at": 122.395,
+   "vol": 0.5
+  },
+  {
+   "id": "secret_room",
+   "at": 124.833,
+   "vol": 0.3,
+   "len": 14.538
+  },
+  {
+   "id": "click",
+   "at": 129.833,
+   "vol": 0.5
+  },
+  {
+   "id": "sting",
+   "at": 135.932,
+   "vol": 0.5
+  },
+  {
+   "id": "secret_room",
+   "at": 139.371,
+   "vol": 0.3,
+   "len": 7.913
+  },
+  {
+   "id": "ticking",
+   "at": 139.871,
+   "vol": 0.35
+  },
+  {
+   "id": "clock",
+   "at": 140.771,
+   "vol": 0.5
+  },
+  {
+   "id": "alarm_low",
+   "at": 143.74,
+   "vol": 0.3
+  },
+  {
+   "id": "secret_room",
+   "at": 147.284,
+   "vol": 0.3,
+   "len": 14.115
+  },
+  {
+   "id": "ticking",
+   "at": 147.284,
+   "vol": 0.35
+  },
+  {
+   "id": "rumble",
+   "at": 148.484,
+   "vol": 0.5
+  },
+  {
+   "id": "scrape",
+   "at": 151.484,
+   "vol": 0.5
+  },
+  {
+   "id": "rumble",
+   "at": 158.404,
+   "vol": 0.5
+  },
+  {
+   "id": "secret_room",
+   "at": 161.399,
+   "vol": 0.3,
+   "len": 11.465
+  },
+  {
+   "id": "beep",
+   "at": 162.699,
+   "vol": 0.4
+  },
+  {
+   "id": "sting",
+   "at": 170.97,
+   "vol": 0.5
+  },
+  {
+   "id": "secret_room",
+   "at": 172.864,
+   "vol": 0.3,
+   "len": 12.625
+  },
+  {
+   "id": "drone",
+   "at": 174.464,
+   "vol": 0.4
+  },
+  {
+   "id": "heartbeat",
+   "at": 181.985,
+   "vol": 0.5
+  },
+  {
+   "id": "secret_room",
+   "at": 185.489,
+   "vol": 0.3,
+   "len": 12.286
+  },
+  {
+   "id": "bang",
+   "at": 189.889,
+   "vol": 0.7
+  },
+  {
+   "id": "light",
+   "at": 190.089,
+   "vol": 0.5
+  },
+  {
+   "id": "run_steps",
+   "at": 190.501,
+   "vol": 0.5
+  },
+  {
+   "id": "whoosh",
+   "at": 192.234,
+   "vol": 0.5
+  },
+  {
+   "id": "hallway_day",
+   "at": 197.775,
+   "vol": 0.3,
+   "len": 18.669
+  },
+  {
+   "id": "sparkle",
+   "at": 213.003,
+   "vol": 0.45
+  },
+  {
+   "id": "locker",
+   "at": 213.525,
+   "vol": 0.5
+  },
+  {
+   "id": "record",
+   "at": 215.025,
+   "vol": 0.55
+  },
+  {
+   "id": "hallway_day",
+   "at": 216.444,
+   "vol": 0.3,
+   "len": 11.915
+  },
+  {
+   "id": "sting",
+   "at": 217.644,
+   "vol": 0.5
+  },
+  {
+   "id": "drone",
+   "at": 224.306,
+   "vol": 0.4
+  },
+  {
+   "id": "hit",
+   "at": 228.306,
+   "vol": 0.6
+  },
+  {
+   "id": "hall_night",
+   "at": 228.359,
+   "vol": 0.3,
+   "len": 20.146
+  },
+  {
+   "id": "creak",
+   "at": 230.959,
+   "vol": 0.5
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+{
+ "title": "What If You and Your Crush Found a Secret Room at School?",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook",
+   "mood": "suspense",
+   "intro": 0.4,
+   "outro": 1.0,
+   "sfx": [
+    {
+     "id": "hall_night",
+     "at": 0.0,
+     "len": 80.0
+    },
+    {
+     "id": "flicker",
+     "at": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "id": "a01",
+     "who": "emma_vo",
+     "text": "If you ever find a door at your school that isn't on any map... don't open it.",
+     "pre": 1.4,
+     "sfx": [
+      {
+       "id": "creak",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "id": "a02",
+     "who": "emma_vo",
+     "text": "Trust me. We did.",
+     "pre": 0.6
+    },
+    {
+     "id": "a03",
+     "who": "noah",
+     "text": "Run, Emma! Run!",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "run_steps",
+       "at": 0.0
+      },
+      {
+       "id": "whoosh",
+       "at": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02_after",
+   "name": "Staying after school",
+   "mood": "cozy",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "classroom",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "b01",
+     "who": "emma_vo",
+     "text": "It all started on Friday. Our teacher made us partners for the history project. Me... and Noah. The boy I've had a crush on since September.",
+     "pre": 1.0
+    },
+    {
+     "id": "b02",
+     "who": "noah",
+     "text": "Emma... it's been three hours. My brain is officially melting.",
+     "pre": 0.7
+    },
+    {
+     "id": "b03",
+     "who": "emma",
+     "text": "We're almost done. Just one more page.",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "pencil",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b04",
+     "who": "emma_vo",
+     "text": "He thought I was focused on the project. I was not focused on the project.",
+     "pre": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s03_handle",
+   "name": "The hidden handle",
+   "mood": "mystery",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "classroom",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "c01",
+     "who": "emma_vo",
+     "text": "Then I saw it. A tiny metal handle... behind the old bookshelf.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 1.6
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "who": "emma",
+     "text": "Noah, help me move this.",
+     "pre": 0.4
+    },
+    {
+     "id": "c03",
+     "who": "noah",
+     "text": "Why do I feel like this is exactly how horror movies start?",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "scrape",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "id": "c04",
+     "who": "emma_vo",
+     "text": "Behind the shelf was a door. An old wooden door. Hidden right inside the wall.",
+     "pre": 1.2,
+     "sfx": [
+      {
+       "id": "reveal",
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s04_open",
+   "name": "Opening the door",
+   "mood": "mystery",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "classroom",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "d01",
+     "who": "noah",
+     "text": "Okay. We found a creepy secret door. Now we close it, and we go home. Right?",
+     "pre": 0.8
+    },
+    {
+     "id": "d02",
+     "who": "emma",
+     "text": "Aren't you even a little bit curious?",
+     "pre": 0.3
+    },
+    {
+     "id": "d03",
+     "who": "noah",
+     "text": "I'm a lot of bit scared.",
+     "pre": 0.3
+    },
+    {
+     "id": "d04",
+     "who": "emma_vo",
+     "text": "But when I pushed the door open... he followed me anyway.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "creak",
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05_room",
+   "name": "The secret room",
+   "mood": "eerie",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    },
+    {
+     "id": "flicker",
+     "at": 8.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "e01",
+     "who": "emma_vo",
+     "text": "Inside was a classroom nobody had used in years. Dusty desks. Broken clocks. Hundreds of old photographs.",
+     "pre": 1.4,
+     "sfx": [
+      {
+       "id": "flicker",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "id": "e02",
+     "who": "noah",
+     "text": "Emma... every clock in here stopped at the same time. Eleven fifty-five.",
+     "pre": 0.7
+    },
+    {
+     "id": "e03",
+     "who": "emma",
+     "text": "Look at this photo...",
+     "pre": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s06_photo",
+   "name": "The future photograph",
+   "mood": "eerie",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "f01",
+     "who": "emma_vo",
+     "text": "It was us. Me and Noah. Standing in this exact room.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "sting",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "f02",
+     "who": "noah",
+     "text": "That's... impossible. We've never been here before.",
+     "pre": 0.5
+    },
+    {
+     "id": "f03",
+     "who": "emma",
+     "text": "Noah... look at the date.",
+     "pre": 0.4
+    },
+    {
+     "id": "f04",
+     "who": "emma_vo",
+     "text": "The photo was dated twenty years from now.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07_slam",
+   "name": "The door slams",
+   "mood": "danger",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "g01",
+     "who": "emma_vo",
+     "text": "And then...",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "slam",
+       "at": 1.0
+      },
+      {
+       "id": "alarm_low",
+       "at": 1.2
+      }
+     ]
+    },
+    {
+     "id": "g02",
+     "who": "noah",
+     "text": "Please tell me that was the wind.",
+     "pre": 1.6
+    },
+    {
+     "id": "g03",
+     "who": "emma",
+     "text": "There are no windows in here, Noah.",
+     "pre": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s08_computer",
+   "name": "The computer warning",
+   "mood": "eerie",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "h01",
+     "who": "emma_vo",
+     "text": "An old computer in the corner turned on. By itself.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "boot",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "id": "h02",
+     "who": "noah",
+     "text": "Do not... open... the third drawer.",
+     "pre": 1.0,
+     "sfx": [
+      {
+       "id": "beep",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "h03",
+     "who": "emma",
+     "text": "What third drawer?",
+     "pre": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s09_drawers",
+   "name": "The three drawers",
+   "mood": "mystery",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "i01",
+     "who": "emma_vo",
+     "text": "There was a desk with three drawers. And of course, Noah's hand went straight for the third one.",
+     "pre": 0.6
+    },
+    {
+     "id": "i02",
+     "who": "emma",
+     "text": "Noah, no! It literally said don't!",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "whoosh",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "i03",
+     "who": "noah",
+     "text": "Okay, okay! Drawer number one. Safe choice.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "drawer",
+       "at": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10_recorder",
+   "name": "The recorder",
+   "mood": "eerie",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "j01",
+     "who": "emma_vo",
+     "text": "Inside the first drawer was an old voice recorder. I pressed play.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "click",
+       "at": 3.8
+      }
+     ]
+    },
+    {
+     "id": "j02",
+     "who": "recorder",
+     "text": "If you're hearing this... you have until midnight. Get out before the clock stops.",
+     "pre": 0.8
+    },
+    {
+     "id": "j03",
+     "who": "emma",
+     "text": "That's my voice. Noah... that's my voice.",
+     "pre": 0.7,
+     "sfx": [
+      {
+       "id": "sting",
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11_countdown",
+   "name": "The countdown",
+   "mood": "danger",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    },
+    {
+     "id": "ticking",
+     "at": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "id": "k01",
+     "who": "emma_vo",
+     "text": "Behind us, the broken clock started ticking again.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "clock",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "id": "k02",
+     "who": "noah",
+     "text": "Eleven fifty-five. We have five minutes!",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "alarm_low",
+       "at": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12_changing",
+   "name": "The changing room",
+   "mood": "danger",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    },
+    {
+     "id": "ticking",
+     "at": 0.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "l01",
+     "who": "emma_vo",
+     "text": "Then the room started changing. The photos vanished. The desks moved on their own. And the walls... stretched.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "rumble",
+       "at": 0.0
+      },
+      {
+       "id": "scrape",
+       "at": 3.0
+      }
+     ]
+    },
+    {
+     "id": "l02",
+     "who": "noah",
+     "text": "The door is gone! Emma, the door is gone!",
+     "pre": 0.4
+    },
+    {
+     "id": "l03",
+     "who": "emma",
+     "text": "Keep looking! There has to be a way out!",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "rumble",
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s13_names",
+   "name": "The list of names",
+   "mood": "eerie",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "m01",
+     "who": "emma_vo",
+     "text": "The computer flashed again. A list of names. Students who had found this room before us.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "beep",
+       "at": 0.1
+      }
+     ]
+    },
+    {
+     "id": "m02",
+     "who": "noah",
+     "text": "Emma... the last two names.",
+     "pre": 0.6
+    },
+    {
+     "id": "m03",
+     "who": "emma",
+     "text": "...They're ours.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "sting",
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s14_silhouette",
+   "name": "The silhouette",
+   "mood": "dread",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "n01",
+     "who": "emma_vo",
+     "text": "That's when we realized... we weren't alone.",
+     "pre": 1.0,
+     "sfx": [
+      {
+       "id": "drone",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "n02",
+     "who": "noah",
+     "text": "Don't... move.",
+     "pre": 1.2
+    },
+    {
+     "id": "n03",
+     "who": "emma_vo",
+     "text": "Something tall was standing in the dark. Watching us. And Noah... took my hand.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s15_escape",
+   "name": "Escape",
+   "mood": "escape",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "secret_room",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "o01",
+     "who": "emma_vo",
+     "text": "Eleven fifty-nine. And then... the door burst open.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "bang",
+       "at": 3.2
+      },
+      {
+       "id": "light",
+       "at": 3.4
+      }
+     ]
+    },
+    {
+     "id": "o02",
+     "who": "noah",
+     "text": "Now! Run!",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "run_steps",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "id": "o03",
+     "who": "emma_vo",
+     "text": "We ran. We didn't stop until we were outside, in the sunlight. Still holding hands.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "whoosh",
+       "at": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s16_monday",
+   "name": "Monday morning",
+   "mood": "warm",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "hallway_day",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "p01",
+     "who": "emma_vo",
+     "text": "On Monday, everything was normal. Too normal. Noah met me at my locker like nothing ever happened.",
+     "pre": 0.8
+    },
+    {
+     "id": "p02",
+     "who": "noah",
+     "text": "So... we're never talking about Friday again, right?",
+     "pre": 0.5
+    },
+    {
+     "id": "p03",
+     "who": "emma",
+     "text": "Never. Ever.",
+     "pre": 0.3
+    },
+    {
+     "id": "p04",
+     "who": "noah",
+     "text": "Also... about holding your hand. I wasn't just scared.",
+     "pre": 0.6
+    },
+    {
+     "id": "p05",
+     "who": "emma",
+     "text": "...I know.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "id": "p06",
+     "who": "noah",
+     "text": "Wait... what is this?",
+     "pre": 1.0,
+     "sfx": [
+      {
+       "id": "locker",
+       "at": -0.9
+      },
+      {
+       "id": "record",
+       "at": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s17_twist",
+   "name": "The final twist",
+   "mood": "dread",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "hallway_day",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "q01",
+     "who": "emma_vo",
+     "text": "Inside his locker was a photograph. Of us. In the secret room.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "sting",
+       "at": 0.0
+      }
+     ]
+    },
+    {
+     "id": "q02",
+     "who": "emma",
+     "text": "Noah... who took this picture?",
+     "pre": 0.6
+    },
+    {
+     "id": "q03",
+     "who": "emma_vo",
+     "text": "Because behind us, in the dark... someone was standing there.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "drone",
+       "at": 0.0
+      },
+      {
+       "id": "hit",
+       "at": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s18_final",
+   "name": "Final screen",
+   "mood": "outro",
+   "intro": 0.6,
+   "outro": 6.0,
+   "sfx": [
+    {
+     "id": "hall_night",
+     "at": 0.0,
+     "len": 80.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "r01",
+     "who": "emma_vo",
+     "text": "And now, every day after school... the door at the end of the hallway is open. Just a little.",
+     "pre": 1.0,
+     "sfx": [
+      {
+       "id": "creak",
+       "at": 1.0
+      }
+     ]
+    },
+    {
+     "id": "r02",
+     "who": "emma_vo",
+     "text": "Would you go back inside? Tell us in the comments... and subscribe to Amorielle. Because every heart has a story.",
+     "pre": 0.8
+    }
+   ]
+  }
+ ]
+}
