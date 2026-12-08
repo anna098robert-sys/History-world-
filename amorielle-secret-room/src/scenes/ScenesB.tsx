@@ -211,8 +211,8 @@ export const S15Escape: React.FC = () => {
     <Scene bg="#cfe4ff" overlay={<><Bloom opacity={0.45} color="255,240,200" /><Flash at={Math.round((L('o03').start + 2.4) * 30)} dur={14} color="#ffffff" /><Vignette strength={0.2} /></>}>
       <Camera zoom={ip(t, [L('o03').start + 2.4, 12.3], [1.4, 1.6])} fx={960} fy={faceY(960, 0.58) + 160}>
         <Sidewalk scroll={300} groundY={880} />
-        <Person look={N} x={840} y={960} s={0.58} expr="happy" blush={0.5} turn={0.3} lookX={0.6} armR={{a: 34, e: 8}} frame={f} seed={1} squash={Math.sin(f * 0.4) * 0.02} />
-        <Person look={E} x={1080} y={960} s={0.58} expr="laugh" blush={0.6} talk={0.2} turn={-0.3} lookX={-0.6} armL={{a: 34, e: 8}} frame={f} seed={2} squash={Math.sin(f * 0.4 + 1) * 0.02} />
+        <Person look={N} x={840} y={960} s={0.58} expr="happy" blush={0.5} turn={0.3} lookX={0.6} armR={{a: 34, e: 8}} frame={f} seed={1} />
+        <Person look={E} x={1080} y={960} s={0.58} expr="laugh" blush={0.6} talk={0.2} turn={-0.3} lookX={-0.6} armL={{a: 34, e: 8}} frame={f} seed={2} />
         <Hearts x={960} y={faceY(960, 0.58) - 40} on s={0.6} />
       </Camera>
     </Scene>
