@@ -1,0 +1,783 @@
+{
+ "title": "What If You and Your Crush Were the Last Two People on Earth?",
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook",
+   "mood": "mystery",
+   "intro": 2.0,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "silence_room",
+     "at": 0.0,
+     "len": 12.0
+    },
+    {
+     "id": "gasp",
+     "at": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "id": "a01",
+     "who": "emma_vo",
+     "text": "When I woke up this morning, eight billion people were gone.",
+     "pre": 0.4
+    },
+    {
+     "id": "a02",
+     "who": "emma_vo",
+     "text": "All of them. Except one. The boy I've had a crush on for two years.",
+     "pre": 1.6,
+     "sfx": [
+      {
+       "id": "whoosh",
+       "at": -1.4
+      },
+      {
+       "id": "wind",
+       "at": -1.2,
+       "len": 6.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02_empty",
+   "name": "The empty world",
+   "mood": "eerie",
+   "intro": 0.8,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "silence_room",
+     "at": 0.0,
+     "len": 14.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "b01",
+     "who": "emma_vo",
+     "text": "At first, I thought it was a prank. My mom's coffee was still warm. The TV was on. But nobody was there.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "static",
+       "at": 2.0,
+       "len": 6.0
+      }
+     ]
+    },
+    {
+     "id": "b02",
+     "who": "emma",
+     "text": "Mom? Hello? This isn't funny!",
+     "pre": 0.6
+    },
+    {
+     "id": "b03",
+     "who": "emma_vo",
+     "text": "No signal. No cars. No people. Just silence. The kind of silence that makes your heart beat really, really loud.",
+     "pre": 2.4,
+     "sfx": [
+      {
+       "id": "door",
+       "at": -1.0
+      },
+      {
+       "id": "wind",
+       "at": -0.6,
+       "len": 9.0
+      },
+      {
+       "id": "heartbeat",
+       "at": 2.4,
+       "len": 4.0
+      },
+      {
+       "id": "swing",
+       "at": 5.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03_find",
+   "name": "Finding him",
+   "mood": "comic",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "store",
+     "at": 0.0,
+     "len": 34.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "c01",
+     "who": "emma_vo",
+     "text": "Then I heard something. Crunch. Crunch. Crunch. Coming from the supermarket.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "crunch",
+       "at": 1.6
+      },
+      {
+       "id": "sliding_door",
+       "at": 4.2
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "who": "emma_vo",
+     "text": "And there he was. Noah. Sitting on the floor of the cereal aisle... eating cereal straight out of the box.",
+     "pre": 1.6,
+     "sfx": [
+      {
+       "id": "crunch",
+       "at": 2.6
+      },
+      {
+       "id": "record",
+       "at": 4.6
+      }
+     ]
+    },
+    {
+     "id": "c03",
+     "who": "noah",
+     "text": "Emma?! You're... real?!",
+     "pre": 0.6
+    },
+    {
+     "id": "c04",
+     "who": "emma",
+     "text": "Am I real? You're the one having breakfast on the floor!",
+     "pre": 0.3
+    },
+    {
+     "id": "c05",
+     "who": "noah",
+     "text": "I panicked! When I panic, I eat!",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "spill",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "id": "c06",
+     "who": "emma_vo",
+     "text": "The whole world was gone... and the only person left was the one boy who made me forget how to breathe. Great. Just great.",
+     "pre": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s04_together",
+   "name": "Scared together",
+   "mood": "tender",
+   "intro": 0.8,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "wind",
+     "at": 0.0,
+     "len": 30.0
+    },
+    {
+     "id": "leaves",
+     "at": 0.0,
+     "len": 30.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "d01",
+     "who": "noah",
+     "text": "I've been walking around since six A M. I checked the hospital, the police station, the school... Emma, there's nobody. Anywhere.",
+     "pre": 0.4
+    },
+    {
+     "id": "d02",
+     "who": "emma",
+     "text": "What if they never come back?",
+     "pre": 0.6
+    },
+    {
+     "id": "d03",
+     "who": "noah",
+     "text": "Hey... whatever happened, we'll figure it out. Together. Okay?",
+     "pre": 1.2
+    },
+    {
+     "id": "d04",
+     "who": "emma",
+     "text": "...Okay.",
+     "pre": 0.6
+    },
+    {
+     "id": "d05",
+     "who": "emma_vo",
+     "text": "He said together like it was nothing. My heart did not take it like it was nothing.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05_city",
+   "name": "The city is ours",
+   "mood": "playful",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "city_empty",
+     "at": 0.0,
+     "len": 50.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "e01",
+     "who": "noah",
+     "text": "Okay. Option one: we panic. Option two... we have the entire city to ourselves.",
+     "pre": 0.3
+    },
+    {
+     "id": "e02",
+     "who": "emma",
+     "text": "...Option two.",
+     "pre": 0.6
+    },
+    {
+     "id": "e03",
+     "who": "emma_vo",
+     "text": "So we did everything you're not allowed to do. We raced shopping carts down the biggest hill in town.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "cart",
+       "at": 2.6,
+       "len": 5.0
+      },
+      {
+       "id": "whee",
+       "at": 3.4
+      }
+     ]
+    },
+    {
+     "id": "e04",
+     "who": "emma_vo",
+     "text": "We ate ice cream for lunch. Five flavours. Each.",
+     "pre": 4.6,
+     "sfx": [
+      {
+       "id": "bell",
+       "at": -1.4
+      }
+     ]
+    },
+    {
+     "id": "e05",
+     "who": "noah",
+     "text": "You... have some on your face too.",
+     "pre": 3.4,
+     "sfx": [
+      {
+       "id": "boop",
+       "at": -1.8
+      }
+     ]
+    },
+    {
+     "id": "e06",
+     "who": "emma",
+     "text": "Where?",
+     "pre": 0.3
+    },
+    {
+     "id": "e07",
+     "who": "noah",
+     "text": "...There.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 0.2,
+       "len": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s06_rain",
+   "name": "The rain",
+   "mood": "rain",
+   "intro": 0.6,
+   "outro": 2.0,
+   "sfx": [
+    {
+     "id": "rain",
+     "at": 0.0,
+     "len": 34.0
+    },
+    {
+     "id": "thunder",
+     "at": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "id": "f01",
+     "who": "emma_vo",
+     "text": "Then, out of nowhere, it started to rain.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "run_steps",
+       "at": 1.4
+      }
+     ]
+    },
+    {
+     "id": "f02",
+     "who": "noah",
+     "text": "Here. Take my hoodie.",
+     "pre": 3.4
+    },
+    {
+     "id": "f03",
+     "who": "emma",
+     "text": "Then you'll be cold.",
+     "pre": 0.3
+    },
+    {
+     "id": "f04",
+     "who": "noah",
+     "text": "I'm fine. I'm a very warm person. Scientifically.",
+     "pre": 0.3
+    },
+    {
+     "id": "f05",
+     "who": "emma_vo",
+     "text": "We stood there, shoulder to shoulder, under one tiny hood. I could hear the rain. And his heartbeat. Or maybe it was mine.",
+     "pre": 1.4,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": 4.0,
+       "len": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s07_roof",
+   "name": "Rooftop sunset",
+   "mood": "warm",
+   "intro": 0.6,
+   "outro": 1.6,
+   "sfx": [
+    {
+     "id": "roof_wind",
+     "at": 0.0,
+     "len": 40.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "g01",
+     "who": "emma_vo",
+     "text": "When the rain stopped, Noah grabbed my hand and said he wanted to show me something.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "stairs",
+       "at": 1.2
+      }
+     ]
+    },
+    {
+     "id": "g02",
+     "who": "noah",
+     "text": "Ta-da! The best view in the whole city. And... it's all ours.",
+     "pre": 3.2,
+     "sfx": [
+      {
+       "id": "door_open",
+       "at": -0.8
+      },
+      {
+       "id": "swell",
+       "at": -0.4
+      }
+     ]
+    },
+    {
+     "id": "g03",
+     "who": "emma",
+     "text": "Noah... why were you at the supermarket this morning? You said you checked the whole city.",
+     "pre": 1.4
+    },
+    {
+     "id": "g04",
+     "who": "noah",
+     "text": "I was... looking for you. Your house was empty, so I thought maybe you'd be getting breakfast. You always buy that rainbow cereal.",
+     "pre": 0.6
+    },
+    {
+     "id": "g05",
+     "who": "emma",
+     "text": "You know what cereal I buy?",
+     "pre": 0.5
+    },
+    {
+     "id": "g06",
+     "who": "noah",
+     "text": "I... notice things. About you. Sometimes. A normal amount.",
+     "pre": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s08_secret",
+   "name": "The secret",
+   "mood": "sad",
+   "intro": 0.6,
+   "outro": 0.8,
+   "sfx": [
+    {
+     "id": "roof_wind",
+     "at": 0.0,
+     "len": 40.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "h01",
+     "who": "emma_vo",
+     "text": "That's when I felt something in my sweater pocket. A little folded paper star. Pink. With my handwriting on it.",
+     "pre": 0.4,
+     "sfx": [
+      {
+       "id": "paper",
+       "at": 4.0
+      }
+     ]
+    },
+    {
+     "id": "h02",
+     "who": "emma_vo",
+     "text": "Last night, I made a wish on a shooting star. And I wrote it down so I wouldn't forget it.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "shooting_star",
+       "at": 1.6
+      }
+     ]
+    },
+    {
+     "id": "h03",
+     "who": "emma_vo",
+     "text": "I wish I could have one day alone with Noah. Just one day. Where nobody else exists.",
+     "pre": 0.5,
+     "speed": 0.92
+    },
+    {
+     "id": "h04",
+     "who": "emma",
+     "text": "Oh no. This is my fault. I did this. I made everyone disappear.",
+     "pre": 1.6,
+     "sfx": [
+      {
+       "id": "sting",
+       "at": -0.4
+      }
+     ]
+    },
+    {
+     "id": "h05",
+     "who": "noah",
+     "text": "Emma, what are you talking about?",
+     "pre": 0.4
+    },
+    {
+     "id": "h06",
+     "who": "emma",
+     "text": "I wished for this! I wished for a day alone with you, and now the whole world is gone because of me!",
+     "pre": 0.3,
+     "sfx": [
+      {
+       "id": "glitch",
+       "at": 3.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09_twist",
+   "name": "The twist",
+   "mood": "twist",
+   "intro": 2.0,
+   "outro": 1.6,
+   "sfx": [
+    {
+     "id": "roof_wind",
+     "at": 0.0,
+     "len": 34.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "i01",
+     "who": "noah",
+     "text": "Last night... was there a shooting star, at around eleven?",
+     "pre": 0.4
+    },
+    {
+     "id": "i02",
+     "who": "emma",
+     "text": "...Yes. Why?",
+     "pre": 0.6
+    },
+    {
+     "id": "i03",
+     "who": "emma_vo",
+     "text": "He pulled out a little paper star. Blue. And on it, in his messy handwriting...",
+     "pre": 1.2,
+     "sfx": [
+      {
+       "id": "paper",
+       "at": 1.8
+      }
+     ]
+    },
+    {
+     "id": "i04",
+     "who": "noah",
+     "text": "I wish I could spend one day alone with Emma. So I'd finally be brave enough to tell her I like her.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "swell",
+       "at": 4.0
+      }
+     ]
+    },
+    {
+     "id": "i05",
+     "who": "emma",
+     "text": "You... wished for me too?",
+     "pre": 0.8
+    },
+    {
+     "id": "i06",
+     "who": "noah",
+     "text": "So I guess... it's our fault.",
+     "pre": 0.5,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 1.4
+      },
+      {
+       "id": "glow",
+       "at": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s10_stars",
+   "name": "Stars and confession",
+   "mood": "romantic",
+   "intro": 3.6,
+   "outro": 3.0,
+   "sfx": [
+    {
+     "id": "night",
+     "at": 0.0,
+     "len": 60.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "j01",
+     "who": "emma_vo",
+     "text": "The sun went down. The sky filled with more stars than I had ever seen. Because for one night, there were no city lights to hide them.",
+     "pre": 0.4
+    },
+    {
+     "id": "j02",
+     "who": "noah",
+     "text": "Emma... I've liked you since the first day you sat next to me in class. You dropped your pencil, and I picked it up, and... I never stopped thinking about you.",
+     "pre": 2.4
+    },
+    {
+     "id": "j03",
+     "who": "emma",
+     "text": "I've liked you for two years. I just never said it.",
+     "pre": 0.8
+    },
+    {
+     "id": "j04",
+     "who": "noah",
+     "text": "So... what happens now?",
+     "pre": 0.8
+    },
+    {
+     "id": "j05",
+     "who": "emma_vo",
+     "text": "At midnight, the stars started glowing brighter. And I knew our wish was ending.",
+     "pre": 1.4,
+     "sfx": [
+      {
+       "id": "glow",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "id": "j06",
+     "who": "emma",
+     "text": "Noah... what if the world comes back, and we forget everything?",
+     "pre": 0.6
+    },
+    {
+     "id": "j07",
+     "who": "noah",
+     "text": "Then I'll find you. And I'll fall for you all over again.",
+     "pre": 0.8,
+     "sfx": [
+      {
+       "id": "rise",
+       "at": 2.4
+      },
+      {
+       "id": "whiteout",
+       "at": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11_end",
+   "name": "The ending",
+   "mood": "ending",
+   "intro": 0.6,
+   "outro": 2.6,
+   "sfx": [
+    {
+     "id": "alarm",
+     "at": 0.2
+    },
+    {
+     "id": "city_busy",
+     "at": 0.6,
+     "len": 8.0
+    }
+   ],
+   "lines": [
+    {
+     "id": "k01",
+     "who": "emma_vo",
+     "text": "The next morning, my alarm rang. My mom was making coffee. The streets were full of noise and people. Everything was back. Like nothing ever happened.",
+     "pre": 1.2
+    },
+    {
+     "id": "k02",
+     "who": "emma_vo",
+     "text": "I ran all the way to school. Terrified that he wouldn't remember.",
+     "pre": 0.6,
+     "sfx": [
+      {
+       "id": "hallway",
+       "at": 0.0,
+       "len": 14.0
+      },
+      {
+       "id": "run_steps",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "id": "k03",
+     "who": "noah",
+     "text": "Hey. You dropped this... yesterday.",
+     "pre": 3.0,
+     "sfx": [
+      {
+       "id": "sparkle",
+       "at": 1.4
+      }
+     ]
+    },
+    {
+     "id": "k04",
+     "who": "emma_vo",
+     "text": "The world came back. Eight billion people. And out of all of them... he still chose me.",
+     "pre": 2.4,
+     "sfx": [
+      {
+       "id": "heartbeat",
+       "at": -2.0,
+       "len": 2.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12_outro",
+   "name": "Outro",
+   "mood": "outro",
+   "intro": 0.4,
+   "outro": 4.2,
+   "sfx": [
+    {
+     "id": "chime",
+     "at": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "id": "o01",
+     "who": "emma_vo",
+     "text": "If the whole world disappeared tomorrow... who is the one person you'd want to be left with? Tell us in the comments.",
+     "pre": 0.4
+    },
+    {
+     "id": "o02",
+     "who": "emma_vo",
+     "text": "And subscribe to Amorielle. Because every heart has a story.",
+     "pre": 0.6
+    }
+   ]
+  }
+ ]
+}

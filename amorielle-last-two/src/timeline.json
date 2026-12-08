@@ -1,0 +1,810 @@
+{
+ "fps": 30,
+ "durationSec": 312.061,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "name": "Hook",
+   "mood": "mystery",
+   "start": 0.0,
+   "end": 11.755,
+   "lines": [
+    {
+     "id": "a01",
+     "who": "emma_vo",
+     "text": "When I woke up this morning, eight billion people were gone.",
+     "start": 2.4,
+     "end": 5.426
+    },
+    {
+     "id": "a02",
+     "who": "emma_vo",
+     "text": "All of them. Except one. The boy I've had a crush on for two years.",
+     "start": 7.026,
+     "end": 10.955
+    }
+   ]
+  },
+  {
+   "id": "s02_empty",
+   "name": "The empty world",
+   "mood": "eerie",
+   "start": 11.755,
+   "end": 33.472,
+   "lines": [
+    {
+     "id": "b01",
+     "who": "emma_vo",
+     "text": "At first, I thought it was a prank. My mom's coffee was still warm. The TV was on. But nobody was there.",
+     "start": 12.955,
+     "end": 19.745
+    },
+    {
+     "id": "b02",
+     "who": "emma",
+     "text": "Mom? Hello? This isn't funny!",
+     "start": 20.345,
+     "end": 22.572
+    },
+    {
+     "id": "b03",
+     "who": "emma_vo",
+     "text": "No signal. No cars. No people. Just silence. The kind of silence that makes your heart beat really, really loud.",
+     "start": 24.972,
+     "end": 32.672
+    }
+   ]
+  },
+  {
+   "id": "s03_find",
+   "name": "Finding him",
+   "mood": "comic",
+   "start": 33.472,
+   "end": 64.929,
+   "lines": [
+    {
+     "id": "c01",
+     "who": "emma_vo",
+     "text": "Then I heard something. Crunch. Crunch. Crunch. Coming from the supermarket.",
+     "start": 34.472,
+     "end": 39.065
+    },
+    {
+     "id": "c02",
+     "who": "emma_vo",
+     "text": "And there he was. Noah. Sitting on the floor of the cereal aisle... eating cereal straight out of the box.",
+     "start": 40.665,
+     "end": 47.173
+    },
+    {
+     "id": "c03",
+     "who": "noah",
+     "text": "Emma?! You're... real?!",
+     "start": 47.773,
+     "end": 49.401
+    },
+    {
+     "id": "c04",
+     "who": "emma",
+     "text": "Am I real? You're the one having breakfast on the floor!",
+     "start": 49.701,
+     "end": 52.879
+    },
+    {
+     "id": "c05",
+     "who": "noah",
+     "text": "I panicked! When I panic, I eat!",
+     "start": 53.179,
+     "end": 55.425
+    },
+    {
+     "id": "c06",
+     "who": "emma_vo",
+     "text": "The whole world was gone... and the only person left was the one boy who made me forget how to breathe. Great. Just great.",
+     "start": 56.225,
+     "end": 64.129
+    }
+   ]
+  },
+  {
+   "id": "s04_together",
+   "name": "Scared together",
+   "mood": "tender",
+   "start": 64.929,
+   "end": 85.521,
+   "lines": [
+    {
+     "id": "d01",
+     "who": "noah",
+     "text": "I've been walking around since six A M. I checked the hospital, the police station, the school... Emma, there's nobody. Anywhere.",
+     "start": 66.129,
+     "end": 72.338
+    },
+    {
+     "id": "d02",
+     "who": "emma",
+     "text": "What if they never come back?",
+     "start": 72.938,
+     "end": 74.281
+    },
+    {
+     "id": "d03",
+     "who": "noah",
+     "text": "Hey... whatever happened, we'll figure it out. Together. Okay?",
+     "start": 75.481,
+     "end": 78.176
+    },
+    {
+     "id": "d04",
+     "who": "emma",
+     "text": "...Okay.",
+     "start": 78.776,
+     "end": 79.47
+    },
+    {
+     "id": "d05",
+     "who": "emma_vo",
+     "text": "He said together like it was nothing. My heart did not take it like it was nothing.",
+     "start": 80.27,
+     "end": 84.721
+    }
+   ]
+  },
+  {
+   "id": "s05_city",
+   "name": "The city is ours",
+   "mood": "playful",
+   "start": 85.521,
+   "end": 113.88,
+   "lines": [
+    {
+     "id": "e01",
+     "who": "noah",
+     "text": "Okay. Option one: we panic. Option two... we have the entire city to ourselves.",
+     "start": 86.421,
+     "end": 90.698
+    },
+    {
+     "id": "e02",
+     "who": "emma",
+     "text": "...Option two.",
+     "start": 91.298,
+     "end": 92.164
+    },
+    {
+     "id": "e03",
+     "who": "emma_vo",
+     "text": "So we did everything you're not allowed to do. We raced shopping carts down the biggest hill in town.",
+     "start": 92.964,
+     "end": 98.213
+    },
+    {
+     "id": "e04",
+     "who": "emma_vo",
+     "text": "We ate ice cream for lunch. Five flavours. Each.",
+     "start": 102.813,
+     "end": 106.033
+    },
+    {
+     "id": "e05",
+     "who": "noah",
+     "text": "You... have some on your face too.",
+     "start": 109.433,
+     "end": 111.1
+    },
+    {
+     "id": "e06",
+     "who": "emma",
+     "text": "Where?",
+     "start": 111.4,
+     "end": 111.898
+    },
+    {
+     "id": "e07",
+     "who": "noah",
+     "text": "...There.",
+     "start": 112.398,
+     "end": 113.08
+    }
+   ]
+  },
+  {
+   "id": "s06_rain",
+   "name": "The rain",
+   "mood": "rain",
+   "start": 113.88,
+   "end": 137.03,
+   "lines": [
+    {
+     "id": "f01",
+     "who": "emma_vo",
+     "text": "Then, out of nowhere, it started to rain.",
+     "start": 114.88,
+     "end": 117.123
+    },
+    {
+     "id": "f02",
+     "who": "noah",
+     "text": "Here. Take my hoodie.",
+     "start": 120.523,
+     "end": 121.964
+    },
+    {
+     "id": "f03",
+     "who": "emma",
+     "text": "Then you'll be cold.",
+     "start": 122.264,
+     "end": 123.28
+    },
+    {
+     "id": "f04",
+     "who": "noah",
+     "text": "I'm fine. I'm a very warm person. Scientifically.",
+     "start": 123.58,
+     "end": 126.477
+    },
+    {
+     "id": "f05",
+     "who": "emma_vo",
+     "text": "We stood there, shoulder to shoulder, under one tiny hood. I could hear the rain. And his heartbeat. Or maybe it was mine.",
+     "start": 127.877,
+     "end": 135.03
+    }
+   ]
+  },
+  {
+   "id": "s07_roof",
+   "name": "Rooftop sunset",
+   "mood": "warm",
+   "start": 137.03,
+   "end": 168.399,
+   "lines": [
+    {
+     "id": "g01",
+     "who": "emma_vo",
+     "text": "When the rain stopped, Noah grabbed my hand and said he wanted to show me something.",
+     "start": 138.03,
+     "end": 142.401
+    },
+    {
+     "id": "g02",
+     "who": "noah",
+     "text": "Ta-da! The best view in the whole city. And... it's all ours.",
+     "start": 145.601,
+     "end": 148.581
+    },
+    {
+     "id": "g03",
+     "who": "emma",
+     "text": "Noah... why were you at the supermarket this morning? You said you checked the whole city.",
+     "start": 149.981,
+     "end": 154.426
+    },
+    {
+     "id": "g04",
+     "who": "noah",
+     "text": "I was... looking for you. Your house was empty, so I thought maybe you'd be getting breakfast. You always buy that rainbow cereal.",
+     "start": 155.026,
+     "end": 161.423
+    },
+    {
+     "id": "g05",
+     "who": "emma",
+     "text": "You know what cereal I buy?",
+     "start": 161.923,
+     "end": 163.411
+    },
+    {
+     "id": "g06",
+     "who": "noah",
+     "text": "I... notice things. About you. Sometimes. A normal amount.",
+     "start": 163.811,
+     "end": 166.799
+    }
+   ]
+  },
+  {
+   "id": "s08_secret",
+   "name": "The secret",
+   "mood": "sad",
+   "start": 168.399,
+   "end": 200.864,
+   "lines": [
+    {
+     "id": "h01",
+     "who": "emma_vo",
+     "text": "That's when I felt something in my sweater pocket. A little folded paper star. Pink. With my handwriting on it.",
+     "start": 169.399,
+     "end": 175.752
+    },
+    {
+     "id": "h02",
+     "who": "emma_vo",
+     "text": "Last night, I made a wish on a shooting star. And I wrote it down so I wouldn't forget it.",
+     "start": 176.552,
+     "end": 181.236
+    },
+    {
+     "id": "h03",
+     "who": "emma_vo",
+     "text": "I wish I could have one day alone with Noah. Just one day. Where nobody else exists.",
+     "start": 181.736,
+     "end": 186.932
+    },
+    {
+     "id": "h04",
+     "who": "emma",
+     "text": "Oh no. This is my fault. I did this. I made everyone disappear.",
+     "start": 188.532,
+     "end": 192.546
+    },
+    {
+     "id": "h05",
+     "who": "noah",
+     "text": "Emma, what are you talking about?",
+     "start": 192.946,
+     "end": 194.581
+    },
+    {
+     "id": "h06",
+     "who": "emma",
+     "text": "I wished for this! I wished for a day alone with you, and now the whole world is gone because of me!",
+     "start": 194.881,
+     "end": 200.064
+    }
+   ]
+  },
+  {
+   "id": "s09_twist",
+   "name": "The twist",
+   "mood": "twist",
+   "start": 200.864,
+   "end": 224.637,
+   "lines": [
+    {
+     "id": "i01",
+     "who": "noah",
+     "text": "Last night... was there a shooting star, at around eleven?",
+     "start": 203.264,
+     "end": 205.97
+    },
+    {
+     "id": "i02",
+     "who": "emma",
+     "text": "...Yes. Why?",
+     "start": 206.57,
+     "end": 207.463
+    },
+    {
+     "id": "i03",
+     "who": "emma_vo",
+     "text": "He pulled out a little paper star. Blue. And on it, in his messy handwriting...",
+     "start": 208.663,
+     "end": 213.167
+    },
+    {
+     "id": "i04",
+     "who": "noah",
+     "text": "I wish I could spend one day alone with Emma. So I'd finally be brave enough to tell her I like her.",
+     "start": 213.767,
+     "end": 218.901
+    },
+    {
+     "id": "i05",
+     "who": "emma",
+     "text": "You... wished for me too?",
+     "start": 219.701,
+     "end": 220.977
+    },
+    {
+     "id": "i06",
+     "who": "noah",
+     "text": "So I guess... it's our fault.",
+     "start": 221.477,
+     "end": 223.037
+    }
+   ]
+  },
+  {
+   "id": "s10_stars",
+   "name": "Stars and confession",
+   "mood": "romantic",
+   "start": 224.637,
+   "end": 267.311,
+   "lines": [
+    {
+     "id": "j01",
+     "who": "emma_vo",
+     "text": "The sun went down. The sky filled with more stars than I had ever seen. Because for one night, there were no city lights to hide them.",
+     "start": 228.637,
+     "end": 236.153
+    },
+    {
+     "id": "j02",
+     "who": "noah",
+     "text": "Emma... I've liked you since the first day you sat next to me in class. You dropped your pencil, and I picked it up, and... I never stopped thinking about you.",
+     "start": 238.553,
+     "end": 245.656
+    },
+    {
+     "id": "j03",
+     "who": "emma",
+     "text": "I've liked you for two years. I just never said it.",
+     "start": 246.456,
+     "end": 249.093
+    },
+    {
+     "id": "j04",
+     "who": "noah",
+     "text": "So... what happens now?",
+     "start": 249.893,
+     "end": 251.351
+    },
+    {
+     "id": "j05",
+     "who": "emma_vo",
+     "text": "At midnight, the stars started glowing brighter. And I knew our wish was ending.",
+     "start": 252.751,
+     "end": 257.014
+    },
+    {
+     "id": "j06",
+     "who": "emma",
+     "text": "Noah... what if the world comes back, and we forget everything?",
+     "start": 257.614,
+     "end": 260.83
+    },
+    {
+     "id": "j07",
+     "who": "noah",
+     "text": "Then I'll find you. And I'll fall for you all over again.",
+     "start": 261.63,
+     "end": 264.311
+    }
+   ]
+  },
+  {
+   "id": "s11_end",
+   "name": "The ending",
+   "mood": "ending",
+   "start": 267.311,
+   "end": 296.978,
+   "lines": [
+    {
+     "id": "k01",
+     "who": "emma_vo",
+     "text": "The next morning, my alarm rang. My mom was making coffee. The streets were full of noise and people. Everything was back. Like nothing ever happened.",
+     "start": 269.111,
+     "end": 278.136
+    },
+    {
+     "id": "k02",
+     "who": "emma_vo",
+     "text": "I ran all the way to school. Terrified that he wouldn't remember.",
+     "start": 278.736,
+     "end": 282.213
+    },
+    {
+     "id": "k03",
+     "who": "noah",
+     "text": "Hey. You dropped this... yesterday.",
+     "start": 285.213,
+     "end": 287.055
+    },
+    {
+     "id": "k04",
+     "who": "emma_vo",
+     "text": "The world came back. Eight billion people. And out of all of them... he still chose me.",
+     "start": 289.455,
+     "end": 294.378
+    }
+   ]
+  },
+  {
+   "id": "s12_outro",
+   "name": "Outro",
+   "mood": "outro",
+   "start": 296.978,
+   "end": 312.061,
+   "lines": [
+    {
+     "id": "o01",
+     "who": "emma_vo",
+     "text": "If the whole world disappeared tomorrow... who is the one person you'd want to be left with? Tell us in the comments.",
+     "start": 297.778,
+     "end": 303.912
+    },
+    {
+     "id": "o02",
+     "who": "emma_vo",
+     "text": "And subscribe to Amorielle. Because every heart has a story.",
+     "start": 304.512,
+     "end": 307.861
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "id": "silence_room",
+   "at": 0.0,
+   "vol": 0.25,
+   "len": 11.755
+  },
+  {
+   "id": "whoosh",
+   "at": 5.626,
+   "vol": 0.5
+  },
+  {
+   "id": "wind",
+   "at": 5.826,
+   "vol": 0.35,
+   "len": 6.0
+  },
+  {
+   "id": "silence_room",
+   "at": 11.755,
+   "vol": 0.25,
+   "len": 14.0
+  },
+  {
+   "id": "static",
+   "at": 14.955,
+   "vol": 0.25,
+   "len": 6.0
+  },
+  {
+   "id": "door",
+   "at": 23.972,
+   "vol": 0.5
+  },
+  {
+   "id": "wind",
+   "at": 24.372,
+   "vol": 0.35,
+   "len": 9.0
+  },
+  {
+   "id": "heartbeat",
+   "at": 27.372,
+   "vol": 0.5,
+   "len": 4.0
+  },
+  {
+   "id": "swing",
+   "at": 29.972,
+   "vol": 0.4
+  },
+  {
+   "id": "store",
+   "at": 33.472,
+   "vol": 0.25,
+   "len": 31.457
+  },
+  {
+   "id": "crunch",
+   "at": 36.072,
+   "vol": 0.55
+  },
+  {
+   "id": "sliding_door",
+   "at": 38.672,
+   "vol": 0.5
+  },
+  {
+   "id": "crunch",
+   "at": 43.265,
+   "vol": 0.55
+  },
+  {
+   "id": "record",
+   "at": 45.265,
+   "vol": 0.6
+  },
+  {
+   "id": "spill",
+   "at": 53.579,
+   "vol": 0.55
+  },
+  {
+   "id": "wind",
+   "at": 64.929,
+   "vol": 0.35,
+   "len": 20.592
+  },
+  {
+   "id": "leaves",
+   "at": 64.929,
+   "vol": 0.3,
+   "len": 20.592
+  },
+  {
+   "id": "sparkle",
+   "at": 81.47,
+   "vol": 0.45
+  },
+  {
+   "id": "city_empty",
+   "at": 85.521,
+   "vol": 0.3,
+   "len": 28.359
+  },
+  {
+   "id": "cart",
+   "at": 95.564,
+   "vol": 0.5,
+   "len": 5.0
+  },
+  {
+   "id": "bell",
+   "at": 101.413,
+   "vol": 0.5
+  },
+  {
+   "id": "boop",
+   "at": 107.633,
+   "vol": 0.45
+  },
+  {
+   "id": "heartbeat",
+   "at": 112.598,
+   "vol": 0.5,
+   "len": 3.0
+  },
+  {
+   "id": "rain",
+   "at": 113.88,
+   "vol": 0.35,
+   "len": 23.15
+  },
+  {
+   "id": "thunder",
+   "at": 114.28,
+   "vol": 0.6
+  },
+  {
+   "id": "run_steps",
+   "at": 116.28,
+   "vol": 0.45
+  },
+  {
+   "id": "heartbeat",
+   "at": 131.877,
+   "vol": 0.5,
+   "len": 4.0
+  },
+  {
+   "id": "roof_wind",
+   "at": 137.03,
+   "vol": 0.3,
+   "len": 31.369
+  },
+  {
+   "id": "stairs",
+   "at": 139.23,
+   "vol": 0.45
+  },
+  {
+   "id": "door_open",
+   "at": 144.801,
+   "vol": 0.5
+  },
+  {
+   "id": "swell",
+   "at": 145.201,
+   "vol": 0.5
+  },
+  {
+   "id": "roof_wind",
+   "at": 168.399,
+   "vol": 0.3,
+   "len": 32.465
+  },
+  {
+   "id": "paper",
+   "at": 173.399,
+   "vol": 0.5
+  },
+  {
+   "id": "shooting_star",
+   "at": 178.152,
+   "vol": 0.5
+  },
+  {
+   "id": "sting",
+   "at": 188.132,
+   "vol": 0.55
+  },
+  {
+   "id": "glitch",
+   "at": 198.481,
+   "vol": 0.5
+  },
+  {
+   "id": "roof_wind",
+   "at": 200.864,
+   "vol": 0.3,
+   "len": 23.773
+  },
+  {
+   "id": "paper",
+   "at": 210.463,
+   "vol": 0.5
+  },
+  {
+   "id": "swell",
+   "at": 217.767,
+   "vol": 0.5
+  },
+  {
+   "id": "sparkle",
+   "at": 222.877,
+   "vol": 0.45
+  },
+  {
+   "id": "glow",
+   "at": 223.077,
+   "vol": 0.45
+  },
+  {
+   "id": "night",
+   "at": 224.637,
+   "vol": 0.3,
+   "len": 42.674
+  },
+  {
+   "id": "glow",
+   "at": 253.151,
+   "vol": 0.45
+  },
+  {
+   "id": "rise",
+   "at": 264.03,
+   "vol": 0.5
+  },
+  {
+   "id": "whiteout",
+   "at": 265.63,
+   "vol": 0.6
+  },
+  {
+   "id": "alarm",
+   "at": 267.511,
+   "vol": 0.45
+  },
+  {
+   "id": "city_busy",
+   "at": 267.911,
+   "vol": 0.35,
+   "len": 8.0
+  },
+  {
+   "id": "hallway",
+   "at": 278.736,
+   "vol": 0.35,
+   "len": 14.0
+  },
+  {
+   "id": "run_steps",
+   "at": 279.336,
+   "vol": 0.45
+  },
+  {
+   "id": "sparkle",
+   "at": 286.613,
+   "vol": 0.45
+  },
+  {
+   "id": "heartbeat",
+   "at": 287.455,
+   "vol": 0.5,
+   "len": 2.4
+  },
+  {
+   "id": "chime",
+   "at": 297.178,
+   "vol": 0.5
+  }
+ ]
+}
