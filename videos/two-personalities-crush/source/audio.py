@@ -232,7 +232,7 @@ for it in TL.items:
     if it['sp']=='-': continue
     a,sr=sf.read(f"lines/{it['i']:03d}.wav")
     a=sig.resample_poly(a,147,80)
-    if it['sp']=='NT':   # inner thought echo
+    if False:   # (inner-thought echo from ep1 disabled)
         e=np.zeros(len(a)+int(0.25*SR)); e[:len(a)]+=a; e[int(0.12*SR):int(0.12*SR)+len(a)]+=a*0.35; e[int(0.25*SR):]+=a[:len(e)-int(0.25*SR)]*0.15; a=e
     add(voice,a,it['start'])
 # duck music under voice
