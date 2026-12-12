@@ -590,3 +590,5 @@ def _(ctx,t,lt,D):
     watch(ctx,960,640,0.4,10,9,(lt)%1,lid=0.0,glow=0.4*a)
     fade(ctx,lt,D,0.4,0)
 S['outro_logo']=base.S['outro_logo']
+
+S['hook_intro']=S['climax_cross']; S['hook_truck']=S['vision_truck']; S['hook_wind']=S['wind']

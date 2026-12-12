@@ -184,8 +184,9 @@ for (a,m),(b,_) in zip(order[:-1],order[1:]):
     t=np.arange(N)/SR; w=np.clip((t-a+0.5)/1.0,0,1)*np.clip((b+0.5-t)/1.0,0,1)
     music+=seg*w
 # hook
-add(sfx,street(st('title'),0.05),0); vis_in(0.05)
-add(sfx,engine(4.0,0.2),3.5); add(sfx,honk(1.0,0.3),st('hook_crosswalk')+du('hook_crosswalk')-1.2)
+add(sfx,street(st('title'),0.05),0)
+add(sfx,engine(du('hook_truck')+1.0,0.25),st('hook_truck')-0.5); add(sfx,heartbeat(du('hook_truck'),100,0.35),st('hook_truck')); add(sfx,honk(1.2,0.35),st('hook_truck')+du('hook_truck')*0.8); add(sfx,thump(0.5),st('hook_truck')+du('hook_truck')*0.8); vis_in(st('hook_truck'))
+add(sfx,click(0.5),st('hook_wind')+0.5); add(sfx,ticks(du('hook_wind'),0.12,0.5),st('hook_wind')); vis_in(st('hook_wind')+du('hook_wind')*0.55)
 add(sfx,heartbeat(du('hook_emma'),90,0.4),st('hook_emma'))
 add(sfx,ticks(du('hook_watch'),0.18,0.5),st('hook_watch'))
 add(sfx,steps(du('hook_run'),0.22,0.16),st('hook_run'))
