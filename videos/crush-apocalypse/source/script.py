@@ -1,0 +1,90 @@
+VOICES = {"N":("bf_isabella",0.93),"E":("af_heart",1.02),"NO":("am_puck",0.97),"L":("af_bella",1.05),"V":("bf_emma",0.95),"-":None}
+LINES = [
+ # ===== COLD OPEN: the end of the world =====
+ ("N","The world ended at three seventeen on a Tuesday afternoon.","apoc_wide"),
+ ("N","And the boy Emma loved was the one who ended it.","apoc_emma"),
+ ("N","The sky cracked like glass. Whole buildings dissolved into pixels. And standing in the middle of it all...","apoc_city"),
+ ("N","...was Noah Carter.","apoc_noah"),
+ ("NO","I'm sorry, Emma. This world was never supposed to last.","apoc_noah_close"),
+ ("E","Noah... what did you do?","apoc_emma_close"),
+ ("-","","apoc_shatter"),
+ ("-","","title"),
+ # ===== 30 DAYS EARLIER =====
+ ("N","Thirty days earlier, Emma's life was completely normal. School. Homework. And one very big problem.","school_morning"),
+ ("N","His name was Noah Carter.","noah_enter"),
+ ("N","He was new. He had no social media. He knew every answer before the teacher finished the question.","noah_class"),
+ ("N","And every day at exactly three seventeen, he stopped, and stared at the sky, like he was waiting for something.","noah_sky"),
+ ("L","He's weird, Emma. Cute, but seriously weird.","lily_talk"),
+ ("E","He's not weird. He's mysterious. That's totally different.",None),
+ ("NO","You're staring again.","noah_talk"),
+ ("E","I wasn't staring! I was... looking. With my eyes. In your direction.",None),
+ ("NO","That's literally staring.",None),
+ # ===== THE GLITCH =====
+ ("N","Then, one Monday, something impossible happened.","glitch_class"),
+ ("N","In the middle of class, the whole room froze. The teacher. The clock. A paper plane, stuck in midair.",None),
+ ("N","Only two people could still move. Emma, and Noah.","glitch_two"),
+ ("NO","You didn't see that. Okay?",None),
+ # ===== THE MESSAGES =====
+ ("N","That night, Emma got a message from an unknown number.","msg_room"),
+ ("N","Don't trust Noah Carter.","msg_1"),
+ ("N","Then another. He is not who you think he is. And another. Follow him. Three seventeen.","msg_2"),
+ # ===== FOLLOWING NOAH =====
+ ("N","So the next day, at exactly three seventeen, Emma followed him.","follow_street"),
+ ("N","Past the old train station. Through a door that wasn't on any map.","follow_station"),
+ ("N","And down a staircase that went deeper, and deeper, underground.","follow_stairs"),
+ ("N","At the bottom was a steel door. Sublevel nine. Authorized personnel only.","lab_door"),
+ # ===== THE LAB =====
+ ("N","Behind it was a laboratory. Dark. Humming. Full of scientists in white coats, staring at hundreds of screens.","lab_wide"),
+ ("N","And on every screen was Emma's town. Her school. Her street. Her bedroom.","lab_screens"),
+ ("E","That's... my house.",None),
+ ("N","In the center of the room stood a giant glass tank. And floating inside it, asleep, connected to a hundred wires...","tank_reveal"),
+ ("N","...was Noah Carter.","tank_close"),
+ ("N","Emma spun around. And Noah was standing right behind her.","two_noahs"),
+ ("NO","I told you not to follow me.",None),
+ # ===== THE TRUTH =====
+ ("V","Let her stay, Noah. She deserves to know.","vale_enter"),
+ ("V","My name is Doctor Vale. I sent you those messages, Emma. Your town. Your school. Your sky. None of it is real. It's a simulation.","vale_explain"),
+ ("E","A simulation? That's impossible.","emma_shock"),
+ ("V","A year ago, Noah was in a terrible accident. His body is in a coma, in the real world. To keep his mind alive, we built this world around him.","holo"),
+ ("V","But a mind can't sleep forever. Part of him wants to wake up. And when he does, this whole world goes with him.","holo2"),
+ ("N","Noah stepped toward the tank. And for the first time, his eyes glowed red.","noah_dark"),
+ ("NO","Thirty days, Emma. That's how long I've been writing the code to get out.",None),
+ ("E","And everyone here? My mom? Lily? Me?","emma_ask"),
+ ("NO","You'll all just stop. Like a game, when someone turns it off.","noah_cold"),
+ ("V","He'll do it tomorrow, at three seventeen. The exact minute of his accident. Emma, you're the only one he listens to.","vale_plead"),
+ # ===== THE DECISION =====
+ ("N","That night, Emma climbed onto the roof and looked up at a sky that suddenly felt fake.","roof_night"),
+ ("N","Doctor Vale had given her a small silver key. One turn, and Noah's escape code would be deleted forever. Her world would be saved.","key_close"),
+ ("N","But Noah would never wake up again.",None),
+ ("E","If I save my world, I lose him. If I save him, I lose everything.","emma_think"),
+ # ===== THE END OF THE WORLD =====
+ ("N","Tuesday. Three sixteen PM.","clock_316"),
+ ("N","The sky began to crack.","sky_crack"),
+ ("N","Buildings melted into pixels. The streets split open. Emma ran straight into the chaos.","apoc_run"),
+ ("NO","I'm sorry, Emma. This world was never supposed to last.","apoc_noah2"),
+ ("E","Noah... what did you do?","apoc_emma2"),
+ ("NO","I just wanted to wake up. I wanted to live. Is that so terrible?","noah_truth"),
+ ("N","Emma raised the silver key. Noah didn't run. He just closed his eyes.","key_raise"),
+ ("NO","Do it. I won't stop you.",None),
+ ("N","Emma looked at the key. Then at the boy she loved. And she made her choice.","choice"),
+ ("N","She let the key fall.","key_drop"),
+ ("E","Go home, Noah. Wake up. Live.","final_hug"),
+ ("NO","Emma... I'll find you. I promise.",None),
+ ("-","","white_out"),
+ # ===== THE REAL WORLD =====
+ ("N","Noah opened his eyes in a white hospital room. Real sunlight. A real heartbeat.","hospital_wake"),
+ ("V","Welcome back, Noah. You've been asleep for a whole year.","vale_real"),
+ ("NO","There was a girl. Emma. She wasn't real. She was just... part of the program.","noah_sad"),
+ ("E","Says who?","curtain"),
+ ("N","The curtain slid open. Long chestnut-red hair. A pink bow. And a very familiar smile.","emma_real"),
+ ("E","You really thought you were the only one trapped in there?","emma_tease"),
+ ("NO","Emma?! But how?","noah_shock"),
+ ("E","Let's just say Doctor Vale isn't the only one who can write code.","emma_wink"),
+ ("N","And far below the hospital, in a dark, empty laboratory, one screen quietly turned back on.","cliff_screen"),
+ ("N","Would you have turned the key? Tell us in the comments.","outro_q"),
+ ("N","Subscribe to Amorielle. Because every heart has a story.","outro_logo"),
+]
+SUB={"three seventeen":"3:17","Three seventeen":"3:17","Three sixteen PM":"3:16 PM","Sublevel nine":"Sublevel 9"}
+def subtext(t):
+    for k,v in SUB.items(): t=t.replace(k,v)
+    return t
