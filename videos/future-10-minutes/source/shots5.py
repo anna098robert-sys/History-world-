@@ -587,3 +587,13 @@ def _(ctx,t,lt,D):
     watch(ctx,960,640,0.4,10,9,(lt)%1,lid=0.0,glow=0.4*a)
     fade(ctx,lt,D,0.4,0)
 S['outro_logo']=base.S['outro_logo']
+
+S['hook_intro']=S['climax_cross']; S['hook_truck']=S['vision_truck']; S['hook_wind']=S['wind']
+def _hook_truck(ctx,t,lt,D):
+    S['vision_truck'](ctx,t,lt,D)
+    a=clamp(lt/0.4)*clamp((D*0.78-lt)/0.3)
+    if a>0:
+        ctx.save(); rrect(ctx,260,800,1400,200,30); setc(ctx,'#06102a',0.75*a); ctx.fill(); ctx.restore()
+        text(ctx,"What if I can see the future...",960,880,64,(1,1,1,a),font="Fredoka Light")
+        if lt>1.8: text(ctx,"...and I see my crush getting hit by a truck?",960,960,58,(0.5,0.9,1,a*clamp((lt-1.8)/0.3)),font="Fredoka Light")
+S['hook_truck']=_hook_truck

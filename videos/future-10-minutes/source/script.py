@@ -1,18 +1,21 @@
 VOICES = {"N":("bf_isabella",0.92),"E":("af_heart",1.02),"NO":("am_puck",0.98),"L":("af_bella",1.04),"J":("am_echo",1.05),"H":("bm_george",0.95),"M":("af_sarah",1.0),"G":("bf_alice",0.86),"-":None}
 LINES = [
- ("N","Ten oh nine PM. A quiet crosswalk. A boy with headphones. And a truck that isn't going to stop.","hook_crosswalk"),
- ("N","Emma has already seen this moment three times.","hook_emma"),
- ("N","In ten minutes, it's going to happen for real.","hook_watch"),
- ("E","Not tonight. Please, not tonight.","hook_run"),
+ ("E","What if I can see the future, and I see my crush getting hit by a truck?","hook_truck"),
+ ("N","This is Noah. He's walking home with his headphones in.","hook_intro"),
+ ("N","He has no idea that at ten oh nine PM, a truck won't stop at this crosswalk.","hook_crosswalk"),
+ ("N","This is Emma. She's the only one who knows.","hook_emma"),
+ ("N","Because her grandma's old pocket watch shows the future. Exactly ten minutes ahead.","hook_wind"),
+ ("N","And right now, it's nine fifty-nine.","hook_watch"),
+ ("N","Emma has ten minutes to save the boy she's in love with.","hook_run"),
  ("-","","title"),
  # morning
- ("N","That morning, a small package arrived for Emma's sixteenth birthday. No return address. Just her grandmother's handwriting.","package"),
+ ("N","It all started that morning. A small package arrived for Emma's sixteenth birthday. No return address. Just her grandmother's handwriting.","package"),
  ("G","For my Emma. This watch runs ten minutes fast. Never let it run your life. Love, Grandma Rose.","note"),
  ("N","It was old. Brass. Heavy. And when Emma wound it, the whole world turned blue.","wind"),
  ("N","She saw her mom drop the orange juice. She saw the cat leap onto the table. She saw herself, frozen, standing exactly where she was standing now.","vision1"),
  ("N","Ten minutes later, all of it happened.","juice_real"),
  ("M","Oh, come on! Not again!",None),
- ("E","It doesn't run ten minutes fast. It shows me ten minutes ahead.","realize"),
+ ("N","That's when Emma understood. The watch doesn't run fast. It shows what will happen ten minutes from now.","realize"),
  # school
  ("N","At school, Emma decided to run a few experiments.","school_hall"),
  ("N","Experiment one. A surprise quiz.","quiz_vision"),
@@ -67,7 +70,7 @@ LINES = [
  ("N","If you could see ten minutes into the future, what would you change first? Tell us in the comments.","outro_q"),
  ("N","Subscribe to Amorielle. Because every heart has a story.","outro_logo"),
 ]
-SUB={"Ten oh nine PM":"10:09 PM","ten oh nine":"10:09","Ten oh nine":"10:09","Ten oh seven":"10:07","Ten oh eight":"10:08","nine fifty-nine":"9:59","seven o'clock":"7 o'clock","sixteenth":"16th"}
+SUB={"ten oh nine PM":"10:09 PM","Ten oh nine PM":"10:09 PM","ten oh nine":"10:09","Ten oh nine":"10:09","Ten oh seven":"10:07","Ten oh eight":"10:08","nine fifty-nine":"9:59","seven o'clock":"7 o'clock","sixteenth":"16th"}
 def subtext(t):
     for k,v in SUB.items(): t=t.replace(k,v)
     return t

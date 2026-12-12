@@ -3,7 +3,7 @@ from script import LINES, subtext
 FPS=24
 durs=json.load(open(os.path.join(os.path.dirname(__file__) or '.','durs.json')))
 PRE={ 'title':0.0 }
-EXTRA_AFTER={'hook_crosswalk':0.8,'hook_run':0.4,'title':4.5,'wind':0.8,'vision1':0.4,'juice_real':0.4,'bucket':0.6,'rps':0.8,'emma_panic':0.6,'scarf':0.8,'wind2':0.4,'vision_truck':1.0,'clock_959':0.6,'note_back2':0.6,'close_watch':0.8,'run_park':0.4,'climax_cross':0.9,'pull':1.6,'crush':2.2,'emma_smile':0.5,'hug':1.4,'epi_stop':0.6,'epi_eyes':0.6,'epi_gear':0.6,'outro_logo':5.0}
+EXTRA_AFTER={'hook_truck':0.6,'hook_intro':0.3,'hook_crosswalk':0.3,'hook_wind':0.3,'hook_run':0.4,'title':4.5,'wind':0.8,'vision1':0.4,'juice_real':0.4,'bucket':0.6,'rps':0.8,'emma_panic':0.6,'scarf':0.8,'wind2':0.4,'vision_truck':1.0,'clock_959':0.6,'note_back2':0.6,'close_watch':0.8,'run_park':0.4,'climax_cross':0.9,'pull':1.6,'crush':2.2,'emma_smile':0.5,'hug':1.4,'epi_stop':0.6,'epi_eyes':0.6,'epi_gear':0.6,'outro_logo':5.0}
 LEAD=1.2
 items=[]; t=LEAD; cur=None
 for i,(sp,txt,shot) in enumerate(LINES):

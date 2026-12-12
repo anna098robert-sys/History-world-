@@ -1,27 +1,33 @@
 # What If I Could See 10 Minutes Into the Future?
 
-AMORIELLE · English · 4:39 · 16:9
+AMORIELLE · English · 16:9 · third-person narrator
 
-Emma gets her late Grandma Rose's pocket watch. It runs exactly ten minutes fast, and when she winds it she sees the next ten minutes. Juice spills, pop quizzes and pranks go her way, until the watch shows Noah at a crosswalk at 10:09 PM with a truck that won't stop.
+Cold open: Emma asks "What if I can see the future, and I see my crush getting hit by a truck?", then the narrator introduces Noah, Emma, the watch and the ten-minute countdown.
 
+
+**[hook_truck]**
+- **EMMA:** What if I can see the future, and I see my crush getting hit by a truck?
+
+**[hook_intro]**
+- **NARRATOR:** This is Noah. He's walking home with his headphones in.
 
 **[hook_crosswalk]**
-- **NARRATOR:** Ten oh nine PM. A quiet crosswalk. A boy with headphones. And a truck that isn't going to stop.
+- **NARRATOR:** He has no idea that at ten oh nine PM, a truck won't stop at this crosswalk.
 
 **[hook_emma]**
-- **NARRATOR:** Emma has already seen this moment three times.
+- **NARRATOR:** This is Emma. She's the only one who knows.
+
+**[hook_wind]**
+- **NARRATOR:** Because her grandma's old pocket watch shows the future. Exactly ten minutes ahead.
 
 **[hook_watch]**
-- **NARRATOR:** In ten minutes, it's going to happen for real.
+- **NARRATOR:** And right now, it's nine fifty-nine.
 
 **[hook_run]**
-- **EMMA:** Not tonight. Please, not tonight.
-
-**[title]**
-- **-:** 
+- **NARRATOR:** Emma has ten minutes to save the boy she's in love with.
 
 **[package]**
-- **NARRATOR:** That morning, a small package arrived for Emma's sixteenth birthday. No return address. Just her grandmother's handwriting.
+- **NARRATOR:** It all started that morning. A small package arrived for Emma's sixteenth birthday. No return address. Just her grandmother's handwriting.
 
 **[note]**
 - **GRANDMA ROSE (note):** For my Emma. This watch runs ten minutes fast. Never let it run your life. Love, Grandma Rose.
@@ -34,12 +40,10 @@ Emma gets her late Grandma Rose's pocket watch. It runs exactly ten minutes fast
 
 **[juice_real]**
 - **NARRATOR:** Ten minutes later, all of it happened.
-
-**[None]**
 - **MOM:** Oh, come on! Not again!
 
 **[realize]**
-- **EMMA:** It doesn't run ten minutes fast. It shows me ten minutes ahead.
+- **NARRATOR:** That's when Emma understood. The watch doesn't run fast. It shows what will happen ten minutes from now.
 
 **[school_hall]**
 - **NARRATOR:** At school, Emma decided to run a few experiments.
@@ -49,21 +53,15 @@ Emma gets her late Grandma Rose's pocket watch. It runs exactly ten minutes fast
 
 **[quiz_real]**
 - **MR. HARLAN:** Pop quiz! First question. What is the capital of...
-
-**[None]**
 - **EMMA:** Canberra.
 - **MR. HARLAN:** Australia. That's... correct. How did you...
 
 **[bucket]**
 - **NARRATOR:** Experiment two. Jake's famous bucket prank.
-
-**[None]**
 - **JAKE:** Why is it always me?!
 
 **[lily_ninja]**
 - **LILY:** Since when are you a ninja?
-
-**[None]**
 - **EMMA:** Since about seven o'clock this morning.
 
 **[rps]**
@@ -71,8 +69,6 @@ Emma gets her late Grandma Rose's pocket watch. It runs exactly ten minutes fast
 
 **[rps_two]**
 - **NOAH:** Okay. That's twelve in a row. That's not luck. That's witchcraft.
-
-**[None]**
 - **EMMA:** Or maybe you're just really predictable.
 - **NOAH:** Rude. Accurate, but rude.
 
@@ -90,8 +86,6 @@ Emma gets her late Grandma Rose's pocket watch. It runs exactly ten minutes fast
 
 **[cafe_real]**
 - **NARRATOR:** Ten minutes later, Noah took that same deep breath.
-
-**[None]**
 - **NOAH:** Emma, there's something I've wanted to...
 - **EMMA:** I have to go! Homework! So much homework! Bye!
 
@@ -145,14 +139,10 @@ Emma gets her late Grandma Rose's pocket watch. It runs exactly ten minutes fast
 
 **[after]**
 - **NOAH:** Emma? How did you... how did you know?
-
-**[None]**
 - **EMMA:** I didn't. For the first time today, I really didn't.
 
 **[scarf_give]**
 - **NOAH:** You forgot your scarf. And I forgot to finish my sentence.
-
-**[None]**
 - **NOAH:** I like you, Emma. Like, a lot. I think I always have.
 
 **[emma_smile]**
@@ -166,8 +156,6 @@ Emma gets her late Grandma Rose's pocket watch. It runs exactly ten minutes fast
 
 **[epi_stop]**
 - **NOAH:** Wait. Don't go in yet.
-
-**[None]**
 - **JAKE:** Seriously?! Again?!
 
 **[epi_eyes]**
