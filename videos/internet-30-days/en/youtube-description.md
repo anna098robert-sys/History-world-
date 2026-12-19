@@ -42,7 +42,7 @@ At the end, compare Day 1 and Day 30 side by side — and see what really change
 5:18 What We Learned
 
 ## Hashtags
-#Amorielle #WhatIf #NoInternet #AnimatedStory #30Days #WhatIfScenario #Animation #StoryTime #Internet #Shorts
+#Amorielle #WhatIf #NoInternet #AnimatedStory #30Days #WhatIfScenario #Animation #StoryTime #Internet #LifeWithoutInternet
 
 ## Tags
 what if, what if the internet disappeared, internet disappeared for 30 days, world without internet, no internet for 30 days, what if scenario, animated story, what if animation, internet blackout, life without internet, day 1 vs day 30, amorielle, story animation, hypothetical scenario, what would happen if
