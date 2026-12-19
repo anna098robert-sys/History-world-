@@ -56,11 +56,6 @@ LINES = [
  ("E","I never thought I'd miss being heavy.","grass_emma"),
  ("NO","Gravity. Seriously underrated.","grass_noah"),
  # ===== RECAP =====
- ("N","So what was really different?","recap_title"),
- ("N","With gravity, water pours from a glass. Without it, it floats in perfect spheres.","split_water"),
- ("N","Walking became pushing.","split_walk"),
- ("N","Tall orange flames became tiny blue balls.","split_fire"),
- ("N","And people became a little taller, a little puffier... and much more careful about what they tie down.","split_body"),
  ("N","Gravity is the one force we never think about. It keeps our feet on the ground, our oceans in place, and our world together. We only notice it... when it's gone.","final_sky"),
  ("N","So what would you do with twenty-four hours without gravity? Tell us in the comments. And subscribe to Amorielle. Because every heart has a story.","outro"),
 ]

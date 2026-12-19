@@ -136,23 +136,8 @@ Narrator: am_michael (Kokoro TTS). Emma: af_heart. Noah: am_puck.
 **[4:21] grass_noah**
 - NOAH: Gravity. Seriously underrated.
 
-**[4:24] recap_title**
-- NARRATOR: So what was really different?
-
-**[4:27] split_water**
-- NARRATOR: With gravity, water pours from a glass. Without it, it floats in perfect spheres.
-
-**[4:34] split_walk**
-- NARRATOR: Walking became pushing.
-
-**[4:37] split_fire**
-- NARRATOR: Tall orange flames became tiny blue balls.
-
-**[4:41] split_body**
-- NARRATOR: And people became a little taller, a little puffier... and much more careful about what they tie down.
-
-**[4:48] final_sky**
+**[4:24] final_sky**
 - NARRATOR: Gravity is the one force we never think about. It keeps our feet on the ground, our oceans in place, and our world together. We only notice it... when it's gone.
 
-**[5:00] outro**
+**[4:36] outro**
 - NARRATOR: So what would you do with twenty-four hours without gravity? Tell us in the comments. And subscribe to Amorielle. Because every heart has a story.

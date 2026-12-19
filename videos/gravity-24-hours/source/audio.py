@@ -203,7 +203,7 @@ def rewind(dur=1.2,v=0.2):
     n=int(dur*SR); t=np.arange(n)/SR; f=300+1800*t/dur; return np.sin(2*np.pi*np.cumsum(f)/SR)*0.3*v+lp(noise(dur),2)[:n]*0.4*v
 order=[(0,'mystery'),(st('title'),'mystery_hit'),(st('h0'),'light'),(st('h1'),'tension'),(st('h3'),'light'),(st('h6'),'tender'),
        (st('h10'),'light'),(st('h14'),'festive'),(st('h18'),'tender'),(st('h23'),'crisis'),(st('fall_back'),'none'),(st('aftermath'),'warm'),
-       (st('recap_title'),'light'),(st('final_sky'),'warm'),(T,'end')]
+       (st('final_sky'),'warm'),(T,'end')]
 for (a,m),(b,_) in zip(order[:-1],order[1:]):
     if m=='none': continue
     if m=='mystery_hit':
@@ -239,8 +239,6 @@ fb=st('fall_back')+du('fall_back')*0.4
 add(sfx,whoosh(1.0,0.25),fb-1.0); add(sfx,crash(0.45),fb); add(sfx,thump(0.4),fb); add(sfx,rumble(1.5,0.2),fb); add(sfx,shatter(0.2),fb+0.1)
 add(sfx,street(du('aftermath'),0.03),st('aftermath'))
 add(sfx,lp(noise(du('grass')+du('grass_emma')+du('grass_noah')),40)*0.03*3,st('grass')); add(sfx,laugh(1.0,0.05),st('grass')+0.5)
-add(sfx,dong(0.3),st('recap_title')+0.1)
-for n in ('split_water','split_walk','split_fire','split_body'): add(sfx,whoosh(0.6,0.2),st(n))
 for i in range(12): add(sfx,bell(midi(84+(i*7)%12),1.2,0.05),st('final_sky')+0.3+i*0.35)
 # voice
 voice=np.zeros(N)
