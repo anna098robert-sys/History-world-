@@ -123,7 +123,7 @@ def _(ctx,t,lt,D):
 @shot('float_objects')
 def _(ctx,t,lt,D):
     u=lt/D
-    ctx.save(); camlerp(ctx,lt,D,(960,560,1.0),(960,420,1.1)); bg(ctx,'street')
+    ctx.save(); camlerp(ctx,lt,D,(960,560,1.0),(960,500,1.1)); bg(ctx,'street')
     rise=ease(u)*420
     car(ctx,600,1000-rise*0.8,1.0,color='#4a8ad8',t=t); car(ctx,1500,1010-rise*0.6,0.9,color='#e8a020',facing=-1,t=t)
     ctx.save(); ctx.translate(1100,1000-rise*0.5); ctx.rotate(u*0.5); bgs4.trash(ctx,0,0); ctx.restore()
